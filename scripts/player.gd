@@ -298,9 +298,9 @@ func _attack():
 		_attack_hitbox.monitorable = true
 		for target in attack_hitbox_targets:
 			## Defeat all enemies immediately on the start of the attack so it feels responsive.
-			target.defeat(sign(target.position.x - position.x))
+			target.defeat(sign(target.global_position.x - global_position.x))
 		for target in attack_hittable_objects:
-			target.hit.emit(sign(target.position.x - position.x))
+			target.hit.emit(sign(target.global_position.x - global_position.x))
 		attack_hitbox_targets.clear()
 		await _sprite.animation_finished
 		_attack_hitbox.visible = false
