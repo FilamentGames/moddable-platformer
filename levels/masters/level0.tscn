@@ -1006,7 +1006,6 @@ hittable = true
 
 [node name="HittableObject2" parent="Room02_BridgeAndSwitchPuzzles" unique_id=1780144432 groups=["editable"] instance=ExtResource("43_v4g46")]
 position = Vector2(2724, 447)
-scale = Vector2(2, 2)
 hittable = true
 
 [node name="Enemy6" parent="Room02_BridgeAndSwitchPuzzles" unique_id=834529607 groups=["enemies"] instance=ExtResource("17_d6rl2")]
@@ -2067,8 +2066,8 @@ libraries/ = SubResource("AnimationLibrary_r8prq")
 libraries/ = SubResource("AnimationLibrary_r8prq")
 
 [node name="CanvasLayer" parent="Room05_PaintPuzzle/YarnSparkGate3/InfoIndicator/InfoTree" parent_id_path=PackedInt32Array(710705362, 1774361635, 233706681) index="0" unique_id=240023699]
-offset = Vector2(17725, -488)
-transform = Transform2D(1, 0, 0, 1, 17725, -488)
+offset = Vector2(19773, -488)
+transform = Transform2D(1, 0, 0, 1, 19773, -488)
 
 [node name="PanelContainer" parent="Room05_PaintPuzzle/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer" parent_id_path=PackedInt32Array(710705362, 1774361635, 536485302) index="0" unique_id=2042454767]
 theme_override_styles/panel = SubResource("StyleBoxTexture_hmpfs")
