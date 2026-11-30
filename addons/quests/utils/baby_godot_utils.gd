@@ -59,3 +59,19 @@ static func serialize_vector2(vec: Vector2) -> Array:
 
 static func deserialize_vector2(arr: Array) -> Vector2:
 	return Vector2(arr[0], arr[1])
+
+## Make an engine-locked (read-only) property editable on every node, or lock it again.[br]
+## Communicates with the Baby Godot engine fork, which skips `PROPERTY_USAGE_READ_ONLY` for unlocked names in `Node::_validate_property`.[br]
+## Example: `set_property_unlocked("visible", true)`
+static func set_property_unlocked(property_name: StringName, unlocked: bool) -> void:
+	if not ClassDB.class_has_method("Node", "set_property_unlocked"):
+		print("Tried to unlock property `" + property_name + "` but it's not possible in this version of Godot!")
+		return
+
+	ClassDB.class_call_static("Node", "set_property_unlocked", property_name, unlocked)
+	
+	#	signal to the editor that the property list has changes.
+	if Engine.is_editor_hint():
+		var edited := EditorInterface.get_inspector().get_edited_object()
+		if edited:
+			edited.notify_property_list_changed()
