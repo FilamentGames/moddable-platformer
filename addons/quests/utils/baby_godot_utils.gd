@@ -61,7 +61,7 @@ static func deserialize_vector2(arr: Array) -> Vector2:
 	return Vector2(arr[0], arr[1])
 
 ## Make an engine-locked (read-only) property editable on every node, or lock it again.[br]
-## Communicates with the Baby Godot engine fork, which skips `PROPERTY_USAGE_READ_ONLY` for unlocked names in `Node::_validate_property`.[br]
+## Communicates with the Minimal Godot engine fork, which skips `PROPERTY_USAGE_READ_ONLY` for unlocked names in `Node::_validate_property`.[br]
 ## Example: `set_property_unlocked("visible", true)`
 static func set_property_unlocked(property_name: StringName, unlocked: bool) -> void:
 	if not ClassDB.class_has_method("Node", "set_property_unlocked"):
