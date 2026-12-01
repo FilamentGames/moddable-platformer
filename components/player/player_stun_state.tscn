@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://s85h31qj4eyl"]
+
+[ext_resource type="Script" uid="uid://cmog26kx8lkje" path="res://components/player/player_stun_state.gd" id="1_6vd0u"]
+
+[node name="PlayerStunState" type="Node" unique_id=1204449931 node_paths=PackedStringArray("timer")]
+script = ExtResource("1_6vd0u")
+push_velocity = 500.0
+ease_push = true
+timer = NodePath("Timer")
+
+[node name="Timer" type="Timer" parent="." unique_id=568630837]
+wait_time = 0.5

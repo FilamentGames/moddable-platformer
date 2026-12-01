@@ -15,4 +15,3 @@ func _ready() -> void:
 		GlobalQuests.quests.apply_session_data()
 		GlobalQuests.quests.update_player_position(false)
 		EditorInterface.save_scene()
-
