@@ -104,6 +104,10 @@ size = Vector2(324, 373)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_eq0tf"]
 resource_local_to_scene = true
+size = Vector2(324, 373)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d38s"]
+resource_local_to_scene = true
 size = Vector2(413, 367)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
@@ -448,7 +452,7 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lwt5q"]
 size = Vector2(705.37476, 39.000004)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d38s"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dg5af"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
@@ -1402,16 +1406,23 @@ position = Vector2(9277, 489)
 visible = false
 position = Vector2(6420, -200)
 
-[node name="ChangeEditableObjectsTrigger_StartScrollPuzzle" parent="Room03_GetYarnSparkPuzzle" unique_id=422413793 groups=["triggers"] instance=ExtResource("14_m7dqe")]
-visible = false
-position = Vector2(6448, -253)
+[node name="ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" parent="Room03_GetYarnSparkPuzzle" unique_id=422413793 groups=["triggers"] instance=ExtResource("14_m7dqe")]
+position = Vector2(6561, -310)
 
-[node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartScrollPuzzle" index="0" unique_id=490838596]
-position = Vector2(115, -57.5)
+[node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="0" unique_id=490838596]
 shape = SubResource("RectangleShape2D_f2e8p")
 
-[node name="Behavior" parent="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartScrollPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+[node name="Behavior" parent="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../YarnSpark"), NodePath("../../TimedSwitch")]
+
+[node name="ChangeEditableObjectsTrigger_StartSeekPuzzle" parent="Room03_GetYarnSparkPuzzle" unique_id=994689510 groups=["triggers"] instance=ExtResource("14_m7dqe")]
+position = Vector2(8747, 328)
+
+[node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="0" unique_id=490838596]
+shape = SubResource("RectangleShape2D_eq0tf")
+
+[node name="Behavior" parent="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+add_objects = [NodePath("../../SeekingHittableObject")]
 
 [node name="Room04_EnemyEdgePuzzle" type="Node2D" parent="." unique_id=1430148417]
 position = Vector2(8448, 0)
@@ -2015,7 +2026,7 @@ position = Vector2(8621, 385)
 
 [node name="CollisionShape2D" parent="Room04_EnemyEdgePuzzle/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(159.5, -54.5)
-shape = SubResource("RectangleShape2D_eq0tf")
+shape = SubResource("RectangleShape2D_2d38s")
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../Enemy"), NodePath("../../Enemy2")]
@@ -2185,7 +2196,7 @@ position = Vector2(10749, 125)
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/ChangeEditableObjectsTrigger_StartTilePuzzle" index="0" unique_id=490838596]
 position = Vector2(-27, -893)
-shape = SubResource("RectangleShape2D_2d38s")
+shape = SubResource("RectangleShape2D_dg5af")
 
 [node name="Behavior" parent="Room05_PaintPuzzle/ChangeEditableObjectsTrigger_StartTilePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../TileMapLayer_Stone"), NodePath("../../Enemy3")]
@@ -2295,7 +2306,8 @@ position_smoothing_enabled = true
 [editable path="Room02_BridgeAndSwitchPuzzles/ChangeEditableObjectsTrigger_StartScrollPuzzle2"]
 [editable path="Room03_GetYarnSparkPuzzle/Npc_Sheep2"]
 [editable path="Room03_GetYarnSparkPuzzle/Npc_Sheep3"]
-[editable path="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartScrollPuzzle"]
+[editable path="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle"]
+[editable path="Room03_GetYarnSparkPuzzle/ChangeEditableObjectsTrigger_StartSeekPuzzle"]
 [editable path="Room04_EnemyEdgePuzzle/ChangeEditableObjectsTrigger_StartScrollPuzzle2"]
 [editable path="Room05_PaintPuzzle/YarnSparkGate3"]
 [editable path="Room05_PaintPuzzle/YarnSparkGate3/NewGate/GateCollision/DoorOpenDust/DustLeft"]
