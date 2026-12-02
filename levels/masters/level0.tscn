@@ -82,7 +82,7 @@ size = Vector2(94, 258)
 
 [sub_resource type="Curve2D" id="Curve2D_ncwqi"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -12, 6.1035156e-05, 0, 0, 0, 0, -366, 1.3268433, 0, 0, 0, 0, -365, -987.11804, 0, 0, 0, 0, 342, -987.11804, 0, 0, 0, 0, 344, -6.633789, 0, 0, 0, 0, -12, 0)
+"points": PackedVector2Array(0, 0, 0, 0, -12, 0, 0, 0, 0, 0, -366, 1, 0, 0, 0, 0, -365, -744, 0, 0, 0, 0, 342, -744, 0, 0, 0, 0, 344, -5, 0, 0, 0, 0, -12, 0)
 }
 point_count = 6
 
@@ -1083,11 +1083,10 @@ rotation = -1.5707964
 
 [node name="Path2D" type="Path2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=193636451]
 position = Vector2(9937, 636.99994)
-scale = Vector2(1, 0.7537092)
 curve = SubResource("Curve2D_ncwqi")
 
 [node name="PathFollower" parent="Room02_BridgeAndSwitchPuzzles/Path2D" unique_id=285414996 instance=ExtResource("48_ioj4p")]
-position = Vector2(-12, 6.1035156e-05)
+position = Vector2(-12, 0)
 rotation = -0.0010976943
 scale = Vector2(0.99999994, 0.99999994)
 cycle_time = 10.0
@@ -1096,9 +1095,9 @@ cycle_time = 10.0
 remote_path = NodePath("../../MovingPlatform")
 
 [node name="MovingPlatform" parent="Room02_BridgeAndSwitchPuzzles/Path2D" unique_id=226124787 instance=ExtResource("49_33ble")]
-position = Vector2(-12, 6.1035156e-05)
+position = Vector2(-12, 0)
 rotation = -0.0010976942
-scale = Vector2(0.9999999, 0.99999994)
+scale = Vector2(0.99999994, 0.99999994)
 
 [node name="Platform10" parent="Room02_BridgeAndSwitchPuzzles" unique_id=1440331607 groups=["platforms"] instance=ExtResource("32_1tk8l")]
 position = Vector2(6022, -82)

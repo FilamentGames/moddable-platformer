@@ -244,7 +244,7 @@ size = Vector2(94, 258)
 
 [sub_resource type="Curve2D" id="Curve2D_ncwqi"]
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -12, 6.1035156e-05, 0, 0, 0, 0, -366, 1.3268433, 0, 0, 0, 0, -365, -987.11804, 0, 0, 0, 0, 342, -987.11804, 0, 0, 0, 0, 344, -6.633789, 0, 0, 0, 0, -12, 0)
+"points": PackedVector2Array(0, 0, 0, 0, -12, 0, 0, 0, 0, 0, -366, 1, 0, 0, 0, 0, -365, -744, 0, 0, 0, 0, 342, -744, 0, 0, 0, 0, 344, -5, 0, 0, 0, 0, -12, 0)
 }
 point_count = 6
 
@@ -632,7 +632,7 @@ size = Vector2(40, 2044)
 
 [node name="Main3" type="Node2D" unique_id=1511591426]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=567590006]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=62450196]
 script = ExtResource("1_2h05j")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=280926474 node_paths=PackedStringArray("nodes")]
@@ -640,7 +640,7 @@ script = ExtResource("2_m8hul")
 nodes = [NodePath("../Room01_IntroAndRockPuzzle/RockPile"), NodePath("../Player")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=829373892]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=727070969]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("3_mlbs2")
 watched_nodes = Array[ExtResource("4_xuycu")]([SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o"), SubResource("Resource_8g6e6"), SubResource("Resource_qlpu5")])
@@ -1401,12 +1401,11 @@ metadata/_edit_lock_ = true
 
 [node name="Path2D" type="Path2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=193636451]
 position = Vector2(9937, 636.99994)
-scale = Vector2(1, 0.7537092)
 curve = SubResource("Curve2D_ncwqi")
 metadata/_edit_lock_ = true
 
 [node name="PathFollower" parent="Room02_BridgeAndSwitchPuzzles/Path2D" unique_id=285414996 instance=ExtResource("50_mbn6j")]
-position = Vector2(-12, 6.1035156e-05)
+position = Vector2(-12, 0)
 rotation = -0.0010976943
 scale = Vector2(0.99999994, 0.99999994)
 cycle_time = 10.0
@@ -1417,9 +1416,9 @@ remote_path = NodePath("../../MovingPlatform")
 metadata/_edit_lock_ = true
 
 [node name="MovingPlatform" parent="Room02_BridgeAndSwitchPuzzles/Path2D" unique_id=226124787 instance=ExtResource("51_8oae3")]
-position = Vector2(-12, 6.1035156e-05)
+position = Vector2(-12, 0)
 rotation = -0.0010976942
-scale = Vector2(0.9999999, 0.99999994)
+scale = Vector2(0.99999994, 0.99999994)
 metadata/_edit_lock_ = true
 
 [node name="Platform10" parent="Room02_BridgeAndSwitchPuzzles" unique_id=1440331607 groups=["platforms"] instance=ExtResource("32_mv2w6")]
@@ -3134,7 +3133,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=595336009 instance=ExtResource("27_82kwf")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=430917587 instance=ExtResource("27_82kwf")]
 metadata/_edit_lock_ = true
 
 [node name="Hud2" parent="." unique_id=1514961890 instance=ExtResource("72_0vv7t")]
