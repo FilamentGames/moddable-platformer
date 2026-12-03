@@ -65,4 +65,5 @@ func _process(_delta: float) -> void:
 				stop()
 			elif seeks_onto == Targets.Enemies and _seek_target.defeated:
 				stop()
+	_preserve_y_velocity = _is_active and _seek_target
 	super(_delta)

@@ -473,7 +473,12 @@ func turn_to_face_npc(npc: Npc) -> void:
 	_attack_hitbox.scale.x = -1 if _sprite.flip_h else 1
 
 func _on_attack_hitbox_area_entered(area: Area2D) -> void:
-	if SwordTriggerObject.is_sword_trigger_object(area.get_parent()):
+	var parent := area.get_parent()
+	if not SwordTriggerObject.is_sword_trigger_object(parent):
+		return
+	if is_attacking:
+		parent.hit.emit(sign(parent.global_position.x - global_position.x))
+	else:
 		attack_hittable_objects.append(area.get_parent())
 
 func _on_attack_hitbox_area_exited(area: Area2D) -> void:

@@ -41,9 +41,10 @@ seeks_onto = 0
 speed = 450.0
 target = NodePath("..")
 
-[node name="ActiveCollisionController" type="Node" parent="." unique_id=495048712 node_paths=PackedStringArray("area")]
+[node name="ActiveCollisionController" type="Node" parent="." unique_id=495048712 node_paths=PackedStringArray("area", "body")]
 script = ExtResource("4_is0gl")
 area = NodePath("../AttackHitbox")
+body = NodePath("..")
 
 [node name="SwordHitbox" type="Area2D" parent="." unique_id=1569599197]
 visible = false

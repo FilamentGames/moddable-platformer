@@ -59,7 +59,7 @@ color = Color(1, 1, 0, 1)
 unique_name_in_owner = true
 position = Vector2(0, -21)
 sprite_frames = ExtResource("2_pvtfm")
-animation = &"stunned"
+animation = &"idle"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1239802489]

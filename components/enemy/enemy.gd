@@ -118,7 +118,7 @@ func _on_hitbox_body_entered(body):
 
 func _on_hitbox_area_entered(area: Area2D) -> void:
 	if area.get_collision_layer_value(7):
-		defeat.call_deferred(sign(area.global_position.x - global_position.x))
+		defeat.call_deferred(sign(global_position.x - area.global_position.x))
 
 func defeat(attack_sign: int = 0) -> void:
 	_hitbox.monitorable = false
