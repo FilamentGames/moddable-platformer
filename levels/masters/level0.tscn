@@ -59,6 +59,7 @@
 [ext_resource type="PackedScene" uid="uid://d342fcnp72jx1" path="res://components/babygodot/switch/switch.tscn" id="42_v4g46"]
 [ext_resource type="PackedScene" uid="uid://3jvl3cbr8eu3" path="res://components/babygodot/hittable/hittable_object.tscn" id="43_v4g46"]
 [ext_resource type="PackedScene" uid="uid://ci2y224l5trhk" path="res://components/babygodot/yarnspark/condition_types/parent_child_relationship_scroll_condition.tscn" id="45_33ble"]
+[ext_resource type="PackedScene" uid="uid://bsfos7i50c4ye" path="res://components/babygodot/yarnspark/condition_types/always_enabled_yarnspark_condition.tscn" id="47_6lr5j"]
 [ext_resource type="PackedScene" uid="uid://b5hpe7b55n7b8" path="res://components/babygodot/moving_path_node/moving_path_node.tscn" id="48_ioj4p"]
 [ext_resource type="PackedScene" uid="uid://cgxv5yqfnl7u" path="res://components/platform/animatable_platform/animatable_platform.tscn" id="49_33ble"]
 [ext_resource type="PackedScene" uid="uid://dhywn8qbdx6cc" path="res://components/babygodot/switch/subtypes/timed_switch.tscn" id="50_y8cc3"]
@@ -68,7 +69,7 @@
 [sub_resource type="Theme" id="Theme_ncwqi"]
 default_font_size = 64
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8cc3"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6lr5j"]
 resource_local_to_scene = true
 size = Vector2(94, 258)
 
@@ -81,17 +82,13 @@ _data = {
 }
 point_count = 6
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_6lr5j"]
-resource_local_to_scene = true
-size = Vector2(352, 369)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ioj4p"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_33ble"]
 resource_local_to_scene = true
-size = Vector2(324, 373)
+size = Vector2(352, 369)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xns2c"]
 resource_local_to_scene = true
@@ -102,6 +99,10 @@ resource_local_to_scene = true
 size = Vector2(324, 373)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8m0yn"]
+resource_local_to_scene = true
+size = Vector2(324, 373)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ncwqi"]
 resource_local_to_scene = true
 size = Vector2(413, 367)
 
@@ -447,19 +448,19 @@ _data = {
 &"open": SubResource("Animation_83ym3")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ncwqi"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6hj3"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_x6hj3"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2e8p"]
 resource_local_to_scene = true
 size = Vector2(384, 40)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_f2e8p"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eq0tf"]
 resource_local_to_scene = true
 size = Vector2(384, 128)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_eq0tf"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d38s"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
@@ -743,7 +744,7 @@ position = Vector2(4316.0005, 319)
 scale = Vector2(0.7200195, -0.5200013)
 
 [node name="CollisionShape2D" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_y8cc3")
+shape = SubResource("RectangleShape2D_6lr5j")
 
 [node name="SkipQuestTriggerBehavior" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="1" unique_id=1238036962]
 quest_line_identifier = "ProceedToKnitwitch"
@@ -1008,7 +1009,7 @@ position = Vector2(4401, 256)
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_6lr5j")
+shape = SubResource("RectangleShape2D_ioj4p")
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Platforms/BridgePlatform")]
@@ -1020,7 +1021,7 @@ scale = Vector2(1.800005, 1.3861381)
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_ioj4p")
+shape = SubResource("RectangleShape2D_33ble")
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Props/HittableObject")]
@@ -1030,7 +1031,7 @@ position = Vector2(8627, 244)
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(115, -57.5)
-shape = SubResource("RectangleShape2D_33ble")
+shape = SubResource("RectangleShape2D_xns2c")
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Collectibles/Yarnspark"), NodePath("../../../Platforms/Path2D/MovingPlatform")]
@@ -1054,9 +1055,11 @@ position = Vector2(0, -75)
 
 [node name="Collectibles" type="Node2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=1345472599]
 
-[node name="YarnSpark0" parent="Room02_BridgeAndSwitchPuzzles/Collectibles" unique_id=2086611064 groups=["yarnsparks"] instance=ExtResource("14_8jun3")]
+[node name="Yarnspark0" parent="Room02_BridgeAndSwitchPuzzles/Collectibles" unique_id=2086611064 instance=ExtResource("12_ycdye")]
+modulate = Color(0.78431374, 0, 0, 0.78431374)
 position = Vector2(8114, -158)
-can_i_get_the_yarnspark = true
+
+[node name="AlwaysEnabledYarnsparkCondition" parent="Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark0" unique_id=146440369 instance=ExtResource("47_6lr5j")]
 
 [node name="Yarnspark" parent="Room02_BridgeAndSwitchPuzzles/Collectibles" unique_id=1877353092 instance=ExtResource("12_ycdye")]
 position = Vector2(9928, 533)
@@ -1286,12 +1289,12 @@ position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
 
 [node name="SeekingHittableObject" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("56_g55af")]
-position = Vector2(9542, 302)
+position = Vector2(9542, 363.9988)
 seeks_onto = 2
 hittable = true
 
 [node name="SeekingHittableObject2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("56_g55af")]
-position = Vector2(9776, 300)
+position = Vector2(9776, 363.9989)
 seeks_onto = 2
 hittable = true
 
@@ -1309,7 +1312,7 @@ visible = false
 position = Vector2(6561, -310)
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_xns2c")
+shape = SubResource("RectangleShape2D_g55af")
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Collectibles/YarnSpark"), NodePath("../../../Props/TimedSwitch")]
@@ -1319,7 +1322,7 @@ visible = false
 position = Vector2(8747, 328)
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_g55af")
+shape = SubResource("RectangleShape2D_8m0yn")
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Props/SeekingHittableObject"), NodePath("../../../Props/SeekingHittableObject2")]
@@ -1807,7 +1810,7 @@ position = Vector2(8621, 385)
 
 [node name="CollisionShape2D" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(159.5, -54.5)
-shape = SubResource("RectangleShape2D_8m0yn")
+shape = SubResource("RectangleShape2D_ncwqi")
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Enemies/Enemy"), NodePath("../../../Enemies/Enemy2")]
@@ -2003,7 +2006,7 @@ position = Vector2(10749, 125)
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="0" unique_id=490838596]
 position = Vector2(-27, -893)
-shape = SubResource("RectangleShape2D_ncwqi")
+shape = SubResource("RectangleShape2D_x6hj3")
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../TileMaps/TileMapLayer_Stone"), NodePath("../../../Enemies/Enemy3")]
@@ -2251,12 +2254,12 @@ position = Vector2(11705, 66)
 visible = false
 
 [node name="AreaCollisionShape2D" parent="Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/Area2D" index="0" unique_id=2132855283]
-shape = SubResource("RectangleShape2D_x6hj3")
+shape = SubResource("RectangleShape2D_f2e8p")
 
 [node name="CollisionShape2D" parent="Room06_GiantMothBoss/Platforms/Platform/RigidBody2D" parent_id_path=PackedInt32Array(1827077928, 1856058631) index="1" unique_id=587124361]
 position = Vector2(-130, 0)
 scale = Vector2(0.31996095, 1)
-shape = SubResource("RectangleShape2D_f2e8p")
+shape = SubResource("RectangleShape2D_eq0tf")
 
 [node name="Grass91" type="Sprite2D" parent="Room06_GiantMothBoss/Platforms/Platform" unique_id=1718146956]
 position = Vector2(-163, -64)
@@ -2326,7 +2329,7 @@ position = Vector2(10928, -205)
 
 [node name="CollisionShape2D" parent="Room06_GiantMothBoss/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="0" unique_id=490838596]
 scale = Vector2(2.3872437, 0.0909362)
-shape = SubResource("RectangleShape2D_eq0tf")
+shape = SubResource("RectangleShape2D_2d38s")
 
 [node name="Behavior" parent="Room06_GiantMothBoss/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Platforms/Platform/RigidBody2D/CollisionShape2D")]

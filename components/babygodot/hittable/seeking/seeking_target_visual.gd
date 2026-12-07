@@ -45,4 +45,3 @@ func _find_next_target() -> Node2D:
 
 func _is_defeated_enemy(object: Node2D) -> bool:
 	return object is Enemy and "defeated" in object and object.defeated
-
