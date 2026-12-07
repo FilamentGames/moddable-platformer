@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cyhp2s5q1v3mg" path="res://components/babygodot/dialogue_box/dialogue_box.tscn" id="4_02tnr"]
 [ext_resource type="AudioStream" uid="uid://p0b3e0t7h8j3" path="res://assets/sounds/596541__tothrec2__large-wings-flapping-foley.ogg" id="4_mpawu"]
 [ext_resource type="PackedScene" uid="uid://b04d1ovc0l1yo" path="res://components/player/modulate_z_index_while_jumping.tscn" id="5_mpawu"]
+[ext_resource type="PackedScene" uid="uid://s85h31qj4eyl" path="res://components/player/player_stun_state.tscn" id="9_pxnim"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7x5a4"]
 radius = 31.0
@@ -127,6 +128,10 @@ one_shot = true
 editor_description = "This is a script that update's the players Z-Index while jumping so that they appear above foreground grass elements while jumping through platforms, but below them once they land."
 player = NodePath("..")
 
+[node name="PlayerStunState" parent="." unique_id=1204449931 node_paths=PackedStringArray("player") instance=ExtResource("9_pxnim")]
+player = NodePath("..")
+
+[connection signal="stunned" from="." to="PlayerStunState" method="activate"]
 [connection signal="body_entered" from="AttackHitbox" to="." method="_on_attack_hitbox_body_entered"]
 [connection signal="body_exited" from="AttackHitbox" to="." method="_on_attack_hitbox_body_exited"]
 [connection signal="area_entered" from="SwordTriggerHitbox" to="." method="_on_attack_hitbox_area_entered"]

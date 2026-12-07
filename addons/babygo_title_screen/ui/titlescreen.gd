@@ -31,6 +31,8 @@ func _start_new_game() -> void:
 	RestoreSavedPlayerPosition._loaded_player_position = true
 	GlobalQuests.quests._save_data_handler.clear_data()
 	GlobalQuests.quests.reset_progress()
+	for path: String in EditorInterface.get_open_scenes():
+		EditorInterface.reload_scene_from_path(path)
 	start()
 
 func _on_continue_button_pressed() -> void:

@@ -15,6 +15,7 @@ class_name HittableController
 
 signal move_state_changed(active: bool)
 
+var _preserve_y_velocity := true
 var _is_active := false
 var attack_sign := 1
 
@@ -37,7 +38,10 @@ func stop() -> void:
 
 func _process(_delta: float) -> void:
 	if _is_active:
+		var last_y_velocity: float = target.velocity.y
 		target.velocity = _get_velocity()
+		if _preserve_y_velocity:
+			target.velocity.y = last_y_velocity
 
 func _physics_process(delta: float) -> void:
 	if not _is_active:

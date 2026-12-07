@@ -239,6 +239,14 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_20dhc")
+}],
+"loop": 1,
+"name": &"stunned",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_rbevh")
 }, {
 "duration": 1.0,

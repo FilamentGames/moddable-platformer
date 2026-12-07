@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bsfos7i50c4ye"]
+
+[ext_resource type="Script" uid="uid://dth3s0f6u6e1y" path="res://components/babygodot/yarnspark/condition_types/always_enabled_yarnspark_condition.gd" id="1_t574k"]
+
+[node name="AlwaysEnabledYarnsparkCondition" type="Node" unique_id=146440369]
+script = ExtResource("1_t574k")
+metadata/_custom_type_script = "uid://7hb4bu7xtpga"

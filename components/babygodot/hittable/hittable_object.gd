@@ -23,7 +23,7 @@ func _ready() -> void:
 
 func _physics_process(_delta: float) -> void:
 	if use_gravity:
-		velocity.y = gravity
+		velocity.y += gravity * _delta
 	move_and_slide()
 
 	if is_on_wall():

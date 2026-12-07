@@ -1,13 +1,6 @@
 extends BabyGodotTest
 ## Tests for the PlayerDialogueComponent and Npc objects
 
-class MockPlayer extends CharacterBody2D:
-	var movement_locked := false
-	var control_locked := false
-	var turned_to_face := false
-
-	func turn_to_face_npc(_npc: Npc) -> void:
-		turned_to_face = true
 class NpcTesting extends Npc:
 	var trigger_type_used: int = -1
 

@@ -42,3 +42,9 @@ func test_it_tries_its_best_on_objects_not_in_a_scene():
 	node.name = "NotInScene"
 
 	assert_eq(UniqueSceneId.get_id(node), "NotInScene")
+
+func test_it_handles_a_situation_where_owner_is_null_but_parent_is_not_null():
+	var coin_8 := scene.find_child("Coin8")
+	coin_8.owner = null
+
+	assert_eq(UniqueSceneId.get_id(coin_8), scene_path + "%Coins/Coin8")

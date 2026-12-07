@@ -1,3 +1,4 @@
+@tool
 extends HittableController
 class_name SeekingHittableController
 ## Controls seeking behavior for "seeking" hittable objects
@@ -22,7 +23,10 @@ static var _seek_classes: Dictionary = {
 
 func _ready() -> void:
 	if not _current_scene:
-		_current_scene = get_tree().current_scene
+		if Engine.is_editor_hint():
+			_current_scene = get_tree().edited_scene_root
+		else:
+			_current_scene = get_tree().current_scene
 
 func on_hit(p_attack_sign: int = 1) -> void:
 	if seeks_onto != Targets.None:
@@ -59,10 +63,13 @@ func _get_closest_target_of_type(type) -> Node2D:
 	return closest_target
 
 func _process(_delta: float) -> void:
+	if Engine.is_editor_hint():
+		return
 	if _is_active:
 		if _seek_target:
 			if seeks_onto == Targets.Switches and target.global_position.distance_squared_to(_seek_target.global_position) <= SWITCH_DISTANCE_TILL_STOP_SQUARED:
 				stop()
 			elif seeks_onto == Targets.Enemies and _seek_target.defeated:
 				stop()
+	_preserve_y_velocity = _is_active and _seek_target
 	super(_delta)

@@ -115,6 +115,9 @@ var global_lives_initialized := false
 ## Similar to movement_locked, but still allows the player to be affected by gravity and other physics.
 var control_locked := false
 
+## If the player is stunned. Actual processing of the stun state is done in `PlayerStunState`, but this variable is used for handling the sprite.
+var is_stunned := false
+
 ## The position the camera was at when the player was defeated.
 var _defeated_camera_position: Vector2 = Vector2.ZERO
 #endregion
@@ -135,6 +138,8 @@ static var last_checkpoint_position: Vector2 = Vector2.ZERO
 @onready var _defeated_timer: Timer = %DefeatedTimer
 #endregion
 
+## Emitted when the player is stunned (tries to attack a shielded enemy)
+signal stunned(push_sign: int)
 
 #region Custom property-setting functions used by exported variables
 func _set_sprite_frames(new_sprite_frames):
@@ -298,7 +303,11 @@ func _attack():
 		_attack_hitbox.monitorable = true
 		for target in attack_hitbox_targets:
 			## Defeat all enemies immediately on the start of the attack so it feels responsive.
-			target.defeat(sign(target.global_position.x - global_position.x))
+			var _sign: int = sign(target.global_position.x - global_position.x)
+			target.defeat(_sign)
+			if "defeated" in target and not target.defeated:
+				stunned.emit(-_sign)
+				target.stop.call_deferred()
 		for target in attack_hittable_objects:
 			target.hit.emit(sign(target.global_position.x - global_position.x))
 		attack_hitbox_targets.clear()
@@ -314,6 +323,15 @@ func _attack():
 func _physics_process(delta):
 	# Don't move if there are no lives left.
 	if Global.lives <= 0:
+		return
+
+	if is_stunned:
+		is_attacking = false
+		_attack_hitbox.visible = false
+		_attack_hitbox.monitorable = false
+		_sprite.play("stunned")
+		_sprite.flip_h = velocity.x > 0
+		move_and_slide()
 		return
 
 	if movement_locked:
@@ -455,7 +473,12 @@ func turn_to_face_npc(npc: Npc) -> void:
 	_attack_hitbox.scale.x = -1 if _sprite.flip_h else 1
 
 func _on_attack_hitbox_area_entered(area: Area2D) -> void:
-	if SwordTriggerObject.is_sword_trigger_object(area.get_parent()):
+	var parent := area.get_parent()
+	if not SwordTriggerObject.is_sword_trigger_object(parent):
+		return
+	if is_attacking:
+		parent.hit.emit(sign(parent.global_position.x - global_position.x))
+	else:
 		attack_hittable_objects.append(area.get_parent())
 
 func _on_attack_hitbox_area_exited(area: Area2D) -> void:

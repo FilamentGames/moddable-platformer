@@ -6,11 +6,19 @@ class_name UniqueSceneId
 const delimeter := "%"
 
 static func get_id(node: Node) -> String:
-	if not node.owner or not node.owner.scene_file_path:
+	var owner := _try_get_owner(node)
+	if not owner or not owner.scene_file_path:
 		return node.name
-	var scene_path := node.owner.scene_file_path
-	var node_path := str(node.owner.get_path_to(node))
+	var scene_path := owner.scene_file_path
+	var node_path := str(owner.get_path_to(node))
 	return scene_path + delimeter + node_path
+
+static func _try_get_owner(node: Node) -> Node:
+	var owner := node.owner
+	var parent := node.get_parent()
+	if parent and not owner:
+		owner = parent.owner
+	return owner
 
 static func find_by_id(scene: Node, unique_id: String) -> Node:
 	var pieces := unique_id.split(delimeter)

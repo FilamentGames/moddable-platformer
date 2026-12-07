@@ -32,11 +32,14 @@ var defeated := false
 
 var on_screen := false
 
+var stopped := false
+
 @onready var _sprite := %AnimatedSprite2D
 @onready var _left_ray := %LeftRay
 @onready var _right_ray := %RightRay
 @onready var _body_collision: CollisionShape2D = %CollisionShape2D
 @onready var _hitbox: Area2D = %Hitbox
+@onready var _stun_timer: Timer = %StunTimer
 
 var _reset_on_unpause: ResetOnUnpause
 var _default_anim_name: StringName
@@ -59,6 +62,7 @@ func _ready():
 
 func _reset_after_defeat() -> void:
 	defeated = false
+	stopped = false
 	velocity.x = 0
 	velocity.y = 0
 	_hitbox.monitorable = true
@@ -86,6 +90,9 @@ func _physics_process(delta):
 		elif direction == 1 and not _right_ray.is_colliding():
 			direction = -1
 
+	if stopped:
+		return
+
 	velocity.x = direction * speed
 
 	_sprite.flip_h = velocity.x < 0
@@ -110,11 +117,8 @@ func _on_hitbox_body_entered(body):
 
 
 func _on_hitbox_area_entered(area: Area2D) -> void:
-	if area.get_collision_layer_value(5):
-		player_loses_life = false
-		queue_free()
-	elif area.get_collision_layer_value(7):
-		defeat.call_deferred(sign(area.global_position.x - global_position.x))
+	if area.get_collision_layer_value(7):
+		defeat.call_deferred(sign(global_position.x - area.global_position.x))
 
 func defeat(attack_sign: int = 0) -> void:
 	_hitbox.monitorable = false
@@ -133,3 +137,18 @@ func _on_visible_on_screen_notifier_2d_screen_exited() -> void:
 
 func _on_visible_on_screen_notifier_2d_screen_entered() -> void:
 	on_screen = true
+
+## Stop the enemy (e.g. the player attacked a shielded enemy)
+func stop() -> void:
+	stopped = true
+	_sprite.stop()
+	_stun_timer.start()
+	var anim_player := EnemyStunAnimationPlayer.new()
+	anim_player.enemy_sprite = _sprite as AnimatedSprite2D
+	anim_player.stun_timer = _stun_timer
+	add_child(anim_player)
+
+## Un-stops the enemy
+func resume() -> void:
+	stopped = false
+	_sprite.play(_default_anim_name)

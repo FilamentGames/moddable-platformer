@@ -11,10 +11,13 @@ crossfade_duration = 0.5
 
 [node name="PlayMusic" type="AudioStreamPlayer" parent="." unique_id=1130070343]
 stream = ExtResource("1_q436f")
+volume_db = inf_neg
 bus = &"PlayMusic"
+playback_type = 1
 parameters/looping = true
 
 [node name="EditMusic" type="AudioStreamPlayer" parent="." unique_id=1019074]
 stream = ExtResource("1_q436f")
 bus = &"EditMusic"
+playback_type = 1
 parameters/looping = true

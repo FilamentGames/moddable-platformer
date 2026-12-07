@@ -130,4 +130,7 @@ rotation = -0.0010976944
 [node name="StoryvoreEnemy2" parent="." unique_id=2006130466 instance=ExtResource("21_3l80m")]
 position = Vector2(3315, 374)
 
+[node name="HittableObject5" parent="." unique_id=1572979346 instance=ExtResource("10_hhs2l")]
+position = Vector2(2989, 366)
+
 [connection signal="on_toggle" from="Switch" to="PlaceholderSwitchGate" method="on_toggle"]

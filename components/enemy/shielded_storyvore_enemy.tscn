@@ -3,6 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://dbaal2g7b8ub0" path="res://components/enemy/storyvore_enemy.tscn" id="1_qseeg"]
 [ext_resource type="Script" uid="uid://fo0etihleu4n" path="res://components/enemy/enemy_with_shield.gd" id="2_ca7uv"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
+size = Vector2(46, 90)
+
 [node name="StoryvoreEnemy" unique_id=834529607 instance=ExtResource("1_qseeg")]
 script = ExtResource("2_ca7uv")
 
@@ -17,3 +20,14 @@ offset_right = 64.87912
 offset_bottom = -37.93916
 scale = Vector2(0.6444751, 1.7430186)
 color = Color(0, 0, 0.59, 0.38039216)
+
+[node name="ShieldAttackHitbox" type="Area2D" parent="ShieldParent" index="1" unique_id=1796349683]
+position = Vector2(51, -45)
+collision_layer = 0
+collision_mask = 32
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShieldParent/ShieldAttackHitbox" index="0" unique_id=429730265]
+shape = SubResource("RectangleShape2D_hmpfs")
+
+[connection signal="area_entered" from="ShieldParent/ShieldAttackHitbox" to="." method="_on_shield_attack_hitbox_area_entered"]

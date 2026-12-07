@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bw33154v0016"]
+
+[ext_resource type="Script" uid="uid://dlf4q61mqejml" path="res://components/babygodot/hittable/seeking/seeking_target_visual.gd" id="1_ehk50"]
+
+[node name="SeekingTargetVisual" type="Node2D" unique_id=1050469864]
+script = ExtResource("1_ehk50")
