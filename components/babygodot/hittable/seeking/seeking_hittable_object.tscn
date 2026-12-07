@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://blaby3fu7jxcf" path="res://components/babygodot/hittable/hittable_controller.tscn" id="2_4ixhu"]
 [ext_resource type="Script" uid="uid://dro7xxt7xoy2j" path="res://components/babygodot/hittable/seeking/seeking_hittable_controller.gd" id="3_7dm0m"]
 [ext_resource type="Script" uid="uid://ca5d8gptpow1e" path="res://components/babygodot/hittable/hittable_active_collision_controller.gd" id="4_is0gl"]
+[ext_resource type="PackedScene" uid="uid://bw33154v0016" path="res://components/babygodot/hittable/seeking/seeking_target_visual.tscn" id="5_hqdey"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(40, 40)
@@ -64,6 +65,11 @@ collision_mask = 8
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=1451109115]
 shape = SubResource("CircleShape2D_is0gl")
 debug_color = Color(0.99428815, 0, 0.23171434, 0.41960785)
+
+[node name="SeekingTargetVisual" parent="." unique_id=1050469864 node_paths=PackedStringArray("controller") instance=ExtResource("5_hqdey")]
+top_level = true
+controller = NodePath("../HittableController")
+line_color = Color(0, 0, 0, 0.8)
 
 [connection signal="_do_hit" from="." to="HittableController" method="on_hit"]
 [connection signal="changed_seeking_target" from="." to="HittableController" method="change_target"]

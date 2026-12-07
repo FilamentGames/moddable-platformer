@@ -1,3 +1,4 @@
+@tool
 extends HittableObject
 class_name SeekingHittableObject
 
