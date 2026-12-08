@@ -87,6 +87,8 @@ var _save_data_handler: SaveDataHandler
 
 var _unlocked_docks: Set = Set.new()
 
+var _inspector_properties: Dictionary
+
 ## Used for saving changes made in the current play session in case the player refreshes before pausing.
 var _play_session_state: Dictionary = {}
 

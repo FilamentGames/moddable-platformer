@@ -117,3 +117,13 @@ static func swap_node_with_prefab(node: Node, prefab_path: String) -> void:
 
 static func set_node_property(node: Node, property_path: String, value: Variant) -> void:
 	_send_message_static("set_node_property", [-1, UniqueSceneId.get_id(node), property_path, value])
+
+static func set_inspector_properties_editable(properties: Array[StringName], editable: bool) -> void:
+	if properties.is_empty():
+		return
+	_send_message_static("set_inspector_properties_editable", [-1, properties, editable])
+
+static func set_inspector_properties_visible(properties: Array[StringName], visible: bool) -> void:
+	if properties.is_empty():
+		return
+	_send_message_static("set_inspector_properties_visible", [-1, properties, visible])
