@@ -1049,8 +1049,9 @@ scale = Vector2(1.800005, 1.3861381)
 position = Vector2(129, -55.5)
 shape = SubResource("RectangleShape2D_33ble")
 
-[node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+[node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Props/HittableObject")]
+remove_objects = [NodePath("../../../../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../../../Platforms/BridgePlatform")]
 
 [node name="ChangeEditableObjectsTrigger_StartScrollPuzzle2" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1790940287 groups=["triggers"] instance=ExtResource("14_m7dqe")]
 visible = false
@@ -1847,8 +1848,9 @@ position = Vector2(8621, 385)
 position = Vector2(159.5, -54.5)
 shape = SubResource("RectangleShape2D_ncwqi")
 
-[node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+[node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Enemies/Enemy"), NodePath("../../../Enemies/Enemy2")]
+remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2")]
 
 [node name="NPCs" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1257661006]
 
