@@ -734,12 +734,10 @@ visible = false
 position = Vector2(2238, 518)
 
 [node name="QuestScriptTrigger_ReachedRockPuzzle" parent="Room01_IntroAndRockPuzzle/Triggers" unique_id=1651920811 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
 position = Vector2(3943.0002, 159)
 scale = Vector2(5.301431, 2.9200006)
 
 [node name="ForceQuestProgressTrigger_SolvedRockPuzzle" parent="Room01_IntroAndRockPuzzle/Triggers" unique_id=1381343308 groups=["triggers"] instance=ExtResource("17_foth1")]
-visible = false
 position = Vector2(4316.0005, 319)
 scale = Vector2(0.7200195, -0.5200013)
 
@@ -999,7 +997,6 @@ visible = false
 position = Vector2(4673, 184)
 
 [node name="QuestScriptTrigger_ReachedRotatePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=166743452 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
 position = Vector2(4723.0005, 184.00002)
 scale = Vector2(2.5600097, 2.6)
 
@@ -1027,6 +1024,7 @@ shape = SubResource("RectangleShape2D_33ble")
 add_objects = [NodePath("../../../Props/HittableObject")]
 
 [node name="ChangeEditableObjectsTrigger_StartScrollPuzzle2" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1790940287 groups=["triggers"] instance=ExtResource("14_m7dqe")]
+visible = false
 position = Vector2(8627, 244)
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
@@ -1303,7 +1301,6 @@ hittable = true
 position = Vector2(6554, -324)
 
 [node name="QuestScriptTrigger_ReachedScrollPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=286924423 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
 position = Vector2(6420, -200)
 
 [node name="ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=422413793 groups=["triggers"] instance=ExtResource("14_m7dqe")]
@@ -1794,12 +1791,10 @@ visible = false
 position = Vector2(8965, -410)
 
 [node name="QuestScriptTrigger_ReachedTwoScrollsPuzzle" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=814843015 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
 position = Vector2(8599, 355)
 scale = Vector2(1, 1.8800012)
 
 [node name="QuestScriptTrigger_ReachedTilePuzzle" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=1927004304 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
 position = Vector2(10722, -712)
 scale = Vector2(1.0623868, 12.631851)
 
@@ -1995,7 +1990,6 @@ libraries/ = SubResource("AnimationLibrary_83ym3")
 position = Vector2(10987, 65)
 
 [node name="QuestScriptTrigger_SolvedTilePuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
 position = Vector2(12724, -204)
 scale = Vector2(3.7999609, 1)
 
@@ -2321,9 +2315,11 @@ text = "Beware the phantom ledge..."
 [node name="Triggers" type="Node2D" parent="Room06_GiantMothBoss" unique_id=2120093402]
 
 [node name="ScreenShakeTrigger5" parent="Room06_GiantMothBoss/Triggers" unique_id=440247938 groups=["triggers"] instance=ExtResource("15_0aei4")]
+visible = false
 position = Vector2(12609, -254)
 
 [node name="ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=2110507854 groups=["triggers"] instance=ExtResource("14_m7dqe")]
+visible = false
 position = Vector2(10928, -205)
 
 [node name="CollisionShape2D" parent="Room06_GiantMothBoss/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="0" unique_id=490838596]
