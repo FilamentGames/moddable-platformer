@@ -75,6 +75,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 [sub_resource type="Resource" id="Resource_apt4s"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "The YarnSpark should follow the platform like a child follows its parent."
+progress_method = 4
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_dt6hy"]
