@@ -22,6 +22,13 @@ var _editor_unlock_state: Dictionary = {
 	"scene_tree": false,
 }
 
+var _inspector_properties: Dictionary = {
+	"unlocked": [],
+	"locked": [],
+	"hidden": [],
+	"visible": [],
+}
+
 func _has_capture(capture):
 	return capture == prefix
 
@@ -125,6 +132,16 @@ func _capture(message, data, session_id):
 			})
 			_save_session_data()
 			return true
+		"set_inspector_properties_editable":
+			BabyGodotInspectorUnlocks.set_property_array_unlocked(data[1], data[2])
+			var target_arr: Array = _inspector_properties["unlocked"] if data[2] else _inspector_properties["locked"]
+			target_arr.append_array(data[1])
+			return true
+		"set_inspector_properties_visible":
+			BabyGodotInspectorUnlocks.set_property_array_visible(data[1], data[2])
+			var target_arr: Array = _inspector_properties["visible"] if data[2] else _inspector_properties["hidden"]
+			target_arr.append_array(data[1])
+			return true
 	return false
 
 func _setup_session(session_id):
@@ -156,6 +173,9 @@ func _on_session_start() -> void:
 	GlobalQuests.quests.hide_bottom_panel()
 	GlobalQuests.quests.mode_switched.emit()
 	GlobalQuests.quests.music.crossfade_tracks(MusicManager.Mode.PLAY_MODE)
+
+	if GlobalQuests.quests._inspector_properties:
+		_inspector_properties = GlobalQuests.quests._inspector_properties
 
 func _on_session_continue(session_id: int) -> void:
 	_on_session_start()

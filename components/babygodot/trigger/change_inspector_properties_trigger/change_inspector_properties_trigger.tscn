@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dlkhl05lphpqo"]
+
+[ext_resource type="Script" uid="uid://cp33t0t183je" path="res://components/babygodot/trigger/change_inspector_properties_trigger/change_inspector_properties_trigger_behavior.gd" id="1_76cst"]
+
+[node name="ChangeInspectorPropertiesTrigger" type="Node" unique_id=8048684]
+script = ExtResource("1_76cst")
+metadata/_custom_type_script = "uid://7hb4bu7xtpga"
