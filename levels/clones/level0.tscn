@@ -241,12 +241,12 @@ node = NodePath("Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/CollisionSh
 [sub_resource type="Resource" id="Resource_8g6e6"]
 script = ExtResource("4_2d8dw")
 node = NodePath("EditableNodeList")
-dependencies = Array[NodePath]([NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/CollisionShape2D")])
+dependencies = [NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/CollisionShape2D")]
 
 [sub_resource type="Theme" id="Theme_ncwqi"]
 default_font_size = 64
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_qlpu5"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n2vjn"]
 resource_local_to_scene = true
 size = Vector2(94, 258)
 
@@ -259,27 +259,27 @@ _data = {
 }
 point_count = 6
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_eg3aj"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ovnls"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8m1u"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4bour"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_4nsep"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d8dw"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_sjfxr"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2h05j"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cveeh"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m8hul"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsdxu"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mlbs2"]
 resource_local_to_scene = true
 size = Vector2(413, 367)
 
@@ -625,25 +625,25 @@ _data = {
 &"open": SubResource("Animation_83ym3")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2m1k"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xuycu"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvsiw"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ypkbb"]
 resource_local_to_scene = true
 size = Vector2(384, 40)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c5j5x"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1nw5v"]
 resource_local_to_scene = true
 size = Vector2(384, 128)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c81hp"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8s37o"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
 [node name="Main" type="Node2D" unique_id=1511591426]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=1090713907]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=2041065710]
 script = ExtResource("1_n2vjn")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=280926474 node_paths=PackedStringArray("nodes")]
@@ -651,7 +651,7 @@ script = ExtResource("2_ovnls")
 nodes = [NodePath("../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../Player")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=1425456711]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=1244337878]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("3_4bour")
 watched_nodes = Array[ExtResource("4_2d8dw")]([SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o"), SubResource("Resource_8g6e6")])
@@ -981,11 +981,13 @@ position = Vector2(2238, 518)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedRockPuzzle" parent="Room01_IntroAndRockPuzzle/Triggers" unique_id=1651920811 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
 position = Vector2(3943.0002, 159)
 scale = Vector2(5.301431, 2.9200006)
 metadata/_edit_lock_ = true
 
 [node name="ForceQuestProgressTrigger_SolvedRockPuzzle" parent="Room01_IntroAndRockPuzzle/Triggers" unique_id=1381343308 groups=["triggers"] instance=ExtResource("29_57xpr")]
+visible = false
 position = Vector2(4316.0005, 319)
 scale = Vector2(0.7200195, -0.5200013)
 metadata/_edit_lock_ = true
@@ -993,7 +995,7 @@ metadata/_edit_lock_ = true
 [node name="CollisionShape2D" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="0" unique_id=490838596]
 position = Vector2(-29.166553, 0)
 scale = Vector2(1.6666486, 1)
-shape = SubResource("RectangleShape2D_qlpu5")
+shape = SubResource("RectangleShape2D_n2vjn")
 metadata/_edit_lock_ = true
 
 [node name="SkipQuestTriggerBehavior" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="1" unique_id=1238036962]
@@ -1332,12 +1334,26 @@ position = Vector2(4673, 184)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedHittableObject" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1019056581 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
 position = Vector2(2401, 182)
 scale = Vector2(2.5600097, 2.6)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedRotatePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=166743452 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
 position = Vector2(4411.0005, 184.00002)
+scale = Vector2(2.5600097, 2.6)
+metadata/_edit_lock_ = true
+
+[node name="QuestScriptTrigger_ReachedScalePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=409552972 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
+position = Vector2(6513.0005, 184.00002)
+scale = Vector2(2.5600097, 2.6)
+metadata/_edit_lock_ = true
+
+[node name="QuestScriptTrigger_ReachedParentChildPuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1845545397 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
+position = Vector2(8695, 184.00002)
 scale = Vector2(2.5600097, 2.6)
 metadata/_edit_lock_ = true
 
@@ -1348,7 +1364,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_eg3aj")
+shape = SubResource("RectangleShape2D_ovnls")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1363,7 +1379,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_j8m1u")
+shape = SubResource("RectangleShape2D_4bour")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1377,7 +1393,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(115, -57.5)
-shape = SubResource("RectangleShape2D_4nsep")
+shape = SubResource("RectangleShape2D_2d8dw")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1726,8 +1742,16 @@ metadata/_edit_lock_ = true
 position = Vector2(8750, 316)
 metadata/_edit_lock_ = true
 
-[node name="QuestScriptTrigger_ReachedScrollPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=286924423 groups=["triggers"] instance=ExtResource("28_qyp0h")]
-position = Vector2(6420, -200)
+[node name="QuestScriptTrigger_ReachedGetYarnsparkPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=286924423 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
+position = Vector2(6447, -262)
+scale = Vector2(1.9250565, 1.7524921)
+metadata/_edit_lock_ = true
+
+[node name="QuestScriptTrigger_ReachedSeekingHittablePuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=1280736903 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
+position = Vector2(8686.001, 284)
+scale = Vector2(2.2000017, 2.9600024)
 metadata/_edit_lock_ = true
 
 [node name="ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=422413793 groups=["triggers"] instance=ExtResource("47_c2m1k")]
@@ -1736,7 +1760,7 @@ position = Vector2(6561, -310)
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_sjfxr")
+shape = SubResource("RectangleShape2D_2h05j")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1749,7 +1773,7 @@ position = Vector2(8747, 328)
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_cveeh")
+shape = SubResource("RectangleShape2D_m8hul")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -2336,11 +2360,13 @@ position = Vector2(8965, -410)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedTwoScrollsPuzzle" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=814843015 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
 position = Vector2(8599, 355)
 scale = Vector2(1, 1.8800012)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedTilePuzzle" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=1927004304 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
 position = Vector2(10722, -712)
 scale = Vector2(1.0623868, 12.631851)
 metadata/_edit_lock_ = true
@@ -2352,7 +2378,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(159.5, -54.5)
-shape = SubResource("RectangleShape2D_tsdxu")
+shape = SubResource("RectangleShape2D_mlbs2")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -2689,15 +2715,6 @@ metadata/_edit_lock_ = true
 position = Vector2(10987, 65)
 metadata/_edit_lock_ = true
 
-[node name="Checkpoint6" parent="Room05_PaintPuzzle/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("26_fw5q1")]
-position = Vector2(13032, -320)
-metadata/_edit_lock_ = true
-
-[node name="QuestScriptTrigger_SolvedTilePuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("28_qyp0h")]
-position = Vector2(12724, -204)
-scale = Vector2(3.7999609, 1)
-metadata/_edit_lock_ = true
-
 [node name="ChangeEditableObjectsTrigger_StartTilePuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=2100137793 groups=["triggers"] instance=ExtResource("47_c2m1k")]
 visible = false
 position = Vector2(10749, 125)
@@ -2705,7 +2722,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="0" unique_id=490838596]
 position = Vector2(-27, -893)
-shape = SubResource("RectangleShape2D_c2m1k")
+shape = SubResource("RectangleShape2D_xuycu")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -3014,13 +3031,13 @@ visible = false
 metadata/_edit_lock_ = true
 
 [node name="AreaCollisionShape2D" parent="Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/Area2D" index="0" unique_id=2132855283]
-shape = SubResource("RectangleShape2D_lvsiw")
+shape = SubResource("RectangleShape2D_ypkbb")
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room06_GiantMothBoss/Platforms/Platform/RigidBody2D" index="1" unique_id=587124361]
 position = Vector2(-130, 0)
 scale = Vector2(0.31996095, 1)
-shape = SubResource("RectangleShape2D_c5j5x")
+shape = SubResource("RectangleShape2D_1nw5v")
 metadata/_edit_lock_ = true
 
 [node name="Sprites" parent="Room06_GiantMothBoss/Platforms/Platform/RigidBody2D" index="2" unique_id=1902982461]
@@ -3102,6 +3119,22 @@ metadata/_edit_lock_ = true
 [node name="Triggers" type="Node2D" parent="Room06_GiantMothBoss" unique_id=2120093402]
 metadata/_edit_lock_ = true
 
+[node name="Checkpoint6" parent="Room06_GiantMothBoss/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("26_fw5q1")]
+position = Vector2(10983, -320)
+metadata/_edit_lock_ = true
+
+[node name="QuestScriptTrigger_ReachedPhantomPlatformPuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
+position = Vector2(10955, -332)
+scale = Vector2(3.7999609, 2.600001)
+metadata/_edit_lock_ = true
+
+[node name="QuestScriptTrigger_SolvedTilePuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=781932502 groups=["triggers"] instance=ExtResource("28_qyp0h")]
+visible = false
+position = Vector2(12637, -204)
+scale = Vector2(3.7999609, 1)
+metadata/_edit_lock_ = true
+
 [node name="ScreenShakeTrigger5" parent="Room06_GiantMothBoss/Triggers" unique_id=440247938 groups=["triggers"] instance=ExtResource("27_ucnsv")]
 visible = false
 position = Vector2(12609, -254)
@@ -3114,7 +3147,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room06_GiantMothBoss/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="0" unique_id=490838596]
 scale = Vector2(2.3872437, 0.0909362)
-shape = SubResource("RectangleShape2D_c81hp")
+shape = SubResource("RectangleShape2D_8s37o")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room06_GiantMothBoss/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -3166,7 +3199,7 @@ position = Vector2(14875, -19)
 metadata/_edit_lock_ = true
 
 [node name="Player" parent="." unique_id=1041196418 instance=ExtResource("66_0uym0")]
-position = Vector2(361, 597)
+position = Vector2(6850.0103, 383.92514)
 collision_mask = 7
 sprite_frames = ExtResource("67_c5yfl")
 jump_velocity = 850.0
@@ -3178,7 +3211,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=1518029484 instance=ExtResource("25_tkbxy")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=1914303106 instance=ExtResource("25_tkbxy")]
 metadata/_edit_lock_ = true
 
 [node name="Hud" parent="." unique_id=1514961890 instance=ExtResource("68_f8q53")]
