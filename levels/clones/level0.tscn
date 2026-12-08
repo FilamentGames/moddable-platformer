@@ -643,7 +643,7 @@ size = Vector2(40, 2044)
 
 [node name="Main" type="Node2D" unique_id=1511591426]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=1931492511]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=1170909115]
 script = ExtResource("1_n2vjn")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=280926474 node_paths=PackedStringArray("nodes")]
@@ -651,7 +651,7 @@ script = ExtResource("2_ovnls")
 nodes = [NodePath("../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../Player")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=438754946]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=204830507]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("3_4bour")
 watched_nodes = Array[ExtResource("4_2d8dw")]([SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o"), SubResource("Resource_8g6e6")])
@@ -3120,7 +3120,7 @@ metadata/_edit_lock_ = true
 metadata/_edit_lock_ = true
 
 [node name="Checkpoint6" parent="Room06_GiantMothBoss/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("26_fw5q1")]
-position = Vector2(10983, -320)
+position = Vector2(10983, -323)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedPhantomPlatformPuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("28_qyp0h")]
@@ -3211,7 +3211,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=1826191940 instance=ExtResource("25_tkbxy")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=1258223040 instance=ExtResource("25_tkbxy")]
 metadata/_edit_lock_ = true
 
 [node name="Hud" parent="." unique_id=1514961890 instance=ExtResource("68_f8q53")]

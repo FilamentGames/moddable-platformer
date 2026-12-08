@@ -2352,7 +2352,7 @@ text = "Beware the phantom ledge..."
 [node name="Triggers" type="Node2D" parent="Room06_GiantMothBoss" unique_id=2120093402]
 
 [node name="Checkpoint6" parent="Room06_GiantMothBoss/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
-position = Vector2(10983, -320)
+position = Vector2(10983, -323)
 
 [node name="QuestScriptTrigger_ReachedPhantomPlatformPuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("9_58r63")]
 visible = false
