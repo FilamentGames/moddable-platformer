@@ -742,6 +742,8 @@ position = Vector2(4316.0005, 319)
 scale = Vector2(0.7200195, -0.5200013)
 
 [node name="CollisionShape2D" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="0" unique_id=490838596]
+position = Vector2(-29.166553, 0)
+scale = Vector2(1.6666486, 1)
 shape = SubResource("RectangleShape2D_6lr5j")
 
 [node name="SkipQuestTriggerBehavior" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="1" unique_id=1238036962]
@@ -990,14 +992,27 @@ hittable = true
 [node name="Triggers" type="Node2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=2048539897]
 
 [node name="Checkpoint2" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=182555001 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
-position = Vector2(4500, 190)
+position = Vector2(2405, 190)
+
+[node name="Checkpoint3" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=806056744 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(4452, 190)
+
+[node name="Checkpoint4" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=77572554 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(6556, 190)
+
+[node name="Checkpoint5" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1556279952 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(8743, 190)
 
 [node name="ScreenShakeTrigger3" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1434990298 groups=["triggers"] instance=ExtResource("15_0aei4")]
 visible = false
 position = Vector2(4673, 184)
 
+[node name="QuestScriptTrigger_ReachedHittableObject" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1019056581 groups=["triggers"] instance=ExtResource("9_58r63")]
+position = Vector2(2401, 182)
+scale = Vector2(2.5600097, 2.6)
+
 [node name="QuestScriptTrigger_ReachedRotatePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=166743452 groups=["triggers"] instance=ExtResource("9_58r63")]
-position = Vector2(4723.0005, 184.00002)
+position = Vector2(4411.0005, 184.00002)
 scale = Vector2(2.5600097, 2.6)
 
 [node name="ChangeEditableObjectsTrigger_StartRotatePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=419466133 groups=["triggers"] instance=ExtResource("14_m7dqe")]
@@ -1299,6 +1314,9 @@ hittable = true
 
 [node name="Checkpoint3" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=535871779 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
 position = Vector2(6554, -324)
+
+[node name="Checkpoint4" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=10768144 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(8750, 316)
 
 [node name="QuestScriptTrigger_ReachedScrollPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=286924423 groups=["triggers"] instance=ExtResource("9_58r63")]
 position = Vector2(6420, -200)
@@ -1784,7 +1802,7 @@ text = "Tile painters only beyond this point! [img=20]res://assets/text_icons/up
 [node name="Triggers" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1241062468]
 
 [node name="Checkpoint4" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=980201351 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
-position = Vector2(8811, 319)
+position = Vector2(8680, 319)
 
 [node name="ScreenShakeTrigger4" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=1041071259 groups=["triggers"] instance=ExtResource("15_0aei4")]
 visible = false
@@ -1988,6 +2006,9 @@ libraries/ = SubResource("AnimationLibrary_83ym3")
 
 [node name="Checkpoint5" parent="Room05_PaintPuzzle/Triggers" unique_id=1077397314 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
 position = Vector2(10987, 65)
+
+[node name="Checkpoint6" parent="Room05_PaintPuzzle/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(13032, -320)
 
 [node name="QuestScriptTrigger_SolvedTilePuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("9_58r63")]
 position = Vector2(12724, -204)
