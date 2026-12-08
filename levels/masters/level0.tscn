@@ -977,11 +977,11 @@ position = Vector2(4724, 385)
 text = "Bridge closed for repair"
 
 [node name="Sign_Scale" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1841370265 groups=["signs"] instance=ExtResource("11_q0xf2")]
-position = Vector2(7804, 1)
+position = Vector2(7622, 1)
 text = "Clearance of 1.0 meters below the gate"
 
 [node name="HittableObject" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1845041128 groups=["editable"] instance=ExtResource("43_v4g46")]
-position = Vector2(7689, -52)
+position = Vector2(7781, -52)
 scale = Vector2(2, 2)
 hittable = true
 
@@ -1056,7 +1056,6 @@ position = Vector2(0, -75)
 [node name="Collectibles" type="Node2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=1345472599]
 
 [node name="Yarnspark0" parent="Room02_BridgeAndSwitchPuzzles/Collectibles" unique_id=2086611064 instance=ExtResource("12_ycdye")]
-modulate = Color(0.78431374, 0, 0, 0.78431374)
 position = Vector2(8114, -158)
 
 [node name="AlwaysEnabledYarnsparkCondition" parent="Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark0" unique_id=146440369 instance=ExtResource("47_6lr5j")]
@@ -1289,12 +1288,12 @@ position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
 
 [node name="SeekingHittableObject" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("56_g55af")]
-position = Vector2(9542, 363.9988)
+position = Vector2(9542, 363.99896)
 seeks_onto = 2
 hittable = true
 
 [node name="SeekingHittableObject2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("56_g55af")]
-position = Vector2(9776, 363.9989)
+position = Vector2(9776, 363.99896)
 seeks_onto = 2
 hittable = true
 
@@ -1371,18 +1370,18 @@ position = Vector2(0, -75)
 position = Vector2(6878, 981)
 
 [node name="InspectorPowerup" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=459242062 groups=["powerups"] instance=ExtResource("16_m7dqe")]
-position = Vector2(7382, 183)
+position = Vector2(6980, 183)
 
 [node name="Coin18" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1295739469 instance=ExtResource("6_qy02x")]
-position = Vector2(6980, 176)
+position = Vector2(7136, 176)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin43" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1119710353 instance=ExtResource("6_qy02x")]
-position = Vector2(7243, 171)
+position = Vector2(7399, 171)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin44" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=217978787 instance=ExtResource("6_qy02x")]
-position = Vector2(7115, 171)
+position = Vector2(7271, 171)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin19" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1095254317 instance=ExtResource("6_qy02x")]
