@@ -26,3 +26,6 @@ signal celebration_animation()
 
 ## Emitted when the game is resumed from edit mode
 signal game_unpaused()
+
+## Emitted when the debugger responds with the audio bus volumes
+signal audio_bus_volumes(volumes: Array)

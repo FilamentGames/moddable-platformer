@@ -142,6 +142,12 @@ func _capture(message, data, session_id):
 			var target_arr: Array = _inspector_properties["visible"] if data[2] else _inspector_properties["hidden"]
 			target_arr.append_array(data[1])
 			return true
+		"get_audio_bus_volumes":
+			var volumes: Array[float] = []
+			for i: int in AudioServer.bus_count:
+				volumes.push_back(AudioServer.get_bus_volume_db(i))
+			_send_message(session_id, sender_id, "reply_get_audio_bus_volumes", [volumes])
+			return true
 	return false
 
 func _setup_session(session_id):
