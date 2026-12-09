@@ -13,10 +13,8 @@ class_name ChangeInspectorPropertiesTriggerBehavior
 @export var remove_visible_inspector_properties: Array[StringName] = []
 
 func run_trigger() -> void:
-	print("Weeee")
 	InGameQuestsBridge.set_inspector_properties_editable(add_editable_inspector_properties, true)
 	InGameQuestsBridge.set_inspector_properties_editable(remove_editable_inspector_properties, false)
 
 	InGameQuestsBridge.set_inspector_properties_visible(add_visible_inspector_properties, true)
 	InGameQuestsBridge.set_inspector_properties_visible(remove_visible_inspector_properties, false)
-	print("Woooo")

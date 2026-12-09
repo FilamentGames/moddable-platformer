@@ -244,3 +244,46 @@ func test_it_creates_restore_saved_player_position_object():
 	assert_not_null(clone_copy.get_node_or_null("RestoreSavedPlayerPosition"), "No errors when RestoreSavedPlayerPosition is absent")
 
 	clone_copy.free()
+
+func test_it_hides_all_objects_in_the_triggers_group():
+	var scene: Node = autofree(Node.new())
+
+	var non_trigger: Node2D = autofree(Node2D.new())
+	non_trigger.name = "NonTrigger"
+	scene.add_child(non_trigger)
+	non_trigger.owner = scene
+
+	var trigger: Node2D = autofree(Node2D.new())
+	trigger.add_to_group(&"triggers", true)
+	trigger.name = "Trigger"
+	scene.add_child(trigger)
+	trigger.owner = scene
+
+	var packed_scene: PackedScene = autofree(PackedScene.new())
+	packed_scene.pack(scene)
+	var clone_copy: Node = autofree(MasterCopyIndicator._hide_triggers(packed_scene).instantiate())
+
+	var new_non_trigger: Node2D = clone_copy.get_node_or_null("NonTrigger")
+	var new_trigger: Node2D = clone_copy.get_node_or_null("Trigger")
+
+	assert_not_null(new_non_trigger)
+	assert_not_null(new_trigger)
+	assert_true(new_non_trigger.visible, "Saved object not in triggers group should not have its visibility modified")
+	assert_false(new_trigger.visible, "Saved object in triggers group should be invisible")
+
+func test_it_does_not_error_out_if_an_object_in_triggers_group_lacks_visible_property():
+	var scene: Node = autofree(Node.new())
+
+	var trigger: Node = autofree(Node.new())
+	trigger.add_to_group(&"triggers", true)
+	trigger.name = "Trigger"
+	scene.add_child(trigger)
+	trigger.owner = scene
+
+	var packed_scene: PackedScene = autofree(PackedScene.new())
+	packed_scene.pack(scene)
+	var clone_copy: Node = autofree(MasterCopyIndicator._hide_triggers(packed_scene).instantiate())
+
+	var new_trigger: Node = clone_copy.get_node_or_null("Trigger")
+
+	assert_not_null(new_trigger)

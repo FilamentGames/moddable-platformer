@@ -39,27 +39,22 @@ static func _get_master_copy_scene(scene: PackedScene) -> PackedScene:
 	return _add_editable_node_list_to_scene(_add_master_level_lock_to_scene(scene))
 
 static func _get_clone_copy_scene(scene: PackedScene) -> PackedScene:
-	return _add_restore_player_position(_calculate_checkpoint_watch_nodes(_lock_uneditable_nodes(_remove_master_level_lock_from_scene(scene))))
+	return _hide_triggers(_add_restore_player_position(_calculate_checkpoint_watch_nodes(_lock_uneditable_nodes(_remove_master_level_lock_from_scene(scene)))))
 
 static func _add_restore_player_position(scene: PackedScene) -> PackedScene:
-	## TODO: Refactor to eliminate some more code duplication?
-	return _edit_scene(scene, func(root: Node):
-		if not root.get_node_or_null("RestoreSavedPlayerPosition"):
-			var save := RestoreSavedPlayerPosition.new()
-			save.name = "RestoreSavedPlayerPosition"
-			root.add_child(save)
-			save.owner = root
-			root.move_child(save, 0)
-	)
+	return __add_object_to_scene_if_doesnt_exist(scene, "RestoreSavedPlayerPosition", RestoreSavedPlayerPosition)
 
 static func _add_master_level_lock_to_scene(scene: PackedScene) -> PackedScene:
+	return __add_object_to_scene_if_doesnt_exist(scene, "MasterLevelLock", MasterLevelLock)
+
+static func __add_object_to_scene_if_doesnt_exist(scene: PackedScene, name: String, type) -> PackedScene:
 	return _edit_scene(scene, func(root: Node):
-		if not root.get_node_or_null("MasterLevelLock"):
-			var lock := MasterLevelLock.new()
-			lock.name = "MasterLevelLock"
-			root.add_child(lock)
-			lock.owner = root
-			root.move_child(lock, 0)
+		if not root.get_node_or_null(name):
+			var object = type.new()
+			object.name = name
+			root.add_child(object)
+			object.owner = root
+			root.move_child(object, 0)
 	)
 
 static func _remove_master_level_lock_from_scene(scene: PackedScene) -> PackedScene:
@@ -101,6 +96,19 @@ static func _lock_uneditable_nodes(scene: PackedScene) -> PackedScene:
 				editable_object_indicator.set_meta("_edit_lock_", true)
 				node.add_child(editable_object_indicator)
 				editable_object_indicator.owner = root
+	)
+
+static func _hide_triggers(scene: PackedScene) -> PackedScene:
+	var trigger_paths: Array[NodePath] = []
+	var state := scene.get_state()
+	for i in state.get_node_count():
+		if &"triggers" in state.get_node_groups(i):
+			trigger_paths.push_back(state.get_node_path(i))
+	return _edit_scene(scene, func(root: Node):
+		for path in trigger_paths:
+			var node = root.get_node(path)
+			if "visible" in node:
+				node.visible = false
 	)
 
 static func __scan_for_connected_dependencies(node: Node, checkpoint_data: CheckpointDataHelper, root: Node):
