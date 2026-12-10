@@ -2,6 +2,39 @@ extends Object
 class_name BabyGodotUtils
 ## Utility functions for Baby Godot
 
+## Tool button names, shared by the 2D and 3D editors. The logic lives in `EditorToolButtons`.
+const TOOL_SELECT: StringName = EditorToolButtons.TOOL_SELECT
+const TOOL_MOVE: StringName = EditorToolButtons.TOOL_MOVE
+const TOOL_ROTATE: StringName = EditorToolButtons.TOOL_ROTATE
+const TOOL_SCALE: StringName = EditorToolButtons.TOOL_SCALE
+## 3D only
+const TOOL_TRANSFORM: StringName = EditorToolButtons.TOOL_TRANSFORM
+## 2D only
+const TOOL_SCENE_PAINT: StringName = EditorToolButtons.TOOL_SCENE_PAINT
+const TOOL_PIVOT: StringName = EditorToolButtons.TOOL_PIVOT
+const TOOL_PAN: StringName = EditorToolButtons.TOOL_PAN
+const TOOL_RULER: StringName = EditorToolButtons.TOOL_RULER
+
+## Enable (`true`) or disable (`false`) a 3D editor tool button. Disabling also blocks its shortcut.[br]
+## If the tool being disabled is the active one, switches to Select first.[br]
+## Example: `set_3d_tool_enabled_state(BabyGodotUtils.TOOL_ROTATE, true)`
+static func set_3d_tool_enabled_state(tool_name: StringName, enabled: bool) -> void:
+	EditorToolButtons.set_tool_enabled_state(EditorToolButtons.Space.EDITOR_3D, tool_name, enabled)
+
+## True if the 3D editor tool button exists and is enabled.
+static func is_3d_tool_enabled(tool_name: StringName) -> bool:
+	return EditorToolButtons.is_tool_enabled(EditorToolButtons.Space.EDITOR_3D, tool_name)
+
+## Enable (`true`) or disable (`false`) a 2D editor tool button. Disabling also blocks its shortcut.[br]
+## If the tool being disabled is the active one, switches to Select first.[br]
+## Example: `set_2d_tool_enabled_state(BabyGodotUtils.TOOL_SCALE, false)`
+static func set_2d_tool_enabled_state(tool_name: StringName, enabled: bool) -> void:
+	EditorToolButtons.set_tool_enabled_state(EditorToolButtons.Space.EDITOR_2D, tool_name, enabled)
+
+## True if the 2D editor tool button exists and is enabled.
+static func is_2d_tool_enabled(tool_name: StringName) -> bool:
+	return EditorToolButtons.is_tool_enabled(EditorToolButtons.Space.EDITOR_2D, tool_name)
+
 ## Gets the first child of the `parent` node that matches the type `type`. Pass in the type directly instead of as a string.
 static func get_first_child_of_type(parent: Node, type):
 	var flat_children = parent.find_children("*")
