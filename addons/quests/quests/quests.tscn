@@ -53,11 +53,29 @@ show_celebration_animation = true
 identifier = "ProceedToKnitwitch"
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
+[sub_resource type="Resource" id="Resource_vyy2r"]
+script = ExtResource("2_fdhqc")
+dialogue_line = "Not everything requires pausing time. Sometimes brute force is enough."
+progress_method = 4
+metadata/_custom_type_script = "uid://wcqap044q4nm"
+
 [sub_resource type="Resource" id="Resource_tsmje"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "You need not wait for this repair."
 progress_method = 4
 hints = Array[String](["Maybe you can \"lower\" this bridge with your Story Weaver powers...", "Use the Move and Rotate tools to adjust the bridge until you can jump across it."])
+metadata/_custom_type_script = "uid://wcqap044q4nm"
+
+[sub_resource type="Resource" id="Resource_reyn1"]
+script = ExtResource("2_fdhqc")
+dialogue_line = "If only that bobbin were smaller..."
+progress_method = 4
+metadata/_custom_type_script = "uid://wcqap044q4nm"
+
+[sub_resource type="Resource" id="Resource_apt4s"]
+script = ExtResource("2_fdhqc")
+dialogue_line = "The YarnSpark should follow the platform like a child follows its parent."
+progress_method = 4
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_dt6hy"]
@@ -72,6 +90,11 @@ dialogue_line = "The power of the YarnSpark is nearby! Change the property the Y
 progress_method = 4
 show_celebration_animation = true
 hints = Array[String](["Look for a checkbox on the YarnSpark...", "In the Scene Tree, select the node called YarnSpark. In the Inspector, check the \"Can I get the YarnSpark\" checkbox."])
+metadata/_custom_type_script = "uid://wcqap044q4nm"
+
+[sub_resource type="Resource" id="Resource_4e8l5"]
+script = ExtResource("2_fdhqc")
+dialogue_line = "These pin cushions seek what you tell them to."
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_ivp3h"]
@@ -95,6 +118,11 @@ show_celebration_animation = true
 hints = Array[String](["You can find some tiles in the TileMapLayer_Stone. Try to paint with them.", "While in the tile map, click on a tile. Make sure the pencil tool is active and the erase tool is not. Now you can paint tiles!"])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
+[sub_resource type="Resource" id="Resource_07gku"]
+script = ExtResource("2_fdhqc")
+dialogue_line = "You must extend the ground beneath your feet."
+metadata/_custom_type_script = "uid://wcqap044q4nm"
+
 [sub_resource type="Resource" id="Resource_58r63"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "Excellent! Now you are ready for what awaits you."
@@ -104,7 +132,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [node name="Quests" type="Node" unique_id=1908096250 node_paths=PackedStringArray("music")]
 script = ExtResource("1_vulhk")
-text_data = Array[ExtResource("2_fdhqc")]([SubResource("Resource_nbcr1"), SubResource("Resource_4jxrl"), SubResource("Resource_nilgx"), SubResource("Resource_x3eip"), SubResource("Resource_u38ty"), SubResource("Resource_fdhqc"), SubResource("Resource_leoq5"), SubResource("Resource_tsmje"), SubResource("Resource_dt6hy"), SubResource("Resource_m7dqe"), SubResource("Resource_ivp3h"), SubResource("Resource_goto6"), SubResource("Resource_jo8x4"), SubResource("Resource_58r63")])
+text_data = Array[ExtResource("2_fdhqc")]([SubResource("Resource_nbcr1"), SubResource("Resource_4jxrl"), SubResource("Resource_nilgx"), SubResource("Resource_x3eip"), SubResource("Resource_u38ty"), SubResource("Resource_fdhqc"), SubResource("Resource_leoq5"), SubResource("Resource_vyy2r"), SubResource("Resource_tsmje"), SubResource("Resource_reyn1"), SubResource("Resource_apt4s"), SubResource("Resource_dt6hy"), SubResource("Resource_m7dqe"), SubResource("Resource_4e8l5"), SubResource("Resource_ivp3h"), SubResource("Resource_goto6"), SubResource("Resource_jo8x4"), SubResource("Resource_07gku"), SubResource("Resource_58r63")])
 hint_cost = 3
 music = NodePath("MusicManager")
 

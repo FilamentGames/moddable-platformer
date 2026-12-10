@@ -16,7 +16,6 @@ func _on_shield_attack_hitbox_area_entered(area: Node) -> void:
 	var target := area.get_parent()
 	if "hit" in target:
 		if "seeks_onto" in target:
-			print("wahoo")
 			target.seeks_onto = SeekingHittableController.Targets.None
 		target.hit.emit(sign(target.global_position.x - global_position.x))
 		stop()

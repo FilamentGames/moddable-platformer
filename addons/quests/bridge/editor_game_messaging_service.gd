@@ -47,6 +47,9 @@ func _capture(message: String, data: Array) -> bool:
 			"reply_get_last_checkpoint_position":
 				recipient.checkpoint_position.emit(data[0])
 				return true
+			"reply_get_audio_bus_volumes":
+				recipient.audio_bus_volumes.emit(data[0])
+				return true
 	return false
 
 func _handle_global_messages(message: String, data: Array) -> bool:

@@ -72,6 +72,10 @@ func get_global_coins() -> void:
 func get_last_checkpoint_position() -> void:
 	_send_message("get_last_checkpoint_position")
 
+## Requests audio bus volumes from editor
+func get_audio_bus_volumes() -> void:
+	_send_message("get_audio_bus_volumes")
+
 ## Move text forward in the current quest.
 static func progress_quest(trigger_type: QuestLine.ProgressMethod = QuestLine.ProgressMethod.ScriptTrigger) -> void:
 	_send_message_static("progress_quest", [-1, trigger_type])
@@ -117,3 +121,13 @@ static func swap_node_with_prefab(node: Node, prefab_path: String) -> void:
 
 static func set_node_property(node: Node, property_path: String, value: Variant) -> void:
 	_send_message_static("set_node_property", [-1, UniqueSceneId.get_id(node), property_path, value])
+
+static func set_inspector_properties_editable(properties: Array[StringName], editable: bool) -> void:
+	if properties.is_empty():
+		return
+	_send_message_static("set_inspector_properties_editable", [-1, properties, editable])
+
+static func set_inspector_properties_visible(properties: Array[StringName], visible: bool) -> void:
+	if properties.is_empty():
+		return
+	_send_message_static("set_inspector_properties_visible", [-1, properties, visible])

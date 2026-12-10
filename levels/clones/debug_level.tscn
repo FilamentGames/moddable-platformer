@@ -24,71 +24,64 @@
 [ext_resource type="PackedScene" uid="uid://b5hpe7b55n7b8" path="res://components/babygodot/moving_path_node/moving_path_node.tscn" id="21_pjphm"]
 [ext_resource type="PackedScene" uid="uid://cgxv5yqfnl7u" path="res://components/platform/animatable_platform/animatable_platform.tscn" id="22_pjphm"]
 [ext_resource type="PackedScene" uid="uid://bpllocvcq2smk" path="res://components/enemy/shielded_storyvore_enemy.tscn" id="23_pjphm"]
-
-[sub_resource type="Resource" id="Resource_r7hrp"]
-script = ExtResource("2_1yyfg")
-node = NodePath("Player")
+[ext_resource type="PackedScene" uid="uid://nqjfw1ib51ut" path="res://components/babygodot/trigger/_common/quest_trigger.tscn" id="25_fj5m6"]
+[ext_resource type="PackedScene" uid="uid://dlkhl05lphpqo" path="res://components/babygodot/trigger/change_inspector_properties_trigger/change_inspector_properties_trigger.tscn" id="26_acj68"]
 
 [sub_resource type="Resource" id="Resource_fj5m6"]
 script = ExtResource("2_1yyfg")
-node = NodePath("Player/PlayerDialogueComponent")
-dependencies = ["Player"]
+node = NodePath("Player")
 
 [sub_resource type="Resource" id="Resource_acj68"]
 script = ExtResource("2_1yyfg")
-node = NodePath("Player/ModulateZIndexWhileJumping")
+node = NodePath("Player/PlayerDialogueComponent")
 dependencies = ["Player"]
 
 [sub_resource type="Resource" id="Resource_a2c7g"]
 script = ExtResource("2_1yyfg")
-node = NodePath("Player/PlayerStunState")
+node = NodePath("Player/ModulateZIndexWhileJumping")
 dependencies = ["Player"]
 
 [sub_resource type="Resource" id="Resource_se7ic"]
 script = ExtResource("2_1yyfg")
-node = NodePath("HittableObject")
+node = NodePath("Player/PlayerStunState")
+dependencies = ["Player"]
 
 [sub_resource type="Resource" id="Resource_3myy7"]
+script = ExtResource("2_1yyfg")
+node = NodePath("HittableObject")
+
+[sub_resource type="Resource" id="Resource_3m11h"]
 script = ExtResource("2_1yyfg")
 node = NodePath("HittableObject/HittableController")
 dependencies = ["HittableObject"]
 
-[sub_resource type="Resource" id="Resource_3m11h"]
+[sub_resource type="Resource" id="Resource_7lt3h"]
+script = ExtResource("2_1yyfg")
+node = NodePath("HittableObject/ActiveCollisionController")
+dependencies = ["HittableObject"]
+
+[sub_resource type="Resource" id="Resource_8qmdv"]
 script = ExtResource("2_1yyfg")
 node = NodePath("HittableObject2")
 
-[sub_resource type="Resource" id="Resource_7lt3h"]
+[sub_resource type="Resource" id="Resource_gha7r"]
 script = ExtResource("2_1yyfg")
 node = NodePath("HittableObject2/HittableController")
 dependencies = ["HittableObject2"]
 
-[sub_resource type="Resource" id="Resource_8qmdv"]
-script = ExtResource("2_1yyfg")
-node = NodePath("TimedSwitch")
-
-[sub_resource type="Resource" id="Resource_gha7r"]
-script = ExtResource("2_1yyfg")
-node = NodePath("Player")
-
 [sub_resource type="Resource" id="Resource_jjx8k"]
 script = ExtResource("2_1yyfg")
-node = NodePath("Player/PlayerDialogueComponent")
-dependencies = ["Player"]
+node = NodePath("HittableObject2/ActiveCollisionController")
+dependencies = ["HittableObject2"]
 
 [sub_resource type="Resource" id="Resource_gi2q1"]
 script = ExtResource("2_1yyfg")
-node = NodePath("Player/ModulateZIndexWhileJumping")
-dependencies = ["Player"]
+node = NodePath("TimedSwitch")
 
 [sub_resource type="Resource" id="Resource_h2ecp"]
 script = ExtResource("2_1yyfg")
-node = NodePath("Player/PlayerStunState")
-dependencies = ["Player"]
-
-[sub_resource type="Resource" id="Resource_eynri"]
-script = ExtResource("2_1yyfg")
 node = NodePath("EditableNodeList")
-dependencies = [NodePath("Player"), NodePath("HittableObject"), NodePath("HittableObject2"), NodePath("TimedSwitch"), NodePath("Player")]
+dependencies = Array[NodePath]([NodePath("Player"), NodePath("HittableObject"), NodePath("HittableObject2"), NodePath("TimedSwitch")])
 
 [sub_resource type="Curve2D" id="Curve2D_24xr1"]
 _data = {
@@ -98,18 +91,18 @@ point_count = 3
 
 [node name="DebugLevel" type="Node2D" unique_id=486818484]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=285075936]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=866337097]
 script = ExtResource("1_4i31j")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=1901483370 node_paths=PackedStringArray("nodes")]
 script = ExtResource("1_fer7d")
-nodes = [NodePath("../Player"), NodePath("../HittableObject"), NodePath("../HittableObject2"), NodePath("../TimedSwitch"), NodePath("../Player")]
+nodes = [NodePath("../Player"), NodePath("../HittableObject"), NodePath("../HittableObject2"), NodePath("../TimedSwitch")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=513680600]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=2030944518]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("1_2qgy8")
-watched_nodes = Array[ExtResource("2_1yyfg")]([SubResource("Resource_r7hrp"), SubResource("Resource_fj5m6"), SubResource("Resource_acj68"), SubResource("Resource_a2c7g"), SubResource("Resource_se7ic"), SubResource("Resource_3myy7"), SubResource("Resource_3m11h"), SubResource("Resource_7lt3h"), SubResource("Resource_8qmdv"), SubResource("Resource_gha7r"), SubResource("Resource_jjx8k"), SubResource("Resource_gi2q1"), SubResource("Resource_h2ecp"), SubResource("Resource_eynri")])
+watched_nodes = Array[ExtResource("2_1yyfg")]([SubResource("Resource_fj5m6"), SubResource("Resource_acj68"), SubResource("Resource_a2c7g"), SubResource("Resource_se7ic"), SubResource("Resource_3myy7"), SubResource("Resource_3m11h"), SubResource("Resource_7lt3h"), SubResource("Resource_8qmdv"), SubResource("Resource_gha7r"), SubResource("Resource_jjx8k"), SubResource("Resource_gi2q1"), SubResource("Resource_h2ecp")])
 
 [node name="GameLogic" parent="." unique_id=1103330635 instance=ExtResource("1_y2rpf")]
 win_by_collecting_coins = true
@@ -142,12 +135,11 @@ metadata/_edit_lock_ = true
 [node name="HittableObject2" parent="." unique_id=2133451933 instance=ExtResource("12_igtor")]
 position = Vector2(704, 480)
 
-[node name="EditableObjectIndicator" parent="HittableObject2" unique_id=1319303090 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="HittableObject2" unique_id=1593876115 instance=ExtResource("9_ly7wx")]
 metadata/_edit_lock_ = true
 
 [node name="Switch" parent="." unique_id=1104361663 instance=ExtResource("13_jkkd4")]
 position = Vector2(1155, 603)
-on = true
 metadata/_edit_lock_ = true
 
 [node name="PlaceholderSwitchGate" parent="." unique_id=770346740 instance=ExtResource("14_pdrer")]
@@ -158,17 +150,17 @@ metadata/_edit_lock_ = true
 position = Vector2(1362, 603)
 seconds_active = 0.5
 
-[node name="EditableObjectIndicator" parent="TimedSwitch" unique_id=1629175164 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="TimedSwitch" unique_id=1185647583 instance=ExtResource("9_ly7wx")]
 metadata/_edit_lock_ = true
 
 [node name="HittableObject3" parent="." unique_id=1198991687 instance=ExtResource("16_t86gp")]
-position = Vector2(909, 597)
+position = Vector2(909, 619.9989)
 seeks_onto = 1
 hittable = true
 metadata/_edit_lock_ = true
 
 [node name="HittableObject4" parent="." unique_id=1610812864 instance=ExtResource("16_t86gp")]
-position = Vector2(2025, 602)
+position = Vector2(2025, 619.9989)
 seeks_onto = 2
 hittable = true
 metadata/_edit_lock_ = true
@@ -183,7 +175,7 @@ width = 6
 metadata/_edit_lock_ = true
 
 [node name="Player" parent="." unique_id=1041196418 instance=ExtResource("6_gkcm4")]
-position = Vector2(2262.2102, 639.93335)
+position = Vector2(173, 577)
 collision_mask = 7
 sprite_frames = ExtResource("7_igtor")
 jump_velocity = 850.0
@@ -195,10 +187,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=1351431348 instance=ExtResource("9_ly7wx")]
-metadata/_edit_lock_ = true
-
-[node name="@Node2D@59023" parent="Player" unique_id=1275486510 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=1101844882 instance=ExtResource("9_ly7wx")]
 metadata/_edit_lock_ = true
 
 [node name="StoryvoreEnemy" parent="." unique_id=834529607 instance=ExtResource("18_fqo7e")]
@@ -239,11 +228,30 @@ rotation = -0.0010976944
 metadata/_edit_lock_ = true
 
 [node name="StoryvoreEnemy2" parent="." unique_id=2006130466 instance=ExtResource("23_pjphm")]
-position = Vector2(3277, 383)
-start_direction = 1
+position = Vector2(3315, 374)
+metadata/_edit_lock_ = true
 
 [node name="HittableObject5" parent="." unique_id=1572979346 instance=ExtResource("12_igtor")]
-position = Vector2(3071, 371)
-hittable = true
+position = Vector2(2989, 366)
+metadata/_edit_lock_ = true
+
+[node name="QuestTrigger" parent="." unique_id=1750362101 node_paths=PackedStringArray("behavior") instance=ExtResource("25_fj5m6")]
+position = Vector2(-6, 467)
+behavior = NodePath("ChangeInspectorPropertiesTrigger")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="ColorRect" parent="QuestTrigger" unique_id=1082700019]
+offset_left = -46.0
+offset_top = -130.0
+offset_right = 46.0
+offset_bottom = 134.0
+color = Color(0.060000002, 0.15400016, 1, 0.3254902)
+metadata/_edit_lock_ = true
+
+[node name="ChangeInspectorPropertiesTrigger" parent="QuestTrigger" unique_id=8048684 instance=ExtResource("26_acj68")]
+add_editable_inspector_properties = Array[StringName]([&"process_mode"])
+remove_editable_inspector_properties = Array[StringName]([&"position"])
+remove_visible_inspector_properties = Array[StringName]([&"rotation", &"scale", &"skew"])
+metadata/_edit_lock_ = true
 
 [connection signal="on_toggle" from="Switch" to="PlaceholderSwitchGate" method="on_toggle"]

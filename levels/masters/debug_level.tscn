@@ -21,6 +21,8 @@
 [ext_resource type="PackedScene" uid="uid://b5hpe7b55n7b8" path="res://components/babygodot/moving_path_node/moving_path_node.tscn" id="19_3l80m"]
 [ext_resource type="PackedScene" uid="uid://cgxv5yqfnl7u" path="res://components/platform/animatable_platform/animatable_platform.tscn" id="20_3l80m"]
 [ext_resource type="PackedScene" uid="uid://bpllocvcq2smk" path="res://components/enemy/shielded_storyvore_enemy.tscn" id="21_3l80m"]
+[ext_resource type="PackedScene" uid="uid://nqjfw1ib51ut" path="res://components/babygodot/trigger/_common/quest_trigger.tscn" id="22_uqv84"]
+[ext_resource type="PackedScene" uid="uid://dlkhl05lphpqo" path="res://components/babygodot/trigger/change_inspector_properties_trigger/change_inspector_properties_trigger.tscn" id="23_24xr1"]
 
 [sub_resource type="Curve2D" id="Curve2D_24xr1"]
 _data = {
@@ -71,12 +73,12 @@ position = Vector2(1362, 603)
 seconds_active = 0.5
 
 [node name="HittableObject3" parent="." unique_id=1198991687 instance=ExtResource("14_gi7fq")]
-position = Vector2(909, 597)
+position = Vector2(909, 619.9989)
 seeks_onto = 1
 hittable = true
 
 [node name="HittableObject4" parent="." unique_id=1610812864 instance=ExtResource("14_gi7fq")]
-position = Vector2(2025, 602)
+position = Vector2(2025, 619.9989)
 seeks_onto = 2
 hittable = true
 
@@ -132,5 +134,22 @@ position = Vector2(3315, 374)
 
 [node name="HittableObject5" parent="." unique_id=1572979346 instance=ExtResource("10_hhs2l")]
 position = Vector2(2989, 366)
+
+[node name="QuestTrigger" parent="." unique_id=1750362101 node_paths=PackedStringArray("behavior") instance=ExtResource("22_uqv84")]
+position = Vector2(-6, 467)
+behavior = NodePath("ChangeInspectorPropertiesTrigger")
+
+[node name="TextureRect" type="ColorRect" parent="QuestTrigger" unique_id=1082700019]
+offset_left = -46.0
+offset_top = -130.0
+offset_right = 46.0
+offset_bottom = 134.0
+color = Color(0.060000002, 0.15400016, 1, 0.3254902)
+metadata/_edit_lock_ = true
+
+[node name="ChangeInspectorPropertiesTrigger" parent="QuestTrigger" unique_id=8048684 instance=ExtResource("23_24xr1")]
+add_editable_inspector_properties = Array[StringName]([&"process_mode"])
+remove_editable_inspector_properties = Array[StringName]([&"position"])
+remove_visible_inspector_properties = Array[StringName]([&"rotation", &"scale", &"skew"])
 
 [connection signal="on_toggle" from="Switch" to="PlaceholderSwitchGate" method="on_toggle"]

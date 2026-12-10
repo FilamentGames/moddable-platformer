@@ -744,6 +744,8 @@ position = Vector2(4316.0005, 319)
 scale = Vector2(0.7200195, -0.5200013)
 
 [node name="CollisionShape2D" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="0" unique_id=490838596]
+position = Vector2(-29.166553, 0)
+scale = Vector2(1.6666486, 1)
 shape = SubResource("RectangleShape2D_6lr5j")
 
 [node name="SkipQuestTriggerBehavior" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="1" unique_id=1238036962]
@@ -977,11 +979,11 @@ position = Vector2(4724, 385)
 text = "Bridge closed for repair"
 
 [node name="Sign_Scale" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1841370265 groups=["signs"] instance=ExtResource("11_q0xf2")]
-position = Vector2(7804, 1)
+position = Vector2(7622, 1)
 text = "Clearance of 1.0 meters below the gate"
 
 [node name="HittableObject" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1845041128 groups=["editable"] instance=ExtResource("43_v4g46")]
-position = Vector2(7689, -52)
+position = Vector2(7781, -52)
 scale = Vector2(2, 2)
 hittable = true
 
@@ -992,15 +994,39 @@ hittable = true
 [node name="Triggers" type="Node2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=2048539897]
 
 [node name="Checkpoint2" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=182555001 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
-position = Vector2(4500, 190)
+position = Vector2(2405, 190)
+
+[node name="Checkpoint3" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=806056744 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(4452, 190)
+
+[node name="Checkpoint4" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=77572554 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(6556, 190)
+
+[node name="Checkpoint5" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1556279952 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(8743, 190)
 
 [node name="ScreenShakeTrigger3" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1434990298 groups=["triggers"] instance=ExtResource("15_0aei4")]
 visible = false
 position = Vector2(4673, 184)
 
+[node name="QuestScriptTrigger_ReachedHittableObject" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1019056581 groups=["triggers"] instance=ExtResource("9_58r63")]
+visible = false
+position = Vector2(2401, 182)
+scale = Vector2(2.5600097, 2.6)
+
 [node name="QuestScriptTrigger_ReachedRotatePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=166743452 groups=["triggers"] instance=ExtResource("9_58r63")]
 visible = false
-position = Vector2(4723.0005, 184.00002)
+position = Vector2(4411.0005, 184.00002)
+scale = Vector2(2.5600097, 2.6)
+
+[node name="QuestScriptTrigger_ReachedScalePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=409552972 groups=["triggers"] instance=ExtResource("9_58r63")]
+visible = false
+position = Vector2(6513.0005, 184.00002)
+scale = Vector2(2.5600097, 2.6)
+
+[node name="QuestScriptTrigger_ReachedParentChildPuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1845545397 groups=["triggers"] instance=ExtResource("9_58r63")]
+visible = false
+position = Vector2(8695, 184.00002)
 scale = Vector2(2.5600097, 2.6)
 
 [node name="ChangeEditableObjectsTrigger_StartRotatePuzzle" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=419466133 groups=["triggers"] instance=ExtResource("14_m7dqe")]
@@ -1023,10 +1049,12 @@ scale = Vector2(1.800005, 1.3861381)
 position = Vector2(129, -55.5)
 shape = SubResource("RectangleShape2D_33ble")
 
-[node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+[node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Props/HittableObject")]
+remove_objects = [NodePath("../../../../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../../../Platforms/BridgePlatform")]
 
 [node name="ChangeEditableObjectsTrigger_StartScrollPuzzle2" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1790940287 groups=["triggers"] instance=ExtResource("14_m7dqe")]
+visible = false
 position = Vector2(8627, 244)
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
@@ -1056,7 +1084,6 @@ position = Vector2(0, -75)
 [node name="Collectibles" type="Node2D" parent="Room02_BridgeAndSwitchPuzzles" unique_id=1345472599]
 
 [node name="Yarnspark0" parent="Room02_BridgeAndSwitchPuzzles/Collectibles" unique_id=2086611064 instance=ExtResource("12_ycdye")]
-modulate = Color(0.78431374, 0, 0, 0.78431374)
 position = Vector2(8114, -158)
 
 [node name="AlwaysEnabledYarnsparkCondition" parent="Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark0" unique_id=146440369 instance=ExtResource("47_6lr5j")]
@@ -1289,12 +1316,12 @@ position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
 
 [node name="SeekingHittableObject" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("56_g55af")]
-position = Vector2(9542, 363.9988)
+position = Vector2(9542, 363.99896)
 seeks_onto = 2
 hittable = true
 
 [node name="SeekingHittableObject2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("56_g55af")]
-position = Vector2(9776, 363.9989)
+position = Vector2(9776, 363.99896)
 seeks_onto = 2
 hittable = true
 
@@ -1303,9 +1330,18 @@ hittable = true
 [node name="Checkpoint3" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=535871779 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
 position = Vector2(6554, -324)
 
-[node name="QuestScriptTrigger_ReachedScrollPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=286924423 groups=["triggers"] instance=ExtResource("9_58r63")]
+[node name="Checkpoint4" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=10768144 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(8750, 316)
+
+[node name="QuestScriptTrigger_ReachedGetYarnsparkPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=286924423 groups=["triggers"] instance=ExtResource("9_58r63")]
 visible = false
-position = Vector2(6420, -200)
+position = Vector2(6447, -262)
+scale = Vector2(1.9250565, 1.7524921)
+
+[node name="QuestScriptTrigger_ReachedSeekingHittablePuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=1280736903 groups=["triggers"] instance=ExtResource("9_58r63")]
+visible = false
+position = Vector2(8686.001, 284)
+scale = Vector2(2.2000017, 2.9600024)
 
 [node name="ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=422413793 groups=["triggers"] instance=ExtResource("14_m7dqe")]
 visible = false
@@ -1371,18 +1407,18 @@ position = Vector2(0, -75)
 position = Vector2(6878, 981)
 
 [node name="InspectorPowerup" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=459242062 groups=["powerups"] instance=ExtResource("16_m7dqe")]
-position = Vector2(7382, 183)
+position = Vector2(6980, 183)
 
 [node name="Coin18" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1295739469 instance=ExtResource("6_qy02x")]
-position = Vector2(6980, 176)
+position = Vector2(7136, 176)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin43" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1119710353 instance=ExtResource("6_qy02x")]
-position = Vector2(7243, 171)
+position = Vector2(7399, 171)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin44" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=217978787 instance=ExtResource("6_qy02x")]
-position = Vector2(7115, 171)
+position = Vector2(7271, 171)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin19" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1095254317 instance=ExtResource("6_qy02x")]
@@ -1788,7 +1824,7 @@ text = "Tile painters only beyond this point! [img=20]res://assets/text_icons/up
 [node name="Triggers" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1241062468]
 
 [node name="Checkpoint4" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=980201351 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
-position = Vector2(8811, 319)
+position = Vector2(8680, 319)
 
 [node name="ScreenShakeTrigger4" parent="Room04_EnemyEdgePuzzle/Triggers" unique_id=1041071259 groups=["triggers"] instance=ExtResource("15_0aei4")]
 visible = false
@@ -1812,8 +1848,9 @@ position = Vector2(8621, 385)
 position = Vector2(159.5, -54.5)
 shape = SubResource("RectangleShape2D_ncwqi")
 
-[node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+[node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Enemies/Enemy"), NodePath("../../../Enemies/Enemy2")]
+remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2")]
 
 [node name="NPCs" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1257661006]
 
@@ -1994,11 +2031,6 @@ libraries/ = SubResource("AnimationLibrary_83ym3")
 
 [node name="Checkpoint5" parent="Room05_PaintPuzzle/Triggers" unique_id=1077397314 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
 position = Vector2(10987, 65)
-
-[node name="QuestScriptTrigger_SolvedTilePuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("9_58r63")]
-visible = false
-position = Vector2(12724, -204)
-scale = Vector2(3.7999609, 1)
 
 [node name="ChangeEditableObjectsTrigger_StartTilePuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=2100137793 groups=["triggers"] instance=ExtResource("14_m7dqe")]
 visible = false
@@ -2321,10 +2353,25 @@ text = "Beware the phantom ledge..."
 
 [node name="Triggers" type="Node2D" parent="Room06_GiantMothBoss" unique_id=2120093402]
 
+[node name="Checkpoint6" parent="Room06_GiantMothBoss/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("27_dt6hy")]
+position = Vector2(10983, -323)
+
+[node name="QuestScriptTrigger_ReachedPhantomPlatformPuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("9_58r63")]
+visible = false
+position = Vector2(10955, -332)
+scale = Vector2(3.7999609, 2.600001)
+
+[node name="QuestScriptTrigger_SolvedTilePuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=781932502 groups=["triggers"] instance=ExtResource("9_58r63")]
+visible = false
+position = Vector2(12637, -204)
+scale = Vector2(3.7999609, 1)
+
 [node name="ScreenShakeTrigger5" parent="Room06_GiantMothBoss/Triggers" unique_id=440247938 groups=["triggers"] instance=ExtResource("15_0aei4")]
+visible = false
 position = Vector2(12609, -254)
 
 [node name="ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" parent="Room06_GiantMothBoss/Triggers" unique_id=2110507854 groups=["triggers"] instance=ExtResource("14_m7dqe")]
+visible = false
 position = Vector2(10928, -205)
 
 [node name="CollisionShape2D" parent="Room06_GiantMothBoss/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="0" unique_id=490838596]
