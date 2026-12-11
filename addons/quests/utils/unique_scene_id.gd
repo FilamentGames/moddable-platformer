@@ -5,8 +5,8 @@ class_name UniqueSceneId
 ## What is used to separate the scene name from the object path
 const delimeter := "%"
 
-static func get_id(node: Node) -> String:
-	var owner := _try_get_owner(node)
+static func get_id(node: Node, force_owner: Node = null) -> String:
+	var owner := _try_get_owner(node) if not force_owner else force_owner
 	if not owner or not owner.scene_file_path:
 		return node.name
 	var scene_path := owner.scene_file_path

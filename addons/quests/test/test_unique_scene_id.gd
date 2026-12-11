@@ -48,3 +48,9 @@ func test_it_handles_a_situation_where_owner_is_null_but_parent_is_not_null():
 	coin_8.owner = null
 
 	assert_eq(UniqueSceneId.get_id(coin_8), scene_path + "%Coins/Coin8")
+
+func test_it_can_specify_an_owner():
+	var coin = scene.find_child("Coin2")
+	var sprite = coin.get_node("AnimatedSprite2D")
+
+	assert_eq(UniqueSceneId.get_id(sprite, scene), scene_path + "%Coins/Coin2/AnimatedSprite2D")

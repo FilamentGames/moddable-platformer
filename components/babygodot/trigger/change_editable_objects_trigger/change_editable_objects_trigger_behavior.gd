@@ -9,4 +9,4 @@ func run_trigger() -> void:
 	InGameQuestsBridge.update_editable_objects(_to_id_strings(add_objects), _to_id_strings(remove_objects))
 
 func _to_id_strings(objects: Array[Node]) -> Array[String]:
-	return objects.map(func(object): return UniqueSceneId.get_id(object))
+	return objects.map(func(object): return UniqueSceneId.get_id(object, get_tree().current_scene))
