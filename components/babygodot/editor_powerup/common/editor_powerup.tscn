@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://ds648tqxmypxm" path="res://components/babygodot/vfx/vfx_sparkle.tscn" id="4_gtq4h"]
 [ext_resource type="PackedScene" uid="uid://duigd0ecs02ll" path="res://components/babygodot/vfx/vfx_bokehCluster_driftUpwards.tscn" id="6_hi1ih"]
 [ext_resource type="PackedScene" uid="uid://di3e1mbco5us6" path="res://components/babygodot/vfx/vfx_sparkle_driftUpwards.tscn" id="7_ojihs"]
-[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="8_ojihs"]
+[ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="8_ojihs"]
 
 [sub_resource type="Animation" id="Animation_hi1ih"]
 length = 0.001

@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://c478xk8dfbwxg" path="res://components/babygodot/switch/Lever.png" id="1_n14rc"]
 [ext_resource type="Script" uid="uid://cvugtde1oamf" path="res://components/babygodot/switch/switch_sprite_controller.gd" id="3_g3hp8"]
 [ext_resource type="Script" uid="uid://bghfdtf3b3r82" path="res://components/babygodot/switch/switch_audio_controller.gd" id="4_lc42l"]
-[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="5_rugrf"]
+[ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="5_rugrf"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hmpfs"]
 radius = 63.33

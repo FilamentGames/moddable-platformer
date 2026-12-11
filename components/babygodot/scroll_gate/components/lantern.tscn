@@ -6,7 +6,7 @@
 [ext_resource type="SpriteFrames" uid="uid://cvr7k0rmm1hkx" path="res://components/babygodot/scroll_gate/assets/lantern_yarkspark.tres" id="4_rvq8p"]
 [ext_resource type="PackedScene" uid="uid://cfouqrodflylp" path="res://components/babygodot/vfx/vfx_bokehCluster.tscn" id="5_duo58"]
 [ext_resource type="PackedScene" uid="uid://di3e1mbco5us6" path="res://components/babygodot/vfx/vfx_sparkle_driftUpwards.tscn" id="6_k271f"]
-[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="7_k271f"]
+[ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="7_k271f"]
 
 [sub_resource type="Animation" id="Animation_ekq2f"]
 length = 0.001

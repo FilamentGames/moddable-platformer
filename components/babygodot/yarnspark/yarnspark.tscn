@@ -32,7 +32,7 @@
 [ext_resource type="Texture2D" uid="uid://cpdaoxteygvmr" path="res://components/babygodot/yarnspark/assets/enable/yarnspark_enable_10.png" id="24_cl5bg"]
 [ext_resource type="Texture2D" uid="uid://cxbm4makdgdph" path="res://components/babygodot/yarnspark/assets/idle/yarnspark_idle_2.png" id="31_sdfgs"]
 [ext_resource type="Texture2D" uid="uid://dppb4r2nglqo5" path="res://components/babygodot/yarnspark/assets/idle/yarnspark_idle_3.png" id="32_iukko"]
-[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="33_sdfgs"]
+[ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="33_sdfgs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(400, 360)

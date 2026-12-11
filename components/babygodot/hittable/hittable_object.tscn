@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://qabf1t04dem0" path="res://components/babygodot/hittable/hittable_object.gd" id="1_0nar6"]
 [ext_resource type="PackedScene" uid="uid://blaby3fu7jxcf" path="res://components/babygodot/hittable/hittable_controller.tscn" id="1_s58kc"]
 [ext_resource type="Script" uid="uid://ca5d8gptpow1e" path="res://components/babygodot/hittable/hittable_active_collision_controller.gd" id="3_mq31v"]
-[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="4_q3udx"]
+[ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="4_q3udx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(40, 40)
