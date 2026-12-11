@@ -9,6 +9,10 @@ class_name BabyGodotAudioBusManager
 var bridge: InGameQuestsBridge
 
 func _ready() -> void:
+	if !get_tree().current_scene:
+		## Disable the autoload singleton in tests
+		queue_free()
+		return
 	if not bridge:
 		bridge = InGameQuestsBridge.new()
 	bridge.audio_bus_volumes.connect(_bus_volumes_received)
