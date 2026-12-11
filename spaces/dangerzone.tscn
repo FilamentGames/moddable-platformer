@@ -5,6 +5,7 @@
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_rpdqf"]
 
 [node name="Dangerzone" type="Area2D" unique_id=1478570527]
+collision_layer = 0
 script = ExtResource("1_gg0kk")
 shape = SubResource("WorldBoundaryShape2D_rpdqf")
 

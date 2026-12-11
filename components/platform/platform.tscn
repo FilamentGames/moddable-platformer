@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://coq6d3u6wnvs2"]
 
 [ext_resource type="Script" uid="uid://dilh5jyuklov6" path="res://components/platform/platform.gd" id="1_dpc6h"]
+[ext_resource type="TileSet" uid="uid://321ocrwkcyye" path="res://spaces/tileset-threadbare.tres" id="2_m2s26"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i4vtk"]
 resource_local_to_scene = true
@@ -33,6 +34,7 @@ _data = {
 
 [node name="Platform" type="Node2D" unique_id=1439632278]
 script = ExtResource("1_dpc6h")
+tile_set = ExtResource("2_m2s26")
 
 [node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1856058631]
 unique_name_in_owner = true
@@ -42,6 +44,7 @@ mass = 1000.0
 freeze = true
 
 [node name="Area2D" type="Area2D" parent="RigidBody2D" unique_id=1585628033]
+collision_layer = 4
 
 [node name="AreaCollisionShape2D" type="CollisionShape2D" parent="RigidBody2D/Area2D" unique_id=2132855283]
 unique_name_in_owner = true
