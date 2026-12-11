@@ -57,6 +57,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 script = ExtResource("2_fdhqc")
 dialogue_line = "Not everything requires pausing time. Sometimes brute force is enough."
 progress_method = 4
+hints = Array[String](["Hit the bobbin with your sword and it will knock out the StoryVores for you."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_tsmje"]
@@ -70,12 +71,14 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 script = ExtResource("2_fdhqc")
 dialogue_line = "If only that bobbin were smaller..."
 progress_method = 4
+hints = Array[String](["You have tools to move objects and rotate them. Is there also a tool to change the bobbin's size so it could slide under the gate?", "Select the bobbin. Select the Scale tool to the right of the Rotate tool. On the bobbin you will see some colored handles. Drag these handles to scale the bobbin smaller."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_apt4s"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "The YarnSpark should follow the platform like a child follows its parent."
 progress_method = 4
+hints = Array[String](["In the Scene Tree, when a game object (called a \"node\") is indented underneath another object, it is considered a child of that parent. Can you re-arrange how the YarnSpark relates to the MovingPlatform?", "In the Scene Tree, select the YarnSpark node and drag it onto the MovingPlatorm node. This will make the Yarnspark a child of the MovingPlatform and they will move together!"])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_dt6hy"]
@@ -95,6 +98,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 [sub_resource type="Resource" id="Resource_4e8l5"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "These pin cushions seek what you tell them to."
+hints = Array[String](["You can't reach the switch but perhaps throwing something would work.", "Select the SeekingHittableObject. Change the Seeks Onto property from Enemies to Switches. Enter Play mode and hit the pin cushion with your sword."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_ivp3h"]
@@ -121,6 +125,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 [sub_resource type="Resource" id="Resource_07gku"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "You must extend the ground beneath your feet."
+hints = Array[String](["The platform *looks* fine, so there must be some invisible element that determines if you can stand on it or not.", "Select the CollisionShape2D that is a child of the Platform. Select the Scale tool. Resize the collision box until it is as wide as the platform looks."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_58r63"]
