@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://b8k3kxtymkdd4" path="res://components/babygodot/scroll_gate/assets/LanternRight_Front.png" id="9_t4cqe"]
 [ext_resource type="Script" uid="uid://bu2pxl3f0yrsx" path="res://components/babygodot/scroll_gate/components/gate_animation_controller.gd" id="11_83ym3"]
 [ext_resource type="Script" uid="uid://bk8b688teqih7" path="res://components/babygodot/scroll_gate/components/gate_bridge_behavior.gd" id="11_cn82r"]
+[ext_resource type="Texture2D" uid="uid://64pgkmiayedd" path="res://components/babygodot/scroll_gate/assets/LanternLeft_Front.png" id="12_wlopy"]
+[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="17_fpit2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(294.5, 260)
@@ -240,6 +242,21 @@ tracks/3/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/4/type = "audio"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Audio/RejectSound")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("17_fpit2")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/4/use_blend = true
 
 [sub_resource type="Animation" id="Animation_83ym3"]
 resource_name = "open"
@@ -340,6 +357,36 @@ tracks/7/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/8/type = "audio"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Audio/OpenSound")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("17_fpit2")
+}],
+"times": PackedFloat32Array(0.8)
+}
+tracks/8/use_blend = true
+tracks/9/type = "audio"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Audio/StartOpenSound")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("17_fpit2")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/9/use_blend = true
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_83ym3"]
 _data = {
@@ -480,6 +527,7 @@ texture = ExtResource("7_t4cqe")
 [node name="LanternLeft" parent="NewGate" unique_id=890313050 instance=ExtResource("8_bg4bk")]
 z_index = 0
 position = Vector2(-90, -10)
+lantern_front_texture = ExtResource("12_wlopy")
 
 [node name="IdleSway" type="AnimationPlayer" parent="NewGate/LanternLeft" unique_id=1291916171]
 libraries/ = SubResource("AnimationLibrary_r8prq")
@@ -526,6 +574,17 @@ animator = NodePath("../../AnimationPlayer")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=70195527]
 libraries/ = SubResource("AnimationLibrary_83ym3")
 autoplay = &"RESET"
+
+[node name="Audio" type="Node2D" parent="." unique_id=421391923]
+
+[node name="RejectSound" type="AudioStreamPlayer2D" parent="Audio" unique_id=1893948224]
+bus = &"SFX"
+
+[node name="OpenSound" type="AudioStreamPlayer2D" parent="Audio" unique_id=865348164]
+bus = &"SFX"
+
+[node name="StartOpenSound" type="AudioStreamPlayer2D" parent="Audio" unique_id=876805120]
+bus = &"SFX"
 
 [connection signal="gate_opening" from="." to="InfoIndicator" method="_disable"]
 [connection signal="gate_opening" from="." to="ControllerObjects/GateAnimationController" method="begin_opening_gate"]

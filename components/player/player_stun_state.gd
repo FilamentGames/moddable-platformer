@@ -26,6 +26,8 @@ func activate(_push_sign: int = 0) -> void:
 	_active = true
 	_progress_time = 0
 	timer.start()
+	if "_parry_sfx" in player and player._parry_sfx:
+		player._parry_sfx.play()
 	_do_push()
 
 func _do_push() -> void:

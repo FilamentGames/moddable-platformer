@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cyhp2s5q1v3mg" path="res://components/babygodot/dialogue_box/dialogue_box.tscn" id="4_02tnr"]
 [ext_resource type="AudioStream" uid="uid://p0b3e0t7h8j3" path="res://assets/sounds/596541__tothrec2__large-wings-flapping-foley.ogg" id="4_mpawu"]
 [ext_resource type="PackedScene" uid="uid://b04d1ovc0l1yo" path="res://components/player/modulate_z_index_while_jumping.tscn" id="5_mpawu"]
+[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="8_fwwnh"]
 [ext_resource type="PackedScene" uid="uid://s85h31qj4eyl" path="res://components/player/player_stun_state.tscn" id="9_pxnim"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7x5a4"]
@@ -117,6 +118,21 @@ bus = &"SFX"
 unique_name_in_owner = true
 stream = SubResource("AudioStreamRandomizer_ph1f6")
 volume_db = -10.0
+bus = &"SFX"
+
+[node name="AttackSFX" type="AudioStreamPlayer" parent="SoundEffects" unique_id=1768674496]
+unique_name_in_owner = true
+stream = ExtResource("8_fwwnh")
+bus = &"SFX"
+
+[node name="DefeatSFX" type="AudioStreamPlayer" parent="SoundEffects" unique_id=1136072957]
+unique_name_in_owner = true
+stream = ExtResource("8_fwwnh")
+bus = &"SFX"
+
+[node name="ParrySFX" type="AudioStreamPlayer" parent="SoundEffects" unique_id=627055455]
+unique_name_in_owner = true
+stream = ExtResource("8_fwwnh")
 bus = &"SFX"
 
 [node name="DefeatedTimer" type="Timer" parent="." unique_id=1926521605]

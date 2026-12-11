@@ -32,6 +32,7 @@
 [ext_resource type="Texture2D" uid="uid://cpdaoxteygvmr" path="res://components/babygodot/yarnspark/assets/enable/yarnspark_enable_10.png" id="24_cl5bg"]
 [ext_resource type="Texture2D" uid="uid://cxbm4makdgdph" path="res://components/babygodot/yarnspark/assets/idle/yarnspark_idle_2.png" id="31_sdfgs"]
 [ext_resource type="Texture2D" uid="uid://dppb4r2nglqo5" path="res://components/babygodot/yarnspark/assets/idle/yarnspark_idle_3.png" id="32_iukko"]
+[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="33_sdfgs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(400, 360)
@@ -495,8 +496,13 @@ root_node = NodePath("../../InfoIndicator")
 libraries/ = SubResource("AnimationLibrary_4y73o")
 autoplay = &"scroll_hover"
 
+[node name="CollectSound" type="AudioStreamPlayer" parent="." unique_id=626621082]
+stream = ExtResource("33_sdfgs")
+bus = &"SFX"
+
 [connection signal="collected" from="." to="Controllers/CollectibleContinuity" method="_on_collect"]
 [connection signal="collected" from="." to="Controllers/CollectibleAnimator" method="_trigger_collection_animation"]
+[connection signal="collected" from="." to="CollectSound" method="play"]
 [connection signal="condition_updated" from="." to="Controllers/CollectibleAnimator" method="_trigger_animation"]
 [connection signal="body_entered" from="InfoArea" to="InfoIndicator" method="_on_activate" unbinds=1]
 [connection signal="body_exited" from="InfoArea" to="InfoIndicator" method="_on_deactivate" unbinds=1]

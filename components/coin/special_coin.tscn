@@ -26,5 +26,6 @@ shape = SubResource("CircleShape2D_5w0o8")
 [node name="CollectSoundPlayer" type="AudioStreamPlayer2D" parent="." unique_id=2072175774]
 unique_name_in_owner = true
 stream = ExtResource("3_80pk3")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

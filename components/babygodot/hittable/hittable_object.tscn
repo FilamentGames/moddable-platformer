@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://qabf1t04dem0" path="res://components/babygodot/hittable/hittable_object.gd" id="1_0nar6"]
 [ext_resource type="PackedScene" uid="uid://blaby3fu7jxcf" path="res://components/babygodot/hittable/hittable_controller.tscn" id="1_s58kc"]
 [ext_resource type="Script" uid="uid://ca5d8gptpow1e" path="res://components/babygodot/hittable/hittable_active_collision_controller.gd" id="3_mq31v"]
+[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="4_q3udx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(40, 40)
@@ -61,7 +62,12 @@ monitoring = false
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=1076135364]
 shape = SubResource("CircleShape2D_hmpfs")
 
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=1257739785]
+stream = ExtResource("4_q3udx")
+bus = &"SFX"
+
 [connection signal="_do_hit" from="." to="HittableController" method="on_hit"]
+[connection signal="_do_hit" from="." to="HitSound" method="play"]
 [connection signal="hit" from="." to="." method="_on_hit"]
 [connection signal="hit_wall" from="." to="HittableController" method="stop"]
 [connection signal="move_state_changed" from="HittableController" to="ActiveCollisionController" method="set_collision_active"]

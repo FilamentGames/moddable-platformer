@@ -6,6 +6,7 @@
 [ext_resource type="SpriteFrames" uid="uid://cvr7k0rmm1hkx" path="res://components/babygodot/scroll_gate/assets/lantern_yarkspark.tres" id="4_rvq8p"]
 [ext_resource type="PackedScene" uid="uid://cfouqrodflylp" path="res://components/babygodot/vfx/vfx_bokehCluster.tscn" id="5_duo58"]
 [ext_resource type="PackedScene" uid="uid://di3e1mbco5us6" path="res://components/babygodot/vfx/vfx_sparkle_driftUpwards.tscn" id="6_k271f"]
+[ext_resource type="AudioStream" uid="uid://ssi2c6yaj6q6" path="res://assets/sounds/sound_missing.mp3" id="7_k271f"]
 
 [sub_resource type="Animation" id="Animation_ekq2f"]
 length = 0.001
@@ -108,6 +109,21 @@ tracks/3/keys = {
 "update": 0,
 "values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
+tracks/4/type = "audio"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("LightSound")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("7_k271f")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/4/use_blend = true
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_duo58"]
 _data = {
@@ -118,6 +134,7 @@ _data = {
 [node name="Lantern" type="Node2D" unique_id=890313050 node_paths=PackedStringArray("lantern_front", "animator")]
 z_index = 1
 script = ExtResource("1_ekq2f")
+lantern_front_texture = ExtResource("1_rjm42")
 lantern_front = NodePath("LanternFront")
 animator = NodePath("AnimationPlayer")
 
@@ -177,6 +194,10 @@ gravity = Vector2(0, -10)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1621170643]
 libraries/ = SubResource("AnimationLibrary_duo58")
+
+[node name="LightSound" type="AudioStreamPlayer2D" parent="." unique_id=697027964]
+position = Vector2(-1, 36)
+bus = &"SFX"
 
 [editable path="Yarnspark/ActiveVFX/BokehVFX_Cluster"]
 [editable path="TransitionVFX/SparkleVFX"]

@@ -132,6 +132,9 @@ static var last_checkpoint_position: Vector2 = Vector2.ZERO
 @onready var _jump_sfx: AudioStreamPlayer = %JumpSFX
 @onready var _glide_sfx: AudioStreamPlayer = %GlideSFX
 @onready var _teleport_sfx: AudioStreamPlayer = %TeleportSFX
+@onready var _attack_sfx: AudioStreamPlayer = %AttackSFX
+@onready var _defeat_sfx: AudioStreamPlayer = %DefeatSFX
+@onready var _parry_sfx: AudioStreamPlayer = %ParrySFX
 
 @onready var _attack_hitbox: Area2D = %AttackHitbox
 @onready var _sword_trigger_hitbox: Area2D = %SwordTriggerHitbox
@@ -297,7 +300,7 @@ func _shrink() -> void:
 func _attack():
 	if can_attack:
 		is_attacking = true
-		# TODO: Play attack sfx?
+		_attack_sfx.play()
 		_sprite.play("attack")
 		_attack_hitbox.visible = true # Only actually visible when debugging enabled
 		_attack_hitbox.monitorable = true
@@ -438,6 +441,7 @@ func reset():
 		return
 	if _sprite.sprite_frames.has_animation("defeated"):
 		_sprite.play("defeated")
+		_defeat_sfx.play()
 		defeated = true
 		var camera: Camera2D = get_viewport().get_camera_2d()
 		_defeated_camera_position = camera.global_position
