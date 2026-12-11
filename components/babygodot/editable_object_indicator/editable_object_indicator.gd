@@ -49,10 +49,15 @@ func _process(_delta: float) -> void:
 	_get_rect_size()
 
 func _get_rect_size() -> void:
-	var collisionShape: CollisionShape2D = BabyGodotUtils.get_first_child_of_type(get_parent(), CollisionShape2D)
+	var collisionShape := _get_collision_shape()
 	if collisionShape:
 		var aabb := collisionShape.shape.get_rect()
 		rect_size = aabb.size * collisionShape.global_scale
 		box.size = rect_size + margins * 2
 		box.position = -box.size / 2
 		edit_icon.position = Vector2(0, -rect_size.y / 2 - margins.y / 2)
+
+func _get_collision_shape() -> CollisionShape2D:
+	if get_parent() is CollisionShape2D:
+		return get_parent()
+	return BabyGodotUtils.get_first_child_of_type(get_parent(), CollisionShape2D)
