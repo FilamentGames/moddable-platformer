@@ -2,6 +2,26 @@
 
 [ext_resource type="PackedScene" uid="uid://dbaal2g7b8ub0" path="res://components/enemy/storyvore_enemy.tscn" id="1_qseeg"]
 [ext_resource type="Script" uid="uid://fo0etihleu4n" path="res://components/enemy/enemy_with_shield.gd" id="2_ca7uv"]
+[ext_resource type="Texture2D" uid="uid://ddpd8pmhgsya1" path="res://assets/shield/Shield_idle_frame1.png" id="3_66ruc"]
+[ext_resource type="Texture2D" uid="uid://bb2ejwto3al61" path="res://assets/shield/Shield_idle_frame2.png" id="4_r35us"]
+[ext_resource type="Texture2D" uid="uid://dhmb1hgfg7l4g" path="res://assets/shield/Shield_idle_frame3.png" id="5_lpiwb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hmpfs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_66ruc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_r35us")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lpiwb")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(46, 90)
@@ -13,13 +33,13 @@ script = ExtResource("2_ca7uv")
 unique_name_in_owner = true
 editor_description = "Holder for placeholder shield graphic. Will probably be removed and replaced with custom sprite revision."
 
-[node name="ColorRect" type="ColorRect" parent="ShieldParent" index="0" unique_id=1951121327]
-offset_left = 27.999998
-offset_top = -89.0
-offset_right = 64.87912
-offset_bottom = -37.93916
-scale = Vector2(0.6444751, 1.7430186)
-color = Color(0, 0, 0.59, 0.38039216)
+[node name="ShieldSprite" type="AnimatedSprite2D" parent="ShieldParent" index="0" unique_id=1892024664]
+position = Vector2(45, -41)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+sprite_frames = SubResource("SpriteFrames_hmpfs")
+autoplay = "default"
+frame_progress = 0.12376249
 
 [node name="ShieldAttackHitbox" type="Area2D" parent="ShieldParent" index="1" unique_id=1796349683]
 position = Vector2(51, -45)
