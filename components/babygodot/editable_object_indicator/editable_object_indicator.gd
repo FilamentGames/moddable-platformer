@@ -32,6 +32,8 @@ var offset := Vector2(0, 0)
 ## The size of the rectangle to draw.
 var rect_size: Vector2 = Vector2(0, 0)
 
+var _target_initial_zindex: int = 0
+
 func _ready():
 	_init_animation_state()
 	var parent := get_parent()
@@ -45,7 +47,18 @@ func _ready():
 
 func _init_animation_state():
 	if not Engine.is_editor_hint():
+		_set_playmode_zindex()
 		animator.play(&"PlayMode_Off")
+
+func _set_playmode_zindex():
+	if "z_index" in get_parent():
+		_target_initial_zindex = get_parent().z_index
+		get_parent().z_index = 99
+	z_index = -1 ## In play mode we want it BEHIND the target object
+
+func _reset_playmode_zindex():
+	if "z_index" in get_parent():
+		get_parent().z_index = _target_initial_zindex
 
 func _activate_in_play_mode():
 	if Engine.is_editor_hint():
@@ -58,6 +71,7 @@ func _activate_in_play_mode():
 	animator.play(&"PlayMode_Exit")
 	await animator.animation_finished
 	animator.play(&"PlayMode_Off")
+	_reset_playmode_zindex()
 	queue_free()
 
 func _process(_delta: float) -> void:
