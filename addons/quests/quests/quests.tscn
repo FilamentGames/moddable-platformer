@@ -99,7 +99,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 script = ExtResource("2_fdhqc")
 dialogue_line = "These pin cushions seek what you tell them to."
 progress_method = 4
-hints = Array[String](["You can't reach the switch but perhaps throwing something would work.", "Select the SeekingHittableObject. Change the Seeks Onto property from Enemies to Switches. Enter Play mode and hit the pin cushion with your sword."])
+hints = Array[String](["You can't reach the switch but perhaps throwing something would work.", "Select the PinCushion. Change the Seeks Onto property from Enemies to Switches. Enter Play mode and hit the pin cushion with your sword."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_ivp3h"]

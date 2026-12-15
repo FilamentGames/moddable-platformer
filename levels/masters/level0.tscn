@@ -1302,12 +1302,12 @@ position = Vector2(9277, -160)
 position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
 
-[node name="SeekingHittableObject" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("56_g55af")]
+[node name="PinCushion" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("56_g55af")]
 position = Vector2(9542, 363.99896)
 seeks_onto = 2
 hittable = true
 
-[node name="SeekingHittableObject2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("56_g55af")]
+[node name="PinCushion2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("56_g55af")]
 position = Vector2(9776, 363.99896)
 seeks_onto = 2
 hittable = true
@@ -1344,7 +1344,7 @@ position = Vector2(8747, 328)
 shape = SubResource("RectangleShape2D_g55af")
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
-add_objects = [NodePath("../../../Props/SeekingHittableObject"), NodePath("../../../Props/SeekingHittableObject2")]
+add_objects = [NodePath("../../../Props/PinCushion"), NodePath("../../../Props/PinCushion2")]
 
 [node name="NPCs" type="Node2D" parent="Room03_GetYarnSparkPuzzle" unique_id=1205715550]
 
@@ -1829,7 +1829,7 @@ shape = SubResource("RectangleShape2D_8m0yn")
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Enemies/Enemy"), NodePath("../../../Enemies/Enemy2")]
-remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2")]
+remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion2")]
 
 [node name="NPCs" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1257661006]
 

@@ -164,31 +164,31 @@ node = NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch")
 
 [sub_resource type="Resource" id="Resource_10g7q"]
 script = ExtResource("4_2d8dw")
-node = NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject")
+node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion")
 
 [sub_resource type="Resource" id="Resource_c5fri"]
 script = ExtResource("4_2d8dw")
-node = NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject/HittableController")
-dependencies = ["Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"]
+node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion/HittableController")
+dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion"]
 
 [sub_resource type="Resource" id="Resource_sj77e"]
 script = ExtResource("4_2d8dw")
-node = NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject/ActiveCollisionController")
-dependencies = ["Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"]
+node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion/ActiveCollisionController")
+dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion"]
 
 [sub_resource type="Resource" id="Resource_0v71i"]
 script = ExtResource("4_2d8dw")
-node = NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2")
+node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2")
 
 [sub_resource type="Resource" id="Resource_tkbxy"]
 script = ExtResource("4_2d8dw")
-node = NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2/HittableController")
-dependencies = ["Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2"]
+node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2/HittableController")
+dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion2"]
 
 [sub_resource type="Resource" id="Resource_fw5q1"]
 script = ExtResource("4_2d8dw")
-node = NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2/ActiveCollisionController")
-dependencies = ["Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2"]
+node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2/ActiveCollisionController")
+dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion2"]
 
 [sub_resource type="Resource" id="Resource_ucnsv"]
 script = ExtResource("4_2d8dw")
@@ -240,7 +240,7 @@ node = NodePath("Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/CollisionSh
 [sub_resource type="Resource" id="Resource_b0x0o"]
 script = ExtResource("4_2d8dw")
 node = NodePath("EditableNodeList")
-dependencies = Array[NodePath]([NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/CollisionShape2D")])
+dependencies = Array[NodePath]([NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room06_GiantMothBoss/Platforms/Platform/RigidBody2D/CollisionShape2D")])
 
 [sub_resource type="Theme" id="Theme_ncwqi"]
 default_font_size = 64
@@ -642,7 +642,7 @@ size = Vector2(40, 2044)
 
 [node name="Main" type="Node2D" unique_id=1511591426]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=89421239]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=794885062]
 script = ExtResource("1_n2vjn")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=280926474 node_paths=PackedStringArray("nodes")]
@@ -650,7 +650,7 @@ script = ExtResource("2_ovnls")
 nodes = [NodePath("../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../Player")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=119163704]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=319822932]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("3_4bour")
 watched_nodes = Array[ExtResource("4_2d8dw")]([SubResource("Resource_vjwix"), SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o")])
@@ -1719,13 +1719,13 @@ position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
 metadata/_edit_lock_ = true
 
-[node name="SeekingHittableObject" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("55_8oae3")]
+[node name="PinCushion" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("55_8oae3")]
 position = Vector2(9542, 363.99896)
 seeks_onto = 2
 hittable = true
 metadata/_edit_lock_ = true
 
-[node name="SeekingHittableObject2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("55_8oae3")]
+[node name="PinCushion2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("55_8oae3")]
 position = Vector2(9776, 363.99896)
 seeks_onto = 2
 hittable = true
@@ -1777,7 +1777,7 @@ shape = SubResource("RectangleShape2D_sjfxr")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
-add_objects = [NodePath("../../../Props/SeekingHittableObject"), NodePath("../../../Props/SeekingHittableObject2")]
+add_objects = [NodePath("../../../Props/PinCushion"), NodePath("../../../Props/PinCushion2")]
 metadata/_edit_lock_ = true
 
 [node name="NPCs" type="Node2D" parent="Room03_GetYarnSparkPuzzle" unique_id=1205715550]
@@ -2383,7 +2383,7 @@ metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Enemies/Enemy"), NodePath("../../../Enemies/Enemy2")]
-remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/SeekingHittableObject2")]
+remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion2")]
 metadata/_edit_lock_ = true
 
 [node name="NPCs" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1257661006]
@@ -3262,7 +3262,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=1697526216 instance=ExtResource("25_tkbxy")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=875416834 instance=ExtResource("25_tkbxy")]
 metadata/_edit_lock_ = true
 
 [node name="Hud" parent="." unique_id=1514961890 instance=ExtResource("68_f8q53")]
