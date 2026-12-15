@@ -977,12 +977,12 @@ text = "Bridge closed for repair"
 position = Vector2(7622, 1)
 text = "Clearance of 1.0 meters below the gate"
 
-[node name="HittableObject" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1845041128 groups=["editable"] instance=ExtResource("43_v4g46")]
+[node name="Bobbin2" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1845041128 groups=["editable"] instance=ExtResource("43_v4g46")]
 position = Vector2(7781, -52)
 scale = Vector2(2, 2)
 hittable = true
 
-[node name="HittableObject2" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1780144432 groups=["editable"] instance=ExtResource("43_v4g46")]
+[node name="Bobbin" parent="Room02_BridgeAndSwitchPuzzles/Props" unique_id=1780144432 groups=["editable"] instance=ExtResource("43_v4g46")]
 position = Vector2(2724, 447)
 hittable = true
 
@@ -1003,7 +1003,7 @@ position = Vector2(8743, 190)
 [node name="ScreenShakeTrigger3" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1434990298 groups=["triggers"] instance=ExtResource("15_0aei4")]
 position = Vector2(4673, 184)
 
-[node name="QuestScriptTrigger_ReachedHittableObject" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1019056581 groups=["triggers"] instance=ExtResource("9_58r63")]
+[node name="QuestScriptTrigger_ReachedBobbin" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1019056581 groups=["triggers"] instance=ExtResource("9_58r63")]
 position = Vector2(2401, 182)
 scale = Vector2(2.5600097, 2.6)
 
@@ -1038,7 +1038,7 @@ position = Vector2(129, -55.5)
 shape = SubResource("RectangleShape2D_ioj4p")
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
-add_objects = [NodePath("../../../Props/HittableObject")]
+add_objects = [NodePath("../../../Props/Bobbin2")]
 remove_objects = [NodePath("../../../../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../../../Platforms/BridgePlatform")]
 
 [node name="ChangeEditableObjectsTrigger_StartScrollPuzzle2" parent="Room02_BridgeAndSwitchPuzzles/Triggers" unique_id=1790940287 groups=["triggers"] instance=ExtResource("14_m7dqe")]
@@ -1324,7 +1324,7 @@ position = Vector2(8750, 316)
 position = Vector2(6447, -262)
 scale = Vector2(1.9250565, 1.7524921)
 
-[node name="QuestScriptTrigger_ReachedSeekingHittablePuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=1280736903 groups=["triggers"] instance=ExtResource("9_58r63")]
+[node name="QuestScriptTrigger_ReachedPinCushionPuzzle" parent="Room03_GetYarnSparkPuzzle/Triggers" unique_id=1280736903 groups=["triggers"] instance=ExtResource("9_58r63")]
 position = Vector2(8686.001, 284)
 scale = Vector2(2.2000017, 2.9600024)
 
@@ -1829,7 +1829,7 @@ shape = SubResource("RectangleShape2D_8m0yn")
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
 add_objects = [NodePath("../../../Enemies/Enemy"), NodePath("../../../Enemies/Enemy2")]
-remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/HittableObject"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion2")]
+remove_objects = [NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Props/Bobbin2"), NodePath("../../../../Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("../../../../Room03_GetYarnSparkPuzzle/Props/PinCushion2")]
 
 [node name="NPCs" type="Node2D" parent="Room04_EnemyEdgePuzzle" unique_id=1257661006]
 

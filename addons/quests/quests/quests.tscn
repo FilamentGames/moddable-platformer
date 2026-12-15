@@ -71,7 +71,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 script = ExtResource("2_fdhqc")
 dialogue_line = "If only that bobbin were smaller..."
 progress_method = 4
-hints = Array[String](["You have tools to move objects and rotate them. Is there also a tool to change the bobbin's size so it could slide under the gate?", "Select the bobbin. Select the Scale tool to the right of the Rotate tool. On the bobbin you will see some colored handles. Drag these handles to scale the bobbin smaller."])
+hints = Array[String](["You have tools to move objects and rotate them. Is there also a tool to change the bobbin's size so it could slide under the gate?", "Select the bobbin. Select the Scale tool to the right of the Rotate tool. On the bobbin you will see some colored handles. Hold Shift and drag these handles to scale the bobbin smaller."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [sub_resource type="Resource" id="Resource_apt4s"]
