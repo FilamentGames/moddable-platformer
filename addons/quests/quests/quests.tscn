@@ -98,6 +98,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 [sub_resource type="Resource" id="Resource_4e8l5"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "These pin cushions seek what you tell them to."
+progress_method = 4
 hints = Array[String](["You can't reach the switch but perhaps throwing something would work.", "Select the SeekingHittableObject. Change the Seeks Onto property from Enemies to Switches. Enter Play mode and hit the pin cushion with your sword."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
@@ -125,6 +126,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 [sub_resource type="Resource" id="Resource_07gku"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "You must extend the ground beneath your feet."
+progress_method = 4
 hints = Array[String](["The platform *looks* fine, so there must be some invisible element that determines if you can stand on it or not.", "Select the CollisionShape2D that is a child of the Platform. Select the Scale tool. Resize the collision box until it is as wide as the platform looks."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
