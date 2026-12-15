@@ -13,9 +13,11 @@ var bridge: BabyGodotQuestsBridge
 ## True while the dock is registered with the editor (remove_dock errors otherwise)
 var _dock_added := false
 
+## Enforces a cooldown between scene saves. Saving several times in quick succession from the debugger thread used to crash the engine.
 var save_timer: Timer
 
-var _save_queue: int = 0
+## Whether a save was requested during the cooldown and should run when it ends.
+var _save_pending := false
 
 var checkpoints := CheckpointHelper.new()
 
@@ -45,17 +47,22 @@ func get_editor_viewport_2d() -> SubViewport:
 func set_editor_scene() -> void:
 	checkpoints.set_editor_scene()
 
+## Marks the node as edited and saves the current scene. Saves immediately unless one ran within the cooldown; requests made during the cooldown are combined into a single save when it ends, so none are dropped.
 func update_and_save_node(node: Node) -> void:
-	if not save_timer.is_stopped():
-		_save_queue += 1
-		return
-	save_timer.start()
 	EditorInterface.set_object_edited(node, true)
+	if not save_timer.is_stopped():
+		_save_pending = true
+		return
+	_save_scene_now()
+
+func _save_scene_now() -> void:
+	_save_pending = false
 	EditorInterface.save_scene()
-	while _save_queue > 0:
-		_save_queue -= 1
-		await save_timer.timeout
-		EditorInterface.save_scene()
+	save_timer.start()
+
+func _on_save_timer_timeout() -> void:
+	if _save_pending:
+		_save_scene_now()
 
 func set_inspector_dock_min_size(width: int, height: int = 0) -> void:
 	BabyGodotUtils.set_streamlined_exclusive_min_dock_size("get_inspector_dock", width, height);
@@ -101,6 +108,7 @@ func _enter_tree() -> void:
 	save_timer = Timer.new()
 	save_timer.wait_time = 2
 	save_timer.one_shot = true
+	save_timer.timeout.connect(_on_save_timer_timeout)
 	add_child(save_timer)
 
 	add_child(LevelResetter.new())
