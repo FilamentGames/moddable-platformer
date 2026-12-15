@@ -177,7 +177,7 @@ func test_it_can_serialize_the_bridge_platform_correctly():
 	var dict = serializer.serialize(bridge)
 
 	assert_eq(dict["$children"].size(), 1)
-	assert_eq(dict.keys().size(), 3)
+	assert_eq(dict.keys().size(), 4)
 
 func test_it_can_serialize_and_deserialize_an_array_of_nodes():
 	var scene: Node = autofree(Node.new())
