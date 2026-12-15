@@ -48,7 +48,7 @@ tracks/2/keys = {
 
 [sub_resource type="Animation" id="Animation_y81ng"]
 resource_name = "PlayMode_Enter"
-length = 0.4
+length = 1.3
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -56,10 +56,10 @@ tracks/0/path = NodePath("Background:self_modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.099999994, 0.13333333, 0.16666667, 0.2, 0.23333333, 0.3, 0.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.099999994, 0.13333333, 0.16666667, 0.2, 0.23333333, 0.36666667, 0.46666667, 0.56666666, 0.6666667, 0.73333335, 0.9, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196), Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 0.7490196)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -369,7 +369,7 @@ _data = {
 &"RESET": SubResource("Animation_yvrwr")
 }
 
-[node name="EditableObjectIndicator" type="Node2D" unique_id=1495589661 node_paths=PackedStringArray("edit_icon", "pencil_sprite", "arrow_rotation_pivot", "box", "animator", "play_mode_active_timer")]
+[node name="Node2D" type="Node2D" unique_id=1495589661 node_paths=PackedStringArray("edit_icon", "pencil_sprite", "arrow_rotation_pivot", "box", "animator", "play_mode_active_timer")]
 script = ExtResource("1_7effw")
 margins = Vector2(43, 37)
 edit_icon = NodePath("EditIcon")
@@ -434,12 +434,11 @@ patch_margin_right = 62
 patch_margin_bottom = 36
 
 [node name="PlayModeActiveTime" type="Timer" parent="." unique_id=1295384448]
-wait_time = 3.0
 one_shot = true
 
 [node name="PlayerDetector" type="Node2D" parent="." unique_id=711452434]
 script = ExtResource("6_yvrwr")
-distance = 450.0
+distance = 900.0
 metadata/_custom_type_script = "uid://cbr3ej471kme0"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=850137842]
