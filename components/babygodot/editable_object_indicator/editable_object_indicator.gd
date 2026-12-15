@@ -20,6 +20,12 @@ class_name EditableObjectIndicator
 ## The box that's drawn around the object.
 @export var box: Control
 
+## The animation controller.
+@export var animator: AnimationPlayer
+
+## The timer used for display during play mode.
+@export var play_mode_active_timer: Timer
+
 ## The offset from the standard position of the object.
 var offset := Vector2(0, 0)
 
@@ -27,8 +33,7 @@ var offset := Vector2(0, 0)
 var rect_size: Vector2 = Vector2(0, 0)
 
 func _ready():
-	if not Engine.is_editor_hint():
-		queue_free()
+	_init_animation_state()
 	var parent := get_parent()
 	if not "position" in parent:
 		var parent_2d: Node2D = parent.get_parent()
@@ -37,6 +42,23 @@ func _ready():
 		offset = parent_2d.global_position
 	position += offset
 	_get_rect_size()
+
+func _init_animation_state():
+	if not Engine.is_editor_hint():
+		animator.play(&"PlayMode_Off")
+
+func _activate_in_play_mode():
+	if Engine.is_editor_hint():
+		return
+	animator.play(&"PlayMode_Enter")
+	await animator.animation_finished
+	animator.play(&"PlayMode_On")
+	play_mode_active_timer.start()
+	await play_mode_active_timer.timeout
+	animator.play(&"PlayMode_Exit")
+	await animator.animation_finished
+	animator.play(&"PlayMode_Off")
+	queue_free()
 
 func _process(_delta: float) -> void:
 	if get_parent() is CollectibleCondition:
