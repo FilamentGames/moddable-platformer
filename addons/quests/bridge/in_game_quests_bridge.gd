@@ -25,6 +25,8 @@ static func _find_first_message_in_log(name: String) -> Array:
 	return _log[index]
 
 func _init(service: EditorGameMessagingService = GlobalMessagingService):
+	if Engine.is_editor_hint():
+		return
 	if not service:
 		return
 	id = _next_id
