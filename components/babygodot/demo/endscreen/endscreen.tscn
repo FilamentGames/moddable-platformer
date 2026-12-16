@@ -32,5 +32,7 @@ offset_right = 70.5
 offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "To Be Continued..."
+text = "Continue your Godot journey at...
+
+https://access.endlessstudios.com/"
 label_settings = SubResource("LabelSettings_hmpfs")
