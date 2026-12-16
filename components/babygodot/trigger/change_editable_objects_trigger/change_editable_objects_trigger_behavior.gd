@@ -7,6 +7,8 @@ class_name ChangeEditableObjectsTriggerBehavior
 
 @export var editable_object_indicator_prefab: PackedScene = load("res://components/babygodot/editable_object_indicator/editable_object_indicator.tscn")
 
+var scene: Node
+
 func run_trigger() -> void:
 	InGameQuestsBridge.update_editable_objects(_to_id_strings(add_objects), _to_id_strings(remove_objects))
 
@@ -14,7 +16,9 @@ func run_trigger() -> void:
 	_remove_editable_object_indicators_in_play_mode()
 
 func _to_id_strings(objects: Array[Node]) -> Array[String]:
-	return objects.map(func(object): return UniqueSceneId.get_id(object))
+	if is_inside_tree():
+		scene = get_tree().current_scene
+	return objects.map(func(object): return UniqueSceneId.get_id(object, scene))
 
 func _add_editable_object_indicators_in_play_mode():
 	for object: Node in add_objects:
