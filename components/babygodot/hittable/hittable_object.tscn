@@ -2,11 +2,14 @@
 
 [ext_resource type="Script" uid="uid://qabf1t04dem0" path="res://components/babygodot/hittable/hittable_object.gd" id="1_0nar6"]
 [ext_resource type="PackedScene" uid="uid://blaby3fu7jxcf" path="res://components/babygodot/hittable/hittable_controller.tscn" id="1_s58kc"]
+[ext_resource type="SpriteFrames" uid="uid://cvaodmukolbe5" path="res://components/babygodot/hittable/assets/bobbin/bobbin.tres" id="2_8fnh8"]
+[ext_resource type="Script" uid="uid://di0ia8pt7ye8j" path="res://components/babygodot/hittable/offset_animated_sprite2d.gd" id="3_eh5yg"]
 [ext_resource type="Script" uid="uid://ca5d8gptpow1e" path="res://components/babygodot/hittable/hittable_active_collision_controller.gd" id="3_mq31v"]
 [ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="4_q3udx"]
+[ext_resource type="Script" uid="uid://w8si5x11fpwj" path="res://components/babygodot/hittable/bobbin_animation_controller.gd" id="6_eh5yg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
-size = Vector2(40, 40)
+size = Vector2(54, 52)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_hmpfs"]
 radius = 40.0
@@ -16,22 +19,20 @@ collision_layer = 36
 collision_mask = 20
 script = ExtResource("1_0nar6")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=91317153]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.26666668, 0.26666668, 0.26666668, 1)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1645545138]
+position = Vector2(-8, -6)
+sprite_frames = ExtResource("2_8fnh8")
+autoplay = "default"
+frame_progress = 0.2774089
+script = ExtResource("3_eh5yg")
+animation_offsets = Dictionary[StringName, Vector2]({
+&"default": Vector2(0, 0),
+&"roll": Vector2(3, 0)
+})
+metadata/_custom_type_script = "uid://di0ia8pt7ye8j"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=62720356]
-visible = false
+position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_hmpfs")
 
 [node name="HittableController" parent="." unique_id=657948980 node_paths=PackedStringArray("target") instance=ExtResource("1_s58kc")]
@@ -42,6 +43,12 @@ target = NodePath("..")
 script = ExtResource("3_mq31v")
 area = NodePath("../AttackHitbox")
 body = NodePath("..")
+
+[node name="BobbinAnimationController" type="Node" parent="." unique_id=2047472119 node_paths=PackedStringArray("sprite", "hittable")]
+script = ExtResource("6_eh5yg")
+sprite = NodePath("../AnimatedSprite2D")
+hittable = NodePath("../HittableController")
+metadata/_custom_type_script = "uid://w8si5x11fpwj"
 
 [node name="SwordHitbox" type="Area2D" parent="." unique_id=1569599197]
 visible = false
@@ -71,3 +78,4 @@ bus = &"SFX"
 [connection signal="hit" from="." to="." method="_on_hit"]
 [connection signal="hit_wall" from="." to="HittableController" method="stop"]
 [connection signal="move_state_changed" from="HittableController" to="ActiveCollisionController" method="set_collision_active"]
+[connection signal="move_state_changed" from="HittableController" to="BobbinAnimationController" method="set_animation"]
