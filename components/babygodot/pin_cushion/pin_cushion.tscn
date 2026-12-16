@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://ddrf31d2rha4g"]
+
+[ext_resource type="Script" uid="uid://dcjjjorgllikr" path="res://components/babygodot/pin_cushion/pin_cushion.gd" id="1_dlgbr"]
+[ext_resource type="Texture2D" uid="uid://bl1coqm7gtftt" path="res://components/babygodot/pin_cushion/assets/idle/PinCushion_Idle_Frame1.png" id="1_y7knh"]
+[ext_resource type="Texture2D" uid="uid://dp3xv8gqeb5l0" path="res://components/babygodot/pin_cushion/assets/idle/PinCushion_Idle_Frame2.png" id="2_5mwwb"]
+[ext_resource type="Texture2D" uid="uid://be4ssgkxi02qx" path="res://components/babygodot/pin_cushion/assets/idle/PinCushion_Idle_Frame3.png" id="3_m6m18"]
+[ext_resource type="Texture2D" uid="uid://ddohn3jgwbxtc" path="res://components/babygodot/pin_cushion/assets/idle/Pin_Left.png" id="4_kkyuh"]
+[ext_resource type="Texture2D" uid="uid://cwq1tusydunq" path="res://components/babygodot/pin_cushion/assets/idle/Pin_Middle.png" id="5_ta68r"]
+[ext_resource type="Texture2D" uid="uid://dl7ay1rq7d7o1" path="res://components/babygodot/pin_cushion/assets/idle/Pin_Right.png" id="6_dlgbr"]
+[ext_resource type="Texture2D" uid="uid://b31ewq745noam" path="res://components/babygodot/pin_cushion/assets/idle/Fluff_Idle.png" id="7_if0v1"]
+[ext_resource type="Script" uid="uid://btrfflg4el6xy" path="res://components/babygodot/util/sprite_frame_offset_animator/sprite_frame_offset_animator.gd" id="8_ta68r"]
+[ext_resource type="Script" uid="uid://53tabr8i0mm5" path="res://components/babygodot/util/sprite_frame_offset_animator/offset_data.gd" id="9_ta68r"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hmpfs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_y7knh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5mwwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_m6m18")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ddthk"]
+radius = 57.31492
+
+[sub_resource type="Resource" id="Resource_hmpfs"]
+script = ExtResource("9_ta68r")
+animation = &"default"
+offsets = Array[Vector2]([Vector2(0, 0), Vector2(0, 2), Vector2(0, 2)])
+metadata/_custom_type_script = "uid://53tabr8i0mm5"
+
+[node name="PinCushion" type="Node2D" unique_id=2111306250]
+script = ExtResource("1_dlgbr")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=384011916]
+sprite_frames = SubResource("SpriteFrames_hmpfs")
+autoplay = "default"
+
+[node name="FluffAndPins-DoNotMove" type="Node2D" parent="." unique_id=2099768368]
+editor_description = "Don't move this node directly as it's controlled by `SpriteFrameOffsetAnimator` to sync the fluff/pin positions with the sprite anim."
+
+[node name="Pins" type="Node2D" parent="FluffAndPins-DoNotMove" unique_id=1478900142]
+
+[node name="PinLeft" type="Sprite2D" parent="FluffAndPins-DoNotMove/Pins" unique_id=1829654341]
+position = Vector2(-27, -21)
+texture = ExtResource("4_kkyuh")
+
+[node name="PinMiddle" type="Sprite2D" parent="FluffAndPins-DoNotMove/Pins" unique_id=1312311381]
+position = Vector2(1, -23)
+texture = ExtResource("5_ta68r")
+
+[node name="PinRight" type="Sprite2D" parent="FluffAndPins-DoNotMove/Pins" unique_id=420435877]
+position = Vector2(23, -15)
+texture = ExtResource("6_dlgbr")
+
+[node name="Fluff" type="Sprite2D" parent="FluffAndPins-DoNotMove" unique_id=777911537]
+position = Vector2(0, -3)
+texture = ExtResource("7_if0v1")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1237353744]
+position = Vector2(1, -3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1480265333]
+visible = false
+shape = SubResource("CircleShape2D_ddthk")
+
+[node name="SpriteFrameOffsetAnimator" type="Node" parent="." unique_id=2146122468 node_paths=PackedStringArray("target", "sprite")]
+script = ExtResource("8_ta68r")
+offset_data = Array[ExtResource("9_ta68r")]([SubResource("Resource_hmpfs")])
+target = NodePath("../FluffAndPins-DoNotMove")
+sprite = NodePath("../AnimatedSprite2D")
+metadata/_custom_type_script = "uid://btrfflg4el6xy"
