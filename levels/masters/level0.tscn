@@ -2217,7 +2217,7 @@ texture = ExtResource("7_y3jo1")
 position = Vector2(10834, -284)
 
 [node name="Room06_GiantMothBoss" type="Node2D" parent="." unique_id=547116571]
-position = Vector2(13102, 0)
+position = Vector2(12545, 0)
 
 [node name="TileMaps" type="Node2D" parent="Room06_GiantMothBoss" unique_id=833553274]
 
@@ -2454,7 +2454,7 @@ position = Vector2(14033, -331)
 position = Vector2(14875, -19)
 
 [node name="Player" parent="." unique_id=1041196418 instance=ExtResource("14_su4jx")]
-position = Vector2(361, 597)
+position = Vector2(353, 574)
 collision_mask = 7
 sprite_frames = ExtResource("20_m7dqe")
 jump_velocity = 850.0
@@ -2471,7 +2471,8 @@ position_smoothing_enabled = true
 [connection signal="on_toggle" from="Room02_BridgeAndSwitchPuzzles/Props/Switch2" to="Room02_BridgeAndSwitchPuzzles/Props/PlaceholderSwitchGate2" method="on_toggle"]
 [connection signal="on_toggle" from="Room03_GetYarnSparkPuzzle/Props/TimedSwitch" to="Room03_GetYarnSparkPuzzle/Props/PlaceholderSwitchGate3" method="on_toggle"]
 [connection signal="on_toggle" from="Room03_GetYarnSparkPuzzle/Props/Switch3" to="Room03_GetYarnSparkPuzzle/Props/PlaceholderSwitchGate4" method="on_toggle"]
-[connection signal="on_toggle" from="Room05_PaintPuzzle/Props/TimedSwitch2" to="Room03_GetYarnSparkPuzzle/Props/PlaceholderSwitchGate3" method="on_toggle"]
+[connection signal="on_toggle" from="Room05_PaintPuzzle/Props/TimedSwitch2" to="Room05_PaintPuzzle/Props/PlaceholderSwitchGate5" method="on_toggle"]
+[connection signal="on_toggle" from="Room05_PaintPuzzle/Props/TimedSwitch2" to="Room05_PaintPuzzle/Props/PlaceholderSwitchGate6" method="on_toggle"]
 
 [editable path="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle"]
 [editable path="Room01_IntroAndRockPuzzle/NPCs/Npc_MonkFlavor"]
