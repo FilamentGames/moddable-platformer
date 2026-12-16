@@ -2050,7 +2050,7 @@ position = Vector2(16385, -581)
 hittable = true
 
 [node name="PlaceholderSwitchGate5" parent="Room05_PaintPuzzle/Props" unique_id=1803165540 instance=ExtResource("41_vm00m")]
-position = Vector2(15715, -545)
+position = Vector2(15715, -573)
 
 [node name="PlaceholderSwitchGate6" parent="Room05_PaintPuzzle/Props" unique_id=1657500702 instance=ExtResource("41_vm00m")]
 position = Vector2(16738, -500)
