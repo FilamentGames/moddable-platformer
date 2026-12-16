@@ -16,7 +16,23 @@
 [ext_resource type="Texture2D" uid="uid://crxd508ruf76t" path="res://assets/text_icons/up_arrow.png" id="9_7gswb"]
 [ext_resource type="Texture2D" uid="uid://crmn8qkhjd2r" path="res://components/babygodot/generic_message_box/assets/PanelGodot_ImageBackground.png" id="9_v4sr7"]
 [ext_resource type="Script" uid="uid://1ifd6uq30ui5" path="res://components/babygodot/dialogue_box/components/just_pressed_button_shortcut.gd" id="10_b577i"]
-[ext_resource type="AnimationLibrary" uid="uid://de84gy7ed28mn" path="res://components/babygodot/dialogue_box/page_turn.tres" id="12_3akyq"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uoy1x"]
+animations = [{
+"frames": [{
+"duration": 1.4,
+"texture": ExtResource("2_v50x1")
+}, {
+"duration": 1.4,
+"texture": ExtResource("3_xlmrq")
+}, {
+"duration": 1.4,
+"texture": ExtResource("4_v4sr7")
+}],
+"loop": 1,
+"name": &"MorePages",
+"speed": 5.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yio2r"]
 resource_local_to_scene = true
@@ -33,23 +49,6 @@ animations = [{
 }],
 "loop": 1,
 "name": &"LastPage",
-"speed": 5.0
-}]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_uoy1x"]
-animations = [{
-"frames": [{
-"duration": 1.4,
-"texture": ExtResource("2_v50x1")
-}, {
-"duration": 1.4,
-"texture": ExtResource("3_xlmrq")
-}, {
-"duration": 1.4,
-"texture": ExtResource("4_v4sr7")
-}],
-"loop": 1,
-"name": &"MorePages",
 "speed": 5.0
 }]
 
@@ -71,15 +70,358 @@ text_symbol = "↑"
 image = ExtResource("9_7gswb")
 metadata/_custom_type_script = "uid://dxumxevg5rxwb"
 
-[node name="GenericBox" type="Node2D" unique_id=718634705 node_paths=PackedStringArray("label", "next_button", "canvas_layer", "corner_idle_sprite", "animation_player", "bounding_rect_provider")]
+[sub_resource type="Animation" id="Animation_fdo8x"]
+resource_name = "LastPage"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Container/MorePagesIndicator:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Container/LastPage:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Container/MorePagesIndicator:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Container/LastPage:scale")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.16666666, 0.3),
+"transitions": PackedFloat32Array(1, 1, 0.4352754),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(3.5, 3.5), Vector2(3, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_h0c8c"]
+resource_name = "MorePages"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Container/MorePagesIndicator:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Container/LastPage:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Container/MorePagesIndicator:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.16666667, 0.3),
+"transitions": PackedFloat32Array(1, 1, 0.35355344),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(3.5, 3.5), Vector2(3, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_yio2r"]
+resource_name = "MorePages_Exit"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Container/MorePagesIndicator:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Container/LastPage:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Container/MorePagesIndicator:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.3),
+"transitions": PackedFloat32Array(0.35355344, 1, 1),
+"update": 0,
+"values": [Vector2(3, 3), Vector2(3.5, 3.5), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xlmrq"]
+resource_name = "Enter"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Container:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26666668),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Container:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(695, 50), Vector2(695, -10), Vector2(695, 10)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Container/ImagePanel:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Container/ImagePanel:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.33333334, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(235, 5), Vector2(235, 50), Vector2(235, -30), Vector2(235, 15), Vector2(235, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_mip0m"]
+resource_name = "Exit"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Container:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Container:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(695, 10), Vector2(695, 50)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Container/ImagePanel:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Container/ImagePanel:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(235, 0), Vector2(235, -100)]
+}
+
+[sub_resource type="Animation" id="Animation_v4sr7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Container:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Container:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(695, 10)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Container/ImagePanel:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Container/ImagePanel:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(235, 5)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Container/MorePagesIndicator:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Container/LastPage:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Container/MorePagesIndicator:scale")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3, 3)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Container/LastPage:scale")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(3, 3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mip0m"]
+_data = {
+&"LastPage_Enter": SubResource("Animation_fdo8x"),
+&"MorePages_Enter": SubResource("Animation_h0c8c"),
+&"MorePages_Exit": SubResource("Animation_yio2r"),
+&"Panel_Enter": SubResource("Animation_xlmrq"),
+&"Panel_Exit": SubResource("Animation_mip0m"),
+&"RESET": SubResource("Animation_v4sr7")
+}
+
+[node name="GenericBox" type="Node2D" unique_id=718634705 node_paths=PackedStringArray("label", "next_button", "canvas_layer", "animation_player")]
 z_index = 1000
 script = ExtResource("1_3rxw4")
 label = NodePath("CanvasLayer/Container/VBoxContainer/DialogueText")
 next_button = NodePath("CanvasLayer/Container/VBoxContainer/NextButton")
 canvas_layer = NodePath("CanvasLayer")
-corner_idle_sprite = NodePath("")
-animation_player = NodePath("AnimationPlayer")
-bounding_rect_provider = NodePath("")
+animation_player = NodePath("")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1031154575]
 layer = 2
@@ -93,13 +435,14 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -265.0
-offset_top = -540.0
+offset_top = -530.0
 offset_right = 265.0
-offset_bottom = -210.0
+offset_bottom = -200.00674
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PageIndicators" type="Control" parent="CanvasLayer/Container" unique_id=855556587]
+[node name="MorePagesIndicator" type="Control" parent="CanvasLayer/Container" unique_id=182466142]
+visible = false
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -107,28 +450,43 @@ anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -60.0
-offset_top = -60.0
+offset_top = -59.99341
 offset_right = -30.0
-offset_bottom = -40.0
+offset_bottom = -39.99341
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(3, 3)
 
-[node name="LastPage" type="AnimatedSprite2D" parent="CanvasLayer/Container/PageIndicators" unique_id=1063288636]
-sprite_frames = SubResource("SpriteFrames_yio2r")
-animation = &"LastPage"
-frame_progress = 0.81555194
-centered = false
-offset = Vector2(-5, -1.5)
-
-[node name="MorePages" type="AnimatedSprite2D" parent="CanvasLayer/Container/PageIndicators" unique_id=1808738545]
-visible = false
+[node name="MorePagesAnim" type="AnimatedSprite2D" parent="CanvasLayer/Container/MorePagesIndicator" unique_id=479937026]
 position = Vector2(0, 0.33332825)
 sprite_frames = SubResource("SpriteFrames_uoy1x")
 animation = &"MorePages"
-frame_progress = 0.8690017
+frame_progress = 0.5903141
 centered = false
 offset = Vector2(0, -0.33332825)
+
+[node name="LastPage" type="Control" parent="CanvasLayer/Container" unique_id=855556587]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -60.0
+offset_top = -54.99341
+offset_right = -30.0
+offset_bottom = -34.99341
+grow_horizontal = 0
+grow_vertical = 0
+scale = Vector2(3, 3)
+
+[node name="LastPageAnim" type="AnimatedSprite2D" parent="CanvasLayer/Container/LastPage" unique_id=1063288636]
+sprite_frames = SubResource("SpriteFrames_yio2r")
+animation = &"LastPage"
+frame_progress = 0.08381775
+centered = false
+offset = Vector2(-5, -1.5)
 
 [node name="MainPanel" type="Control" parent="CanvasLayer/Container" unique_id=575004187]
 anchors_preset = 0
@@ -159,7 +517,7 @@ anchor_right = 0.5
 offset_left = -30.0
 offset_top = 5.0
 offset_right = 28.0
-offset_bottom = 68.0
+offset_bottom = 67.999954
 grow_horizontal = 2
 scale = Vector2(3, 3)
 pivot_offset = Vector2(29, 63)
@@ -246,8 +604,7 @@ script = ExtResource("10_b577i")
 button = NodePath("..")
 metadata/_custom_type_script = "uid://1ifd6uq30ui5"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=795356536]
-libraries/ = ExtResource("12_3akyq")
-autoplay = &"appear"
+[node name="GenericPanelAnim" type="AnimationPlayer" parent="CanvasLayer" unique_id=1360099609]
+libraries/ = SubResource("AnimationLibrary_mip0m")
 
 [connection signal="pressed" from="CanvasLayer/Container/VBoxContainer/NextButton" to="." method="_on_next_button_click"]
