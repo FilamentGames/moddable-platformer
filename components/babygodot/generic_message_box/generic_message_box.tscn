@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://c5rtibklxv11g"]
 
 [ext_resource type="Script" uid="uid://deltjlxf6ctfu" path="res://components/babygodot/dialogue_box/dialogue_box.gd" id="1_3rxw4"]
-[ext_resource type="Texture2D" uid="uid://e1vos3sffoiq" path="res://components/babygodot/dialogue_box/assets/PanelNPC_BookBackground.png" id="2_g1u7p"]
 [ext_resource type="Texture2D" uid="uid://bre72sfmqr51s" path="res://components/babygodot/generic_message_box/assets/PanelGodot_NextPage.png" id="2_v50x1"]
 [ext_resource type="Texture2D" uid="uid://cd7i7g2u6t8ni" path="res://components/babygodot/generic_message_box/assets/PanelGodot_NextPage03.png" id="3_xlmrq"]
 [ext_resource type="FontFile" uid="uid://huadpmbapadr" path="res://components/babygodot/info_indicator/Info Story.ttf" id="4_gad0q"]
@@ -16,7 +15,6 @@
 [ext_resource type="Texture2D" uid="uid://by25byra0tifn" path="res://assets/text_icons/play.png" id="8_d6ckb"]
 [ext_resource type="Texture2D" uid="uid://crxd508ruf76t" path="res://assets/text_icons/up_arrow.png" id="9_7gswb"]
 [ext_resource type="Script" uid="uid://1ifd6uq30ui5" path="res://components/babygodot/dialogue_box/components/just_pressed_button_shortcut.gd" id="10_b577i"]
-[ext_resource type="Texture2D" uid="uid://cd3kiw0i383ek" path="res://components/babygodot/dialogue_box/assets/PanelNPC_PageCorner.png" id="11_prvm7"]
 [ext_resource type="AnimationLibrary" uid="uid://de84gy7ed28mn" path="res://components/babygodot/dialogue_box/page_turn.tres" id="12_3akyq"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yio2r"]
@@ -54,44 +52,6 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hmpfs"]
-texture = ExtResource("2_g1u7p")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_acawv"]
-texture = ExtResource("6_mip0m")
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ll2xx"]
-atlas = ExtResource("11_prvm7")
-region = Rect2(0, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_r10le"]
-atlas = ExtResource("11_prvm7")
-region = Rect2(64, 0, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tildi"]
-atlas = ExtResource("11_prvm7")
-region = Rect2(128, 0, 64, 64)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_hmpfs"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": null
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ll2xx")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_r10le")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tildi")
-}],
-"loop": 2,
-"name": &"default",
-"speed": 3.0
-}]
-
 [sub_resource type="Resource" id="Resource_mcogv"]
 script = ExtResource("6_k3ier")
 text_symbol = "⏸"
@@ -113,12 +73,12 @@ metadata/_custom_type_script = "uid://dxumxevg5rxwb"
 [node name="GenericBox" type="Node2D" unique_id=718634705 node_paths=PackedStringArray("label", "next_button", "canvas_layer", "corner_idle_sprite", "animation_player", "bounding_rect_provider")]
 z_index = 1000
 script = ExtResource("1_3rxw4")
-label = NodePath("CanvasLayer/Container/Panel/VBoxContainer/DialogueText")
-next_button = NodePath("CanvasLayer/Container/Panel/VBoxContainer/NextButton")
+label = NodePath("CanvasLayer/Container/VBoxContainer/DialogueText")
+next_button = NodePath("CanvasLayer/Container/VBoxContainer/NextButton")
 canvas_layer = NodePath("CanvasLayer")
-corner_idle_sprite = NodePath("CanvasLayer/Container/Panel/PageTurn/CornerIdle")
+corner_idle_sprite = NodePath("")
 animation_player = NodePath("AnimationPlayer")
-bounding_rect_provider = NodePath("CanvasLayer/Container/BookBackground")
+bounding_rect_provider = NodePath("")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1031154575]
 layer = 2
@@ -126,68 +86,71 @@ follow_viewport_enabled = true
 
 [node name="Container" type="Control" parent="CanvasLayer" unique_id=931187152]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -265.0
+offset_top = -540.0
+offset_right = 265.0
+offset_bottom = -210.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="Control" type="Control" parent="CanvasLayer/Container" unique_id=855556587]
+[node name="PageIndicators" type="Control" parent="CanvasLayer/Container" unique_id=855556587]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -125.0
-offset_top = -80.0
+offset_left = -60.0
+offset_top = -60.0
+offset_right = -30.0
+offset_bottom = -40.0
 grow_horizontal = 0
 grow_vertical = 0
-
-[node name="LastPage" type="AnimatedSprite2D" parent="CanvasLayer/Container/Control" unique_id=1063288636]
-visible = false
-position = Vector2(28.000015, 47)
 scale = Vector2(3, 3)
+
+[node name="LastPage" type="AnimatedSprite2D" parent="CanvasLayer/Container/PageIndicators" unique_id=1063288636]
 sprite_frames = SubResource("SpriteFrames_yio2r")
 animation = &"LastPage"
-frame_progress = 0.52314943
+frame_progress = 0.24314845
+centered = false
+offset = Vector2(-5, -1.5)
 
-[node name="MorePages" type="AnimatedSprite2D" parent="CanvasLayer/Container/Control" unique_id=1808738545]
-position = Vector2(59, 31)
-scale = Vector2(3, 3)
+[node name="MorePages" type="AnimatedSprite2D" parent="CanvasLayer/Container/PageIndicators" unique_id=1808738545]
+visible = false
+position = Vector2(0, 0.33332825)
 sprite_frames = SubResource("SpriteFrames_uoy1x")
 animation = &"MorePages"
-frame_progress = 0.359558
+frame_progress = 0.29659683
+centered = false
+offset = Vector2(0, -0.33332825)
 
-[node name="BookBackground" type="PanelContainer" parent="CanvasLayer/Container" unique_id=561333977]
-visible = false
-texture_filter = 1
-custom_minimum_size = Vector2(293, 185)
-layout_mode = 0
-offset_left = -292.0
-offset_top = -190.0
-offset_right = 294.0
-offset_bottom = 180.0
-theme_override_styles/panel = SubResource("StyleBoxTexture_hmpfs")
+[node name="Panel" type="Control" parent="CanvasLayer/Container" unique_id=575004187]
+anchors_preset = 0
+offset_right = 176.0
+offset_bottom = 110.0
+scale = Vector2(3, 3)
 
-[node name="Panel" type="Panel" parent="CanvasLayer/Container" unique_id=377623138]
-z_index = 100
-texture_filter = 1
+[node name="NinePatchRect2" type="NinePatchRect" parent="CanvasLayer/Container/Panel" unique_id=622784790]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -282.0
-offset_top = -207.0
-offset_right = 230.0
-offset_bottom = 121.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-pivot_offset = Vector2(20.89, 164)
-mouse_filter = 1
-theme_override_styles/panel = SubResource("StyleBoxTexture_acawv")
+texture = ExtResource("6_mip0m")
+patch_margin_left = 50
+patch_margin_top = 50
+patch_margin_right = 50
+patch_margin_bottom = 50
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
 
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Container/Panel" unique_id=1674483679]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Container" unique_id=1674483679]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -201,22 +164,7 @@ theme_override_constants/margin_top = 32
 theme_override_constants/margin_right = 64
 theme_override_constants/margin_bottom = 16
 
-[node name="PageTurn" type="Control" parent="CanvasLayer/Container/Panel" unique_id=1896728547]
-anchors_preset = 0
-offset_right = 512.0
-offset_bottom = 328.0
-mouse_filter = 2
-mouse_behavior_recursive = 1
-
-[node name="CornerIdle" type="AnimatedSprite2D" parent="CanvasLayer/Container/Panel/PageTurn" unique_id=1865161711]
-texture_filter = 1
-position = Vector2(456, 292)
-scale = Vector2(2, 2)
-sprite_frames = SubResource("SpriteFrames_hmpfs")
-autoplay = "default"
-frame_progress = 0.97573537
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Container/Panel" unique_id=1069544845]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Container" unique_id=1069544845]
 layout_mode = 0
 offset_left = 64.0
 offset_top = 32.0
@@ -225,7 +173,7 @@ offset_bottom = 312.0
 mouse_filter = 2
 mouse_behavior_recursive = 1
 
-[node name="DialogueText" type="RichTextLabel" parent="CanvasLayer/Container/Panel/VBoxContainer" unique_id=416880659]
+[node name="DialogueText" type="RichTextLabel" parent="CanvasLayer/Container/VBoxContainer" unique_id=416880659]
 custom_minimum_size = Vector2(32, 32)
 clip_contents = false
 layout_mode = 2
@@ -245,12 +193,11 @@ text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod 
 autowrap_mode = 2
 horizontal_alignment = 1
 vertical_alignment = 1
-visible_characters = 81
-visible_ratio = 1.0384616
+visible_characters = 78
 script = ExtResource("5_8bs8v")
 symbol_substitutions = Array[ExtResource("6_k3ier")]([SubResource("Resource_mcogv"), SubResource("Resource_tildi"), SubResource("Resource_75jbi")])
 
-[node name="NextButton" type="Button" parent="CanvasLayer/Container/Panel/VBoxContainer" unique_id=2044829538]
+[node name="NextButton" type="Button" parent="CanvasLayer/Container/VBoxContainer" unique_id=2044829538]
 visible = false
 layout_mode = 2
 mouse_filter = 2
@@ -258,7 +205,7 @@ mouse_behavior_recursive = 1
 theme_override_font_sizes/font_size = 24
 text = "Next"
 
-[node name="JustPressedButtonShortcut" type="Node" parent="CanvasLayer/Container/Panel/VBoxContainer/NextButton" unique_id=377620363 node_paths=PackedStringArray("button")]
+[node name="JustPressedButtonShortcut" type="Node" parent="CanvasLayer/Container/VBoxContainer/NextButton" unique_id=377620363 node_paths=PackedStringArray("button")]
 script = ExtResource("10_b577i")
 button = NodePath("..")
 metadata/_custom_type_script = "uid://1ifd6uq30ui5"
@@ -267,5 +214,4 @@ metadata/_custom_type_script = "uid://1ifd6uq30ui5"
 libraries/ = ExtResource("12_3akyq")
 autoplay = &"appear"
 
-[connection signal="gui_input" from="CanvasLayer/Container/Panel" to="." method="_on_panel_gui_input" binds= [NodePath("CanvasLayer/Container/Panel")]]
-[connection signal="pressed" from="CanvasLayer/Container/Panel/VBoxContainer/NextButton" to="." method="_on_next_button_click"]
+[connection signal="pressed" from="CanvasLayer/Container/VBoxContainer/NextButton" to="." method="_on_next_button_click"]
