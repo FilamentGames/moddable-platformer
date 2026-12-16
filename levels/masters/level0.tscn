@@ -1292,7 +1292,7 @@ position = Vector2(8030, -498)
 position = Vector2(10466, 145)
 
 [node name="TimedSwitch" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=417686659 groups=["editable"] instance=ExtResource("50_y8cc3")]
-position = Vector2(6734, -152)
+position = Vector2(6994, 223)
 seconds_active = 1.0
 
 [node name="Switch3" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=475439328 instance=ExtResource("42_v4g46")]
@@ -1390,18 +1390,18 @@ position = Vector2(0, -75)
 position = Vector2(6878, 981)
 
 [node name="InspectorPowerup" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=459242062 groups=["powerups"] instance=ExtResource("16_m7dqe")]
-position = Vector2(6980, 183)
+position = Vector2(7232, -203)
 
 [node name="Coin18" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1295739469 instance=ExtResource("6_qy02x")]
-position = Vector2(7136, 176)
+position = Vector2(6827, -210)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin43" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1119710353 instance=ExtResource("6_qy02x")]
-position = Vector2(7399, 171)
+position = Vector2(7090, -215)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin44" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=217978787 instance=ExtResource("6_qy02x")]
-position = Vector2(7271, 171)
+position = Vector2(6962, -215)
 texture = ExtResource("7_y3jo1")
 
 [node name="Coin19" parent="Room03_GetYarnSparkPuzzle/Collectibles" unique_id=1095254317 instance=ExtResource("6_qy02x")]
