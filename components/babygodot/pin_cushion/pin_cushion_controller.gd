@@ -36,12 +36,19 @@ static var _seek_classes: Dictionary = {
 	PinCushion.Targets.Enemies: Enemy
 }
 
+var _bridge: InGameQuestsBridge
+
 func _ready() -> void:
 	if not _scene:
 		if Engine.is_editor_hint():
 			_scene = get_tree().edited_scene_root
 		else:
 			_scene = get_tree().current_scene
+	if not _bridge:
+		if Engine.is_editor_hint():
+			return
+		_bridge = InGameQuestsBridge.new()
+	_bridge.game_unpaused.connect(_reset)
 
 func hit(_attack_sign: int = 0) -> void:
 	if hittable:
@@ -75,6 +82,10 @@ func _get_closest_target_of_type(type) -> Node2D:
 				closest_target = node
 	return closest_target
 
-
 func _on_pin_cushion_target_changed(target: PinCushion.Targets) -> void:
 	seeks_onto = target
+
+func _reset() -> void:
+	_current_pin = 0
+	for i in static_pin_sprites:
+		i.visible = true
