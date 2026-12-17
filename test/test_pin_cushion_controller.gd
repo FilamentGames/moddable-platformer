@@ -29,6 +29,9 @@ func before_each():
 	controller = autofree(PinCushionController.new())
 	controller.seeks_onto = PinCushion.Targets.Switches
 	controller._scene = self
+	controller._bridge = autofree(InGameQuestsBridge.new(
+		autofree(MockEditorGameMessagingService.new())
+	))
 	controller.pin_prefab = prefab
 
 	controller.launch_points = [
@@ -88,3 +91,13 @@ func test_it_can_be_marked_unhittable():
 	controller.hit(0)
 
 	assert_eq(parent.get_child_count(), 0)
+
+func test_it_resets_on_unpause():
+	controller.hit(0)
+	controller.hit(0)
+	controller._bridge.game_unpaused.emit()
+
+	assert_eq(controller._current_pin, 0)
+	assert_true(controller.static_pin_sprites[0].visible)
+	assert_true(controller.static_pin_sprites[1].visible)
+	assert_true(controller.static_pin_sprites[2].visible)
