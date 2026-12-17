@@ -62,7 +62,7 @@
 [ext_resource type="PackedScene" uid="uid://b5hpe7b55n7b8" path="res://components/babygodot/moving_path_node/moving_path_node.tscn" id="48_ioj4p"]
 [ext_resource type="PackedScene" uid="uid://cgxv5yqfnl7u" path="res://components/platform/animatable_platform/animatable_platform.tscn" id="49_33ble"]
 [ext_resource type="PackedScene" uid="uid://dhywn8qbdx6cc" path="res://components/babygodot/switch/subtypes/timed_switch.tscn" id="50_y8cc3"]
-[ext_resource type="PackedScene" uid="uid://1gwbwvnyhbw1" path="res://components/babygodot/hittable/seeking/seeking_hittable_object.tscn" id="56_g55af"]
+[ext_resource type="PackedScene" uid="uid://ddrf31d2rha4g" path="res://components/babygodot/pin_cushion/pin_cushion.tscn" id="52_y8cc3"]
 [ext_resource type="PackedScene" uid="uid://bpllocvcq2smk" path="res://components/enemy/shielded_storyvore_enemy.tscn" id="56_xns2c"]
 
 [sub_resource type="Theme" id="Theme_ncwqi"]
@@ -1302,15 +1302,13 @@ position = Vector2(9277, -160)
 position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
 
-[node name="PinCushion" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=407874250 instance=ExtResource("56_g55af")]
-position = Vector2(9542, 363.99896)
+[node name="PinCushion" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=2111306250 instance=ExtResource("52_y8cc3")]
+position = Vector2(9535, 359)
 seeks_onto = 2
-hittable = true
 
-[node name="PinCushion2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=565184201 instance=ExtResource("56_g55af")]
-position = Vector2(9776, 363.99896)
+[node name="PinCushion2" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=593992331 instance=ExtResource("52_y8cc3")]
+position = Vector2(9783, 359)
 seeks_onto = 2
-hittable = true
 
 [node name="Triggers" type="Node2D" parent="Room03_GetYarnSparkPuzzle" unique_id=525675131]
 
