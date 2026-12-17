@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://dluaphshc06bo"]
+
+[ext_resource type="Script" uid="uid://h4iahmo5q7n2" path="res://components/babygodot/pin_cushion/pin/seeking_pin.gd" id="1_ew6hm"]
+[ext_resource type="Texture2D" uid="uid://borfeciwnyqhe" path="res://components/babygodot/pin_cushion/assets/hit_with_pins/Pin_Middle.png" id="2_fc4ql"]
+
+[sub_resource type="Animation" id="Animation_ew6hm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:modulate:a")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:collision_layer")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [32]
+}
+
+[sub_resource type="Animation" id="Animation_fc4ql"]
+resource_name = "hit_target"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:modulate:a")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:collision_layer")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [32, 0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ujxdn"]
+_data = {
+&"RESET": SubResource("Animation_ew6hm"),
+&"hit_target": SubResource("Animation_fc4ql")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hmpfs"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ddthk"]
+radius = 16.124516
+
+[node name="SeekingPin" type="CharacterBody2D" unique_id=1086739308]
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("1_ew6hm")
+speed = 400.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1962932275]
+texture = ExtResource("2_fc4ql")
+flip_v = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=708862394]
+libraries/ = SubResource("AnimationLibrary_ujxdn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=252131459]
+position = Vector2(0, -12.91)
+shape = SubResource("CircleShape2D_hmpfs")
+debug_color = Color(0.9845415, 0, 0.34705535, 0.41960785)
+
+[node name="AttackHitbox" type="Area2D" parent="." unique_id=1610500851]
+collision_layer = 64
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=2146584103]
+shape = SubResource("CircleShape2D_ddthk")
+debug_color = Color(0.9857194, 0, 0.33561736, 0.41960785)
+
+[connection signal="hit_target" from="." to="AnimationPlayer" method="play" binds= [&"hit_target"]]
+[connection signal="animation_finished" from="AnimationPlayer" to="." method="_on_animation_player_animation_finished"]

@@ -91,3 +91,20 @@ func test_it_can_handle_null_offset_array():
 
 	_set_sprite_frame(0)
 	assert_vector2_almost_eq(target.position, Vector2(0, 0))
+
+func test_it_can_apply_offset_instead_of_position():
+	controller.target = sprite
+	controller.use_offset = true
+	controller.offset_data = [
+		OffsetData.create(&"roll", [Vector2(0, 0), Vector2(1, 1), Vector2(-1, -1), Vector2(3,4)]),
+	]
+
+	sprite.play(&"roll")
+
+	_set_sprite_frame(0)
+	assert_vector2_almost_eq(sprite.offset, Vector2(0, 0))
+
+	_set_sprite_frame(1)
+	assert_vector2_almost_eq(sprite.offset, Vector2(1, 1))
+
+
