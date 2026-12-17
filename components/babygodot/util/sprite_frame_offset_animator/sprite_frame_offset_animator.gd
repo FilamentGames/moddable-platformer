@@ -6,6 +6,9 @@ class_name SpriteFrameOffsetAnimator
 ## The offsets to apply to the target for the sprite's animation frames
 @export var offset_data: Array[OffsetData]
 
+## If enabled this controller uses the `offset` property instead of `position`
+@export var use_offset: bool = false
+
 @export_group("Internal Refs")
 ## The node to move while animating
 @export var target: Node2D
@@ -33,5 +36,8 @@ func _apply_offset() -> void:
 	if not offsets:
 		return
 	var frame := mini(sprite.frame, offsets.size() - 1)
-	target.position = offsets[frame]
+	if use_offset and "offset" in target:
+		target.offset = offsets[frame]
+	else:
+		target.position = offsets[frame]
 

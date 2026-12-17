@@ -1,87 +1,97 @@
 [gd_scene format=4 uid="uid://rt514u1oqaco"]
 
-[ext_resource type="Script" uid="uid://div6o81p1idln" path="res://addons/quests_devtools/tool_objects/checkpoint_data_helper.gd" id="1_2qgy8"]
-[ext_resource type="Script" uid="uid://c7x25vo2hh3p" path="res://addons/quests/continuity/restore_saved_player_position.gd" id="1_4i31j"]
-[ext_resource type="Script" uid="uid://cwvs5uqu4hx5e" path="res://addons/quests_devtools/tool_objects/editable_node_list.gd" id="1_fer7d"]
-[ext_resource type="PackedScene" uid="uid://cswheshouik14" path="res://rules_goals/game_logic.tscn" id="1_y2rpf"]
-[ext_resource type="Script" uid="uid://ktu5vp6h2n5i" path="res://addons/quests_devtools/tool_objects/checkpoint_watch_entry.gd" id="2_1yyfg"]
-[ext_resource type="PackedScene" uid="uid://jnrusvm3gric" path="res://spaces/background.tscn" id="4_fer7d"]
-[ext_resource type="PackedScene" uid="uid://dthyncc3spfks" path="res://spaces/dangerzone.tscn" id="5_ly7wx"]
-[ext_resource type="PackedScene" uid="uid://8st4scqt06l8" path="res://components/player/player.tscn" id="6_gkcm4"]
-[ext_resource type="SpriteFrames" uid="uid://de74lrhqf0xoa" path="res://components/player/spriteframes-storyweaver.tres" id="7_igtor"]
-[ext_resource type="TileSet" uid="uid://cxchgr0dgfcak" path="res://terrain_samples/tileset_basket.tres" id="8_jkkd4"]
-[ext_resource type="PackedScene" uid="uid://w1o7xdo6gt67" path="res://components/babygodot/editable_object_indicator/editable_object_indicator.tscn" id="9_ly7wx"]
-[ext_resource type="TileSet" uid="uid://c135ryrbljtjg" path="res://terrain_samples/tileset_decorations.tres" id="11_gkcm4"]
-[ext_resource type="PackedScene" uid="uid://3jvl3cbr8eu3" path="res://components/babygodot/hittable/hittable_object.tscn" id="12_igtor"]
-[ext_resource type="PackedScene" uid="uid://d342fcnp72jx1" path="res://components/babygodot/switch/switch.tscn" id="13_jkkd4"]
-[ext_resource type="PackedScene" uid="uid://dhywn8qbdx6cc" path="res://components/babygodot/switch/subtypes/timed_switch.tscn" id="13_qbtu4"]
-[ext_resource type="PackedScene" uid="uid://dcyp5nu5cr4e8" path="res://components/babygodot/switch/placeholder_gate/placeholder_switch_gate.tscn" id="14_pdrer"]
-[ext_resource type="PackedScene" uid="uid://6xuod5sofp8c" path="res://components/platform/platform_basket_thin.tscn" id="15_jjtxt"]
-[ext_resource type="PackedScene" uid="uid://1gwbwvnyhbw1" path="res://components/babygodot/hittable/seeking/seeking_hittable_object.tscn" id="16_t86gp"]
-[ext_resource type="PackedScene" uid="uid://dbaal2g7b8ub0" path="res://components/enemy/storyvore_enemy.tscn" id="18_fqo7e"]
-[ext_resource type="PackedScene" uid="uid://dpk1jwflxtjbn" path="res://components/babygodot/yarnspark/yarnspark.tscn" id="19_fqo7e"]
-[ext_resource type="PackedScene" uid="uid://ci2y224l5trhk" path="res://components/babygodot/yarnspark/condition_types/parent_child_relationship_scroll_condition.tscn" id="20_iohjs"]
-[ext_resource type="PackedScene" uid="uid://b5hpe7b55n7b8" path="res://components/babygodot/moving_path_node/moving_path_node.tscn" id="21_pjphm"]
-[ext_resource type="PackedScene" uid="uid://cgxv5yqfnl7u" path="res://components/platform/animatable_platform/animatable_platform.tscn" id="22_pjphm"]
-[ext_resource type="PackedScene" uid="uid://bpllocvcq2smk" path="res://components/enemy/shielded_storyvore_enemy.tscn" id="23_pjphm"]
-[ext_resource type="PackedScene" uid="uid://nqjfw1ib51ut" path="res://components/babygodot/trigger/_common/quest_trigger.tscn" id="25_fj5m6"]
-[ext_resource type="PackedScene" uid="uid://dlkhl05lphpqo" path="res://components/babygodot/trigger/change_inspector_properties_trigger/change_inspector_properties_trigger.tscn" id="26_acj68"]
-
-[sub_resource type="Resource" id="Resource_fj5m6"]
-script = ExtResource("2_1yyfg")
-node = NodePath("Player")
+[ext_resource type="Script" uid="uid://c7x25vo2hh3p" path="res://addons/quests/continuity/restore_saved_player_position.gd" id="1_acj68"]
+[ext_resource type="Script" uid="uid://cwvs5uqu4hx5e" path="res://addons/quests_devtools/tool_objects/editable_node_list.gd" id="2_a2c7g"]
+[ext_resource type="Script" uid="uid://div6o81p1idln" path="res://addons/quests_devtools/tool_objects/checkpoint_data_helper.gd" id="3_se7ic"]
+[ext_resource type="Script" uid="uid://ktu5vp6h2n5i" path="res://addons/quests_devtools/tool_objects/checkpoint_watch_entry.gd" id="4_3myy7"]
+[ext_resource type="PackedScene" uid="uid://cswheshouik14" path="res://rules_goals/game_logic.tscn" id="5_3m11h"]
+[ext_resource type="PackedScene" uid="uid://jnrusvm3gric" path="res://spaces/background.tscn" id="6_7lt3h"]
+[ext_resource type="PackedScene" uid="uid://dthyncc3spfks" path="res://spaces/dangerzone.tscn" id="7_8qmdv"]
+[ext_resource type="TileSet" uid="uid://cxchgr0dgfcak" path="res://terrain_samples/tileset_basket.tres" id="8_gha7r"]
+[ext_resource type="TileSet" uid="uid://c135ryrbljtjg" path="res://terrain_samples/tileset_decorations.tres" id="9_jjx8k"]
+[ext_resource type="PackedScene" uid="uid://3jvl3cbr8eu3" path="res://components/babygodot/hittable/hittable_object.tscn" id="10_gi2q1"]
+[ext_resource type="PackedScene" uid="uid://w1o7xdo6gt67" path="res://components/babygodot/editable_object_indicator/editable_object_indicator.tscn" id="11_h2ecp"]
+[ext_resource type="PackedScene" uid="uid://d342fcnp72jx1" path="res://components/babygodot/switch/switch.tscn" id="12_eynri"]
+[ext_resource type="PackedScene" uid="uid://dcyp5nu5cr4e8" path="res://components/babygodot/switch/placeholder_gate/placeholder_switch_gate.tscn" id="13_jued4"]
+[ext_resource type="PackedScene" uid="uid://dhywn8qbdx6cc" path="res://components/babygodot/switch/subtypes/timed_switch.tscn" id="14_ehlqp"]
+[ext_resource type="PackedScene" uid="uid://1gwbwvnyhbw1" path="res://components/babygodot/hittable/seeking/seeking_hittable_object.tscn" id="15_whppm"]
+[ext_resource type="PackedScene" uid="uid://6xuod5sofp8c" path="res://components/platform/platform_basket_thin.tscn" id="16_mfy3l"]
+[ext_resource type="PackedScene" uid="uid://8st4scqt06l8" path="res://components/player/player.tscn" id="17_2ak7r"]
+[ext_resource type="SpriteFrames" uid="uid://de74lrhqf0xoa" path="res://components/player/spriteframes-storyweaver.tres" id="18_lldd1"]
+[ext_resource type="PackedScene" uid="uid://dbaal2g7b8ub0" path="res://components/enemy/storyvore_enemy.tscn" id="19_fyvjx"]
+[ext_resource type="PackedScene" uid="uid://dpk1jwflxtjbn" path="res://components/babygodot/yarnspark/yarnspark.tscn" id="20_cveq4"]
+[ext_resource type="PackedScene" uid="uid://ci2y224l5trhk" path="res://components/babygodot/yarnspark/condition_types/parent_child_relationship_scroll_condition.tscn" id="21_fekj4"]
+[ext_resource type="PackedScene" uid="uid://b5hpe7b55n7b8" path="res://components/babygodot/moving_path_node/moving_path_node.tscn" id="22_u6dmq"]
+[ext_resource type="PackedScene" uid="uid://cgxv5yqfnl7u" path="res://components/platform/animatable_platform/animatable_platform.tscn" id="23_e3tot"]
+[ext_resource type="PackedScene" uid="uid://bpllocvcq2smk" path="res://components/enemy/shielded_storyvore_enemy.tscn" id="24_lssuy"]
+[ext_resource type="PackedScene" uid="uid://nqjfw1ib51ut" path="res://components/babygodot/trigger/_common/quest_trigger.tscn" id="25_2nb3c"]
+[ext_resource type="PackedScene" uid="uid://dlkhl05lphpqo" path="res://components/babygodot/trigger/change_inspector_properties_trigger/change_inspector_properties_trigger.tscn" id="26_ptgc6"]
+[ext_resource type="PackedScene" uid="uid://ddrf31d2rha4g" path="res://components/babygodot/pin_cushion/pin_cushion.tscn" id="27_o7que"]
 
 [sub_resource type="Resource" id="Resource_acj68"]
-script = ExtResource("2_1yyfg")
+script = ExtResource("4_3myy7")
+node = NodePath("Player")
+
+[sub_resource type="Resource" id="Resource_a2c7g"]
+script = ExtResource("4_3myy7")
 node = NodePath("Player/PlayerDialogueComponent")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_a2c7g"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_se7ic"]
+script = ExtResource("4_3myy7")
 node = NodePath("Player/ModulateZIndexWhileJumping")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_se7ic"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_3myy7"]
+script = ExtResource("4_3myy7")
 node = NodePath("Player/PlayerStunState")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_3myy7"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_3m11h"]
+script = ExtResource("4_3myy7")
 node = NodePath("HittableObject")
 
-[sub_resource type="Resource" id="Resource_3m11h"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_7lt3h"]
+script = ExtResource("4_3myy7")
 node = NodePath("HittableObject/HittableController")
 dependencies = ["HittableObject"]
 
-[sub_resource type="Resource" id="Resource_7lt3h"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_8qmdv"]
+script = ExtResource("4_3myy7")
 node = NodePath("HittableObject/ActiveCollisionController")
 dependencies = ["HittableObject"]
 
-[sub_resource type="Resource" id="Resource_8qmdv"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_gha7r"]
+script = ExtResource("4_3myy7")
 node = NodePath("HittableObject2")
 
-[sub_resource type="Resource" id="Resource_gha7r"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_jjx8k"]
+script = ExtResource("4_3myy7")
 node = NodePath("HittableObject2/HittableController")
 dependencies = ["HittableObject2"]
 
-[sub_resource type="Resource" id="Resource_jjx8k"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_gi2q1"]
+script = ExtResource("4_3myy7")
 node = NodePath("HittableObject2/ActiveCollisionController")
 dependencies = ["HittableObject2"]
 
-[sub_resource type="Resource" id="Resource_gi2q1"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_h2ecp"]
+script = ExtResource("4_3myy7")
 node = NodePath("TimedSwitch")
 
-[sub_resource type="Resource" id="Resource_h2ecp"]
-script = ExtResource("2_1yyfg")
+[sub_resource type="Resource" id="Resource_eynri"]
+script = ExtResource("4_3myy7")
+node = NodePath("PinCushion")
+
+[sub_resource type="Resource" id="Resource_jued4"]
+script = ExtResource("4_3myy7")
+node = NodePath("PinCushion/Controllers/PinCushionController")
+dependencies = ["PinCushion"]
+
+[sub_resource type="Resource" id="Resource_ehlqp"]
+script = ExtResource("4_3myy7")
 node = NodePath("EditableNodeList")
-dependencies = Array[NodePath]([NodePath("Player"), NodePath("HittableObject"), NodePath("HittableObject2"), NodePath("TimedSwitch")])
+dependencies = Array[NodePath]([NodePath("Player"), NodePath("HittableObject"), NodePath("HittableObject2"), NodePath("TimedSwitch"), NodePath("PinCushion")])
 
 [sub_resource type="Curve2D" id="Curve2D_24xr1"]
 _data = {
@@ -91,93 +101,87 @@ point_count = 3
 
 [node name="DebugLevel" type="Node2D" unique_id=486818484]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=866337097]
-script = ExtResource("1_4i31j")
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=1437758301]
+script = ExtResource("1_acj68")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=1901483370 node_paths=PackedStringArray("nodes")]
-script = ExtResource("1_fer7d")
-nodes = [NodePath("../Player"), NodePath("../HittableObject"), NodePath("../HittableObject2"), NodePath("../TimedSwitch")]
+script = ExtResource("2_a2c7g")
+nodes = [NodePath("../Player"), NodePath("../HittableObject"), NodePath("../HittableObject2"), NodePath("../TimedSwitch"), NodePath("../PinCushion")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=2030944518]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=1054490243]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
-script = ExtResource("1_2qgy8")
-watched_nodes = Array[ExtResource("2_1yyfg")]([SubResource("Resource_fj5m6"), SubResource("Resource_acj68"), SubResource("Resource_a2c7g"), SubResource("Resource_se7ic"), SubResource("Resource_3myy7"), SubResource("Resource_3m11h"), SubResource("Resource_7lt3h"), SubResource("Resource_8qmdv"), SubResource("Resource_gha7r"), SubResource("Resource_jjx8k"), SubResource("Resource_gi2q1"), SubResource("Resource_h2ecp")])
+script = ExtResource("3_se7ic")
+watched_nodes = Array[ExtResource("4_3myy7")]([SubResource("Resource_acj68"), SubResource("Resource_a2c7g"), SubResource("Resource_se7ic"), SubResource("Resource_3myy7"), SubResource("Resource_3m11h"), SubResource("Resource_7lt3h"), SubResource("Resource_8qmdv"), SubResource("Resource_gha7r"), SubResource("Resource_jjx8k"), SubResource("Resource_gi2q1"), SubResource("Resource_h2ecp"), SubResource("Resource_eynri"), SubResource("Resource_jued4"), SubResource("Resource_ehlqp")])
 
-[node name="GameLogic" parent="." unique_id=1103330635 instance=ExtResource("1_y2rpf")]
+[node name="GameLogic" parent="." unique_id=1103330635 instance=ExtResource("5_3m11h")]
 win_by_collecting_coins = true
 win_by_reaching_flag = true
 metadata/_edit_lock_ = true
 
-[node name="Background" parent="." unique_id=474635500 instance=ExtResource("4_fer7d")]
+[node name="Background" parent="." unique_id=474635500 instance=ExtResource("6_7lt3h")]
 metadata/_edit_lock_ = true
 
-[node name="Dangerzone" parent="." unique_id=1478570527 instance=ExtResource("5_ly7wx")]
+[node name="Dangerzone" parent="." unique_id=1478570527 instance=ExtResource("7_8qmdv")]
 position = Vector2(3072, 1216)
 metadata/_edit_lock_ = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1444943124]
 tile_map_data = PackedByteArray("AAAAAAUAAQAAAAAAAAABAAUAAQABAAAAAAACAAUAAQABAAAAAAADAAUAAQABAAAAAAAEAAUAAQABAAAAAAAFAAUAAQABAAAAAAAGAAUAAQABAAAAAAAHAAUAAQABAAAAAAAIAAUAAQABAAAAAAAJAAUAAQABAAAAAAAKAAUAAQABAAAAAAALAAUAAQABAAAAAAAMAAUAAQABAAAAAAANAAUAAQABAAAAAAAOAAUAAQABAAAAAAAPAAUAAQABAAAAAAAQAAUAAQABAAAAAAARAAUAAQABAAAAAAASAAUAAQABAAAAAAATAAUAAQABAAAAAAAUAAUAAQABAAAAAAAVAAUAAQABAAAAAAAWAAUAAQABAAAAAAAAAAYAAQAAAAEAAAAAAAcAAQAAAAEAAAAAAAgAAQAAAAEAAAABAAgAAQAAAAEAAAABAAcAAQAAAAEAAAABAAYAAQAAAAEAAAACAAYAAQAAAAEAAAADAAYAAQAAAAEAAAAEAAYAAQAAAAEAAAAFAAYAAQAAAAEAAAAGAAYAAQAAAAEAAAACAAgAAQAAAAEAAAADAAgAAQAAAAEAAAAEAAgAAQAAAAEAAAAFAAgAAQAAAAEAAAAGAAgAAQAAAAEAAAAHAAgAAQAAAAEAAAAIAAgAAQAAAAEAAAAJAAgAAQAAAAEAAAAKAAgAAQAAAAEAAAALAAgAAQAAAAEAAAAMAAgAAQAAAAEAAAANAAgAAQAAAAEAAAAOAAgAAQAAAAEAAAAPAAgAAQAAAAEAAAAWAAYAAQAAAAEAAAAWAAcAAQAAAAEAAAAWAAgAAQAAAAEAAAAVAAgAAQAAAAEAAAAUAAgAAQAAAAEAAAATAAgAAQAAAAEAAAASAAgAAQAAAAEAAAARAAgAAQAAAAEAAAAQAAgAAQAAAAEAAAAJAAcAAQAAAAEAAAAJAAYAAQAAAAEAAAAIAAYAAQAAAAEAAAAHAAYAAQAAAAEAAAAHAAcAAQAAAAEAAAAGAAcAAQAAAAEAAAAFAAcAAQAAAAEAAAAEAAcAAQAAAAEAAAADAAcAAQAAAAEAAAACAAcAAQAAAAEAAAAIAAcAAQAAAAEAAAAKAAYAAQAAAAEAAAAKAAcAAQAAAAEAAAALAAcAAQAAAAEAAAALAAYAAQAAAAEAAAAMAAYAAQAAAAEAAAAMAAcAAQAAAAEAAAANAAcAAQAAAAEAAAANAAYAAQAAAAEAAAAOAAYAAQAAAAEAAAAOAAcAAQAAAAEAAAAPAAcAAQAAAAEAAAAPAAYAAQAAAAEAAAAQAAYAAQAAAAEAAAAQAAcAAQAAAAEAAAARAAcAAQAAAAEAAAARAAYAAQAAAAEAAAASAAYAAQAAAAEAAAASAAcAAQAAAAEAAAATAAcAAQAAAAEAAAATAAYAAQAAAAEAAAAUAAYAAQAAAAEAAAAUAAcAAQAAAAEAAAAVAAcAAQAAAAEAAAAVAAYAAQAAAAEAAAA=")
-tile_set = ExtResource("8_jkkd4")
+tile_set = ExtResource("8_gha7r")
 metadata/_edit_lock_ = true
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=848835936]
 tile_map_data = PackedByteArray("AAAMAAQAAQAFAAIAAAAFAAQAAQAFAAIAAAA=")
-tile_set = ExtResource("11_gkcm4")
+tile_set = ExtResource("9_jjx8k")
 metadata/_edit_lock_ = true
 
-[node name="HittableObject" parent="." unique_id=1845041128 instance=ExtResource("12_igtor")]
+[node name="HittableObject" parent="." unique_id=1845041128 instance=ExtResource("10_gi2q1")]
 position = Vector2(397, 597)
 
-[node name="EditableObjectIndicator" parent="HittableObject" unique_id=1495589661 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="HittableObject" unique_id=1495589661 instance=ExtResource("11_h2ecp")]
 metadata/_edit_lock_ = true
 
-[node name="HittableObject2" parent="." unique_id=2133451933 instance=ExtResource("12_igtor")]
+[node name="HittableObject2" parent="." unique_id=2133451933 instance=ExtResource("10_gi2q1")]
 position = Vector2(704, 480)
 
-[node name="EditableObjectIndicator" parent="HittableObject2" unique_id=1593876115 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="HittableObject2" unique_id=1618450420 instance=ExtResource("11_h2ecp")]
 metadata/_edit_lock_ = true
 
-[node name="Switch" parent="." unique_id=1104361663 instance=ExtResource("13_jkkd4")]
+[node name="Switch" parent="." unique_id=1104361663 instance=ExtResource("12_eynri")]
 position = Vector2(1155, 603)
 metadata/_edit_lock_ = true
 
-[node name="PlaceholderSwitchGate" parent="." unique_id=770346740 instance=ExtResource("14_pdrer")]
+[node name="PlaceholderSwitchGate" parent="." unique_id=770346740 instance=ExtResource("13_jued4")]
 position = Vector2(1601, 138)
 metadata/_edit_lock_ = true
 
-[node name="TimedSwitch" parent="." unique_id=417686659 instance=ExtResource("13_qbtu4")]
+[node name="TimedSwitch" parent="." unique_id=417686659 instance=ExtResource("14_ehlqp")]
 position = Vector2(1362, 603)
 seconds_active = 0.5
 
-[node name="EditableObjectIndicator" parent="TimedSwitch" unique_id=1185647583 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="TimedSwitch" unique_id=1334255095 instance=ExtResource("11_h2ecp")]
 metadata/_edit_lock_ = true
 
-[node name="HittableObject3" parent="." unique_id=1198991687 instance=ExtResource("16_t86gp")]
-position = Vector2(909, 619.9989)
-seeks_onto = 1
-hittable = true
-metadata/_edit_lock_ = true
-
-[node name="HittableObject4" parent="." unique_id=1610812864 instance=ExtResource("16_t86gp")]
+[node name="HittableObject4" parent="." unique_id=1610812864 instance=ExtResource("15_whppm")]
 position = Vector2(2025, 619.9989)
 seeks_onto = 2
 hittable = true
 metadata/_edit_lock_ = true
 
-[node name="Platform" parent="." unique_id=1439632278 instance=ExtResource("15_jjtxt")]
+[node name="Platform" parent="." unique_id=1439632278 instance=ExtResource("16_mfy3l")]
 position = Vector2(2204, 396)
 metadata/_edit_lock_ = true
 
-[node name="Platform2" parent="." unique_id=584020986 instance=ExtResource("15_jjtxt")]
+[node name="Platform2" parent="." unique_id=584020986 instance=ExtResource("16_mfy3l")]
 position = Vector2(3341, 501)
 width = 6
 metadata/_edit_lock_ = true
 
-[node name="Player" parent="." unique_id=1041196418 instance=ExtResource("6_gkcm4")]
+[node name="Player" parent="." unique_id=1041196418 instance=ExtResource("17_2ak7r")]
 position = Vector2(173, 577)
 collision_mask = 7
-sprite_frames = ExtResource("7_igtor")
+sprite_frames = ExtResource("18_lldd1")
 jump_velocity = 850.0
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=360442972]
@@ -187,18 +191,18 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=1101844882 instance=ExtResource("9_ly7wx")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=1211697809 instance=ExtResource("11_h2ecp")]
 metadata/_edit_lock_ = true
 
-[node name="StoryvoreEnemy" parent="." unique_id=834529607 instance=ExtResource("18_fqo7e")]
+[node name="StoryvoreEnemy" parent="." unique_id=834529607 instance=ExtResource("19_fyvjx")]
 position = Vector2(2218, 315)
 metadata/_edit_lock_ = true
 
-[node name="Yarnspark" parent="." unique_id=2086611064 instance=ExtResource("19_fqo7e")]
+[node name="Yarnspark" parent="." unique_id=2086611064 instance=ExtResource("20_cveq4")]
 position = Vector2(2722, 541)
 metadata/_edit_lock_ = true
 
-[node name="ParentChildRelationshipScrollCondition" parent="Yarnspark" unique_id=695386769 node_paths=PackedStringArray("parent_node", "child_node") instance=ExtResource("20_iohjs")]
+[node name="ParentChildRelationshipScrollCondition" parent="Yarnspark" unique_id=695386769 node_paths=PackedStringArray("parent_node", "child_node") instance=ExtResource("21_fekj4")]
 parent_node = NodePath("../TestParent")
 child_node = NodePath("../TestChild")
 metadata/_edit_lock_ = true
@@ -214,7 +218,7 @@ position = Vector2(317, 351)
 curve = SubResource("Curve2D_24xr1")
 metadata/_edit_lock_ = true
 
-[node name="PathFollower" parent="Path2D" unique_id=811366471 instance=ExtResource("21_pjphm")]
+[node name="PathFollower" parent="Path2D" unique_id=811366471 instance=ExtResource("22_u6dmq")]
 rotation = -0.0010976944
 cycle_time = 10.0
 metadata/_edit_lock_ = true
@@ -223,19 +227,19 @@ metadata/_edit_lock_ = true
 remote_path = NodePath("../../MovingPlatform")
 metadata/_edit_lock_ = true
 
-[node name="MovingPlatform" parent="Path2D" unique_id=1213343189 instance=ExtResource("22_pjphm")]
+[node name="MovingPlatform" parent="Path2D" unique_id=1213343189 instance=ExtResource("23_e3tot")]
 rotation = -0.0010976944
 metadata/_edit_lock_ = true
 
-[node name="StoryvoreEnemy2" parent="." unique_id=2006130466 instance=ExtResource("23_pjphm")]
+[node name="StoryvoreEnemy2" parent="." unique_id=2006130466 instance=ExtResource("24_lssuy")]
 position = Vector2(3315, 374)
 metadata/_edit_lock_ = true
 
-[node name="HittableObject5" parent="." unique_id=1572979346 instance=ExtResource("12_igtor")]
+[node name="HittableObject5" parent="." unique_id=1572979346 instance=ExtResource("10_gi2q1")]
 position = Vector2(2989, 366)
 metadata/_edit_lock_ = true
 
-[node name="QuestTrigger" parent="." unique_id=1750362101 node_paths=PackedStringArray("behavior") instance=ExtResource("25_fj5m6")]
+[node name="QuestTrigger" parent="." unique_id=1750362101 node_paths=PackedStringArray("behavior") instance=ExtResource("25_2nb3c")]
 position = Vector2(-6, 467)
 behavior = NodePath("ChangeInspectorPropertiesTrigger")
 metadata/_edit_lock_ = true
@@ -248,10 +252,17 @@ offset_bottom = 134.0
 color = Color(0.060000002, 0.15400016, 1, 0.3254902)
 metadata/_edit_lock_ = true
 
-[node name="ChangeInspectorPropertiesTrigger" parent="QuestTrigger" unique_id=8048684 instance=ExtResource("26_acj68")]
+[node name="ChangeInspectorPropertiesTrigger" parent="QuestTrigger" unique_id=8048684 instance=ExtResource("26_ptgc6")]
 add_editable_inspector_properties = Array[StringName]([&"process_mode"])
 remove_editable_inspector_properties = Array[StringName]([&"position"])
 remove_visible_inspector_properties = Array[StringName]([&"rotation", &"scale", &"skew"])
 metadata/_edit_lock_ = true
 
+[node name="PinCushion" parent="." unique_id=2111306250 instance=ExtResource("27_o7que")]
+position = Vector2(930, 612)
+
+[node name="EditableObjectIndicator" parent="PinCushion" unique_id=1296927832 instance=ExtResource("11_h2ecp")]
+metadata/_edit_lock_ = true
+
 [connection signal="on_toggle" from="Switch" to="PlaceholderSwitchGate" method="on_toggle"]
+[connection signal="hit" from="PinCushion" to="PinCushion/Controllers/PinCushionController" method="hit"]
