@@ -62,190 +62,219 @@
 [ext_resource type="PackedScene" uid="uid://cbr3k8b1gooxm" path="res://components/babygodot/yarnspark/condition_types/object_property_equality_scroll_condition.tscn" id="60_7mfco"]
 [ext_resource type="TileSet" uid="uid://dxsmhwoj10k6k" path="res://terrain_samples/tileset_stone_limited.tres" id="61_icvl6"]
 [ext_resource type="Texture2D" uid="uid://8j30hcey6goj" path="res://components/babygodot/info_indicator/InfoPanel.png" id="62_2ufud"]
+[ext_resource type="Script" uid="uid://dilh5jyuklov6" path="res://components/platform/platform.gd" id="62_n2vjn"]
 [ext_resource type="PackedScene" uid="uid://che3aoxmyk8m7" path="res://components/babygodot/trigger/demo_end_trigger/demo_end_trigger.tscn" id="63_k477d"]
 [ext_resource type="PackedScene" uid="uid://10andtcysmr4" path="res://components/babygodot/demo/boss/boss.tscn" id="64_n0gy7"]
 [ext_resource type="PackedScene" uid="uid://8st4scqt06l8" path="res://components/player/player.tscn" id="65_ebggu"]
 [ext_resource type="SpriteFrames" uid="uid://de74lrhqf0xoa" path="res://components/player/spriteframes-storyweaver.tres" id="66_yrokd"]
 [ext_resource type="PackedScene" uid="uid://do0lxo8lxw312" path="res://components/hud/hud2.tscn" id="67_0uym0"]
 
-[sub_resource type="Resource" id="Resource_vjwix"]
+[sub_resource type="Resource" id="Resource_n2vjn"]
 script = ExtResource("4_4bour")
 node = NodePath("Room01_IntroAndRockPuzzle/Props/RockPile")
 
-[sub_resource type="Resource" id="Resource_n2vjn"]
+[sub_resource type="Resource" id="Resource_ovnls"]
 script = ExtResource("4_4bour")
 node = NodePath("Player")
 
-[sub_resource type="Resource" id="Resource_ovnls"]
+[sub_resource type="Resource" id="Resource_4bour"]
 script = ExtResource("4_4bour")
 node = NodePath("Player/PlayerDialogueComponent")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_4bour"]
+[sub_resource type="Resource" id="Resource_2d8dw"]
 script = ExtResource("4_4bour")
 node = NodePath("Player/ModulateZIndexWhileJumping")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_2d8dw"]
+[sub_resource type="Resource" id="Resource_2h05j"]
 script = ExtResource("4_4bour")
 node = NodePath("Player/PlayerStunState")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_2h05j"]
+[sub_resource type="Resource" id="Resource_m8hul"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform")
 
-[sub_resource type="Resource" id="Resource_m8hul"]
+[sub_resource type="Resource" id="Resource_mlbs2"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin")
 
-[sub_resource type="Resource" id="Resource_mlbs2"]
+[sub_resource type="Resource" id="Resource_xuycu"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin/HittableController")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Props/Bobbin"]
 
-[sub_resource type="Resource" id="Resource_xuycu"]
+[sub_resource type="Resource" id="Resource_ypkbb"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin/ActiveCollisionController")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Props/Bobbin"]
 
-[sub_resource type="Resource" id="Resource_ypkbb"]
+[sub_resource type="Resource" id="Resource_1nw5v"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")
 
-[sub_resource type="Resource" id="Resource_1nw5v"]
+[sub_resource type="Resource" id="Resource_8s37o"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark/Controllers/CollectibleContinuity")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"]
 
-[sub_resource type="Resource" id="Resource_8s37o"]
+[sub_resource type="Resource" id="Resource_yfohq"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark/ParentChildRelationshipScrollCondition")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark", NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")]
 
-[sub_resource type="Resource" id="Resource_yfohq"]
+[sub_resource type="Resource" id="Resource_gefjw"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")
 
-[sub_resource type="Resource" id="Resource_gefjw"]
+[sub_resource type="Resource" id="Resource_ibf5t"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform")
 
-[sub_resource type="Resource" id="Resource_ibf5t"]
+[sub_resource type="Resource" id="Resource_rnh1a"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark/ParentChildRelationshipScrollCondition")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform", NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")]
 
-[sub_resource type="Resource" id="Resource_rnh1a"]
+[sub_resource type="Resource" id="Resource_k710v"]
 script = ExtResource("4_4bour")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")
 
-[sub_resource type="Resource" id="Resource_k710v"]
+[sub_resource type="Resource" id="Resource_235oo"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark")
 
-[sub_resource type="Resource" id="Resource_235oo"]
+[sub_resource type="Resource" id="Resource_4p881"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark", NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark")]
 
-[sub_resource type="Resource" id="Resource_4p881"]
+[sub_resource type="Resource" id="Resource_5bsex"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark")
 
-[sub_resource type="Resource" id="Resource_5bsex"]
+[sub_resource type="Resource" id="Resource_o0rts"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark/Controllers/CollectibleContinuity")
 dependencies = ["Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"]
 
-[sub_resource type="Resource" id="Resource_o0rts"]
+[sub_resource type="Resource" id="Resource_10g7q"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch")
 
-[sub_resource type="Resource" id="Resource_10g7q"]
+[sub_resource type="Resource" id="Resource_c5fri"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion")
 
-[sub_resource type="Resource" id="Resource_c5fri"]
+[sub_resource type="Resource" id="Resource_sj77e"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion/HittableController")
 dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion"]
 
-[sub_resource type="Resource" id="Resource_sj77e"]
+[sub_resource type="Resource" id="Resource_0v71i"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion/ActiveCollisionController")
 dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion"]
 
-[sub_resource type="Resource" id="Resource_0v71i"]
+[sub_resource type="Resource" id="Resource_tkbxy"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2")
 
-[sub_resource type="Resource" id="Resource_tkbxy"]
+[sub_resource type="Resource" id="Resource_fw5q1"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2/HittableController")
 dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion2"]
 
-[sub_resource type="Resource" id="Resource_fw5q1"]
+[sub_resource type="Resource" id="Resource_ucnsv"]
 script = ExtResource("4_4bour")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2/ActiveCollisionController")
 dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion2"]
 
-[sub_resource type="Resource" id="Resource_ucnsv"]
+[sub_resource type="Resource" id="Resource_qyp0h"]
 script = ExtResource("4_4bour")
 node = NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy")
 
-[sub_resource type="Resource" id="Resource_qyp0h"]
+[sub_resource type="Resource" id="Resource_57xpr"]
 script = ExtResource("4_4bour")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark3/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room04_EnemyEdgePuzzle/Enemies/Enemy", NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark3")]
 
-[sub_resource type="Resource" id="Resource_57xpr"]
+[sub_resource type="Resource" id="Resource_v371g"]
 script = ExtResource("4_4bour")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark3")
 
-[sub_resource type="Resource" id="Resource_v371g"]
+[sub_resource type="Resource" id="Resource_82kwf"]
 script = ExtResource("4_4bour")
 node = NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2")
 
-[sub_resource type="Resource" id="Resource_82kwf"]
+[sub_resource type="Resource" id="Resource_540av"]
 script = ExtResource("4_4bour")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark2/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room04_EnemyEdgePuzzle/Enemies/Enemy2", NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark2")]
 
-[sub_resource type="Resource" id="Resource_540av"]
+[sub_resource type="Resource" id="Resource_spn1q"]
 script = ExtResource("4_4bour")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark2")
 
-[sub_resource type="Resource" id="Resource_spn1q"]
+[sub_resource type="Resource" id="Resource_pf0lh"]
 script = ExtResource("4_4bour")
 node = NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone")
 
-[sub_resource type="Resource" id="Resource_pf0lh"]
+[sub_resource type="Resource" id="Resource_uq3f1"]
 script = ExtResource("4_4bour")
 node = NodePath("Room05_PaintPuzzle/Enemies/Enemy3")
 
-[sub_resource type="Resource" id="Resource_uq3f1"]
+[sub_resource type="Resource" id="Resource_mv2w6"]
 script = ExtResource("4_4bour")
 node = NodePath("Room05_PaintPuzzle/Collectibles/YarnSpark4/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room05_PaintPuzzle/Enemies/Enemy3", NodePath("Room05_PaintPuzzle/Collectibles/YarnSpark4")]
 
-[sub_resource type="Resource" id="Resource_mv2w6"]
+[sub_resource type="Resource" id="Resource_dtivg"]
 script = ExtResource("4_4bour")
 node = NodePath("Room05_PaintPuzzle/Collectibles/YarnSpark4")
 
-[sub_resource type="Resource" id="Resource_dtivg"]
+[sub_resource type="Resource" id="Resource_b0x0o"]
 script = ExtResource("4_4bour")
 node = NodePath("Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/CollisionShape2D")
 
-[sub_resource type="Resource" id="Resource_b0x0o"]
+[sub_resource type="Resource" id="Resource_8g6e6"]
+script = ExtResource("4_4bour")
+node = NodePath("Room05_PaintPuzzle/Props/HittableBobbin")
+
+[sub_resource type="Resource" id="Resource_qlpu5"]
+script = ExtResource("4_4bour")
+node = NodePath("Room05_PaintPuzzle/Props/HittableBobbin/HittableController")
+dependencies = ["Room05_PaintPuzzle/Props/HittableBobbin"]
+
+[sub_resource type="Resource" id="Resource_eg3aj"]
+script = ExtResource("4_4bour")
+node = NodePath("Room05_PaintPuzzle/Props/HittableBobbin/ActiveCollisionController")
+dependencies = ["Room05_PaintPuzzle/Props/HittableBobbin"]
+
+[sub_resource type="Resource" id="Resource_j8m1u"]
+script = ExtResource("4_4bour")
+node = NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin")
+
+[sub_resource type="Resource" id="Resource_4nsep"]
+script = ExtResource("4_4bour")
+node = NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin/HittableController")
+dependencies = ["Room05_PaintPuzzle/Props/DefectiveBobbin"]
+
+[sub_resource type="Resource" id="Resource_sjfxr"]
+script = ExtResource("4_4bour")
+node = NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin/ActiveCollisionController")
+dependencies = ["Room05_PaintPuzzle/Props/DefectiveBobbin"]
+
+[sub_resource type="Resource" id="Resource_cveeh"]
 script = ExtResource("4_4bour")
 node = NodePath("EditableNodeList")
-dependencies = Array[NodePath]([NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/CollisionShape2D")])
+dependencies = Array[NodePath]([NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/CollisionShape2D"), NodePath("Room05_PaintPuzzle/Props/HittableBobbin"), NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin")])
 
 [sub_resource type="Theme" id="Theme_ncwqi"]
 default_font_size = 64
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_8g6e6"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsdxu"]
 resource_local_to_scene = true
 size = Vector2(94, 258)
 
@@ -258,37 +287,58 @@ _data = {
 }
 point_count = 6
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_qlpu5"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2m1k"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_eg3aj"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvsiw"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8m1u"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c5j5x"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_4nsep"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c81hp"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_sjfxr"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_reyn1"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_cveeh"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sihoq"]
 resource_local_to_scene = true
 size = Vector2(413, 367)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsdxu"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7380v"]
 resource_local_to_scene = true
 size = Vector2(384, 40)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2m1k"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mbn6j"]
 resource_local_to_scene = true
 size = Vector2(384, 128)
+
+[sub_resource type="Animation" id="Animation_6232f"]
+resource_name = "shake"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(0, 0), Vector2(5, 4), Vector2(-2, 4), Vector2(-5, -4), Vector2(4, 5), Vector2(-4, 4), Vector2(2, -3), Vector2(-1, 0), Vector2(5, 2), Vector2(3, -2), Vector2(2, -3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cwxfq"]
+_data = {
+&"shake": SubResource("Animation_6232f")
+}
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
 size = Vector2(294.5, 260)
@@ -629,11 +679,15 @@ _data = {
 &"open": SubResource("Animation_83ym3")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvsiw"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8oae3"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c5j5x"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mr88b"]
+resource_local_to_scene = true
+size = Vector2(40, 2044)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ucnmw"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
@@ -642,7 +696,7 @@ size = Vector2(705.37476, 39.000004)
 
 [node name="Main" type="Node2D" unique_id=1511591426]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=873035893]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=783589937]
 script = ExtResource("1_vjwix")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=280926474 node_paths=PackedStringArray("nodes")]
@@ -650,10 +704,10 @@ script = ExtResource("2_n2vjn")
 nodes = [NodePath("../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../Player")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=929315097]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=898420074]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("3_ovnls")
-watched_nodes = Array[ExtResource("4_4bour")]([SubResource("Resource_vjwix"), SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o")])
+watched_nodes = Array[ExtResource("4_4bour")]([SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o"), SubResource("Resource_8g6e6"), SubResource("Resource_qlpu5"), SubResource("Resource_eg3aj"), SubResource("Resource_j8m1u"), SubResource("Resource_4nsep"), SubResource("Resource_sjfxr"), SubResource("Resource_cveeh")])
 
 [node name="GameLogic" parent="." unique_id=1461208797 instance=ExtResource("5_2d8dw")]
 win_by_collecting_coins = true
@@ -994,7 +1048,7 @@ metadata/_edit_lock_ = true
 [node name="CollisionShape2D" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="0" unique_id=490838596]
 position = Vector2(-29.166553, 0)
 scale = Vector2(1.6666486, 1)
-shape = SubResource("RectangleShape2D_8g6e6")
+shape = SubResource("RectangleShape2D_tsdxu")
 metadata/_edit_lock_ = true
 
 [node name="SkipQuestTriggerBehavior" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="1" unique_id=1238036962]
@@ -1363,7 +1417,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_qlpu5")
+shape = SubResource("RectangleShape2D_c2m1k")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1378,7 +1432,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_eg3aj")
+shape = SubResource("RectangleShape2D_lvsiw")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
@@ -1393,7 +1447,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(115, -57.5)
-shape = SubResource("RectangleShape2D_j8m1u")
+shape = SubResource("RectangleShape2D_c5j5x")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1714,6 +1768,10 @@ metadata/_edit_lock_ = true
 position = Vector2(9277, -160)
 metadata/_edit_lock_ = true
 
+[node name="Switch4" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=1440559697 instance=ExtResource("44_4nsep")]
+position = Vector2(20032, -550)
+metadata/_edit_lock_ = true
+
 [node name="Sign_Seek" parent="Room03_GetYarnSparkPuzzle/Props" unique_id=1662604952 groups=["signs"] instance=ExtResource("45_sjfxr")]
 position = Vector2(9272, 387)
 text = "Seek not the Storyvore"
@@ -1760,7 +1818,7 @@ position = Vector2(6561, -310)
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_4nsep")
+shape = SubResource("RectangleShape2D_c81hp")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1773,7 +1831,7 @@ position = Vector2(8747, 328)
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_sjfxr")
+shape = SubResource("RectangleShape2D_reyn1")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -2378,7 +2436,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(159.5, -54.5)
-shape = SubResource("RectangleShape2D_cveeh")
+shape = SubResource("RectangleShape2D_sihoq")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
@@ -2527,13 +2585,13 @@ metadata/_edit_lock_ = true
 
 [node name="PaintPuzzle_TileMapLayer_Basket" type="TileMapLayer" parent="Room05_PaintPuzzle/TileMaps" unique_id=1756752649]
 position = Vector2(2049, 0)
-tile_map_data = PackedByteArray("AABaAAMAAQALAAIAAABbAAMAAQABAAAAAABcAAMAAQABAAAAAABdAAMAAQABAAAAAABeAAMAAQABAAAAAABfAAMAAQABAAAAAABVAP//AQABAAAAAABWAP//AQAKAAEAAABWAAAAAQAKAAIAAABWAAEAAQAKAAIAAABWAAIAAQAKAAIAAABWAAMAAQAKAAIAAABWAAQAAQABAAEAAABWAAUAAQABAAEAAABWAAYAAQABAAEAAABWAAcAAQABAAEAAABYAAMAAQAKAAIAAABZAAMAAQAKAAIAAABgAAMAAQABAAAAAABhAAMAAQABAAAAAABiAAMAAQABAAAAAABjAAMAAQABAAAAAABXAAMAAQAKAAIAAABXAAQAAQABAAEAAABXAAUAAQABAAEAAABXAAYAAQABAAEAAABXAAcAAQABAAEAAABVAAMAAQAKAAIAAABVAAAAAQABAAEAAABVAAEAAQABAAEAAABVAAIAAQABAAEAAABVAAQAAQABAAEAAABYAAUAAQABAAEAAABZAAYAAQABAAEAAABaAAYAAQABAAEAAABVAAUAAQABAAEAAABVAAYAAQABAAEAAABVAAcAAQABAAEAAABYAAQAAQABAAEAAABYAAYAAQABAAEAAABYAAcAAQABAAEAAABZAAQAAQABAAEAAABZAAUAAQABAAEAAABZAAcAAQABAAEAAABaAAQAAQABAAEAAABaAAUAAQABAAEAAABaAAcAAQABAAEAAABbAAQAAQABAAEAAABbAAUAAQABAAEAAABbAAYAAQABAAEAAABbAAcAAQABAAEAAABcAAQAAQABAAEAAABcAAUAAQABAAEAAABcAAYAAQABAAEAAABcAAcAAQABAAEAAABdAAQAAQABAAEAAABdAAUAAQABAAEAAABdAAYAAQABAAEAAABdAAcAAQABAAEAAABeAAQAAQABAAEAAABeAAUAAQABAAEAAABeAAYAAQABAAEAAABeAAcAAQABAAEAAABfAAQAAQABAAEAAABfAAUAAQABAAEAAABfAAYAAQABAAEAAABfAAcAAQABAAEAAABgAAQAAQABAAEAAABgAAUAAQABAAEAAABgAAYAAQABAAEAAABgAAcAAQABAAEAAABhAAQAAQABAAEAAABhAAUAAQABAAEAAABhAAYAAQABAAEAAABhAAcAAQABAAEAAABiAAQAAQABAAEAAABiAAUAAQABAAEAAABiAAYAAQABAAEAAABiAAcAAQABAAEAAABjAAQAAQABAAEAAABjAAUAAQABAAEAAABjAAYAAQABAAEAAABjAAcAAQABAAEAAABiAP//AQAAAAAAAABiAAAAAQAAAAEAAABiAAEAAQAAAAEAAABiAAIAAQAAAAEAAABjAP//AQABAAAAAABjAAAAAQABAAEAAABjAAEAAQABAAEAAABjAAIAAQABAAEAAABXAAAAAQALAAIAAABYAAEAAQALAAIAAABZAAIAAQALAAIAAABXAAEAAQAKAAIAAABYAAIAAQAKAAIAAABXAAIAAQAKAAIAAABXAP//AQALAAEAAABYAAAAAQALAAEAAABZAAEAAQALAAEAAABaAAIAAQALAAEAAABkAP//AQABAAAAAABkAAcAAQABAAEAAABkAAYAAQABAAEAAABkAAUAAQABAAEAAABkAAQAAQABAAEAAABkAAMAAQABAAEAAABkAAIAAQABAAEAAABkAAEAAQABAAEAAABkAAAAAQABAAEAAABlAP//AQABAAAAAABmAP//AQABAAAAAABnAP//AQABAAAAAABoAP//AQABAAAAAABpAP//AQABAAAAAABqAP//AQABAAAAAABrAP//AQABAAAAAABsAP//AQABAAAAAABtAP//AQABAAAAAABuAP//AQABAAAAAABvAP//AQABAAAAAABwAP//AQABAAAAAABxAP//AQABAAAAAAByAP//AQABAAAAAABzAP//AQABAAAAAABlAAAAAQABAAEAAABlAAEAAQABAAEAAABlAAIAAQABAAEAAABlAAMAAQABAAEAAABlAAQAAQABAAEAAABlAAUAAQABAAEAAABlAAYAAQABAAEAAABlAAcAAQABAAEAAABmAAAAAQABAAEAAABmAAEAAQABAAEAAABmAAIAAQABAAEAAABmAAMAAQABAAEAAABmAAQAAQABAAEAAABmAAUAAQABAAEAAABmAAYAAQABAAEAAABmAAcAAQABAAEAAABnAAAAAQABAAEAAABnAAEAAQABAAEAAABnAAIAAQABAAEAAABnAAMAAQABAAEAAABnAAQAAQABAAEAAABnAAUAAQABAAEAAABnAAYAAQABAAEAAABnAAcAAQABAAEAAABoAAAAAQABAAEAAABoAAEAAQABAAEAAABoAAIAAQABAAEAAABoAAMAAQABAAEAAABoAAQAAQABAAEAAABoAAUAAQABAAEAAABoAAYAAQABAAEAAABoAAcAAQABAAEAAABpAAAAAQABAAEAAABpAAEAAQABAAEAAABpAAIAAQABAAEAAABpAAMAAQABAAEAAABpAAQAAQABAAEAAABpAAUAAQABAAEAAABpAAYAAQABAAEAAABpAAcAAQABAAEAAABqAAAAAQABAAEAAABqAAEAAQABAAEAAABqAAIAAQABAAEAAABqAAMAAQABAAEAAABqAAQAAQABAAEAAABqAAUAAQABAAEAAABqAAYAAQABAAEAAABqAAcAAQABAAEAAABrAAAAAQABAAEAAABrAAEAAQABAAEAAABrAAIAAQABAAEAAABrAAMAAQABAAEAAABrAAQAAQABAAEAAABrAAUAAQABAAEAAABrAAYAAQABAAEAAABrAAcAAQABAAEAAABsAAAAAQABAAEAAABsAAEAAQABAAEAAABsAAIAAQABAAEAAABsAAMAAQABAAEAAABsAAQAAQABAAEAAABsAAUAAQABAAEAAABsAAYAAQABAAEAAABsAAcAAQABAAEAAABtAAAAAQABAAEAAABtAAEAAQABAAEAAABtAAIAAQABAAEAAABtAAMAAQABAAEAAABtAAQAAQABAAEAAABtAAUAAQABAAEAAABtAAYAAQABAAEAAABtAAcAAQABAAEAAABuAAAAAQABAAEAAABuAAEAAQABAAEAAABuAAIAAQABAAEAAABuAAMAAQABAAEAAABuAAQAAQABAAEAAABuAAUAAQABAAEAAABuAAYAAQABAAEAAABuAAcAAQABAAEAAABvAAAAAQABAAEAAABvAAEAAQABAAEAAABvAAIAAQABAAEAAABvAAMAAQABAAEAAABvAAQAAQABAAEAAABvAAUAAQABAAEAAABvAAYAAQABAAEAAABvAAcAAQABAAEAAABwAAAAAQABAAEAAABwAAEAAQABAAEAAABwAAIAAQABAAEAAABwAAMAAQABAAEAAABwAAQAAQABAAEAAABwAAUAAQABAAEAAABwAAYAAQABAAEAAABwAAcAAQABAAEAAABxAAAAAQABAAEAAABxAAEAAQABAAEAAABxAAIAAQABAAEAAABxAAMAAQABAAEAAABxAAQAAQABAAEAAABxAAUAAQABAAEAAABxAAYAAQABAAEAAABxAAcAAQABAAEAAAByAAAAAQABAAEAAAByAAEAAQABAAEAAAByAAIAAQABAAEAAAByAAMAAQABAAEAAAByAAQAAQABAAEAAAByAAUAAQABAAEAAAByAAYAAQABAAEAAAByAAcAAQABAAEAAABzAAAAAQABAAEAAABzAAEAAQABAAEAAABzAAIAAQABAAEAAABzAAMAAQABAAEAAABzAAQAAQABAAEAAABzAAUAAQABAAEAAABzAAYAAQABAAEAAABzAAcAAQABAAEAAAB0AAAAAQABAAEAAAB0AAEAAQABAAEAAAB0AAIAAQABAAEAAAB0AAMAAQABAAEAAAB0AAQAAQABAAEAAAB0AAUAAQABAAEAAAB0AAYAAQABAAEAAAB0AAcAAQABAAEAAAB0AP//AQABAAAAAAA=")
+tile_map_data = PackedByteArray("AABaAAMAAQALAAIAAABbAAMAAQABAAAAAABcAAMAAQABAAAAAABdAAMAAQABAAAAAABeAAMAAQABAAAAAABfAAMAAQABAAAAAABVAP//AQABAAAAAABWAP//AQAKAAEAAABWAAAAAQAKAAIAAABWAAEAAQAKAAIAAABWAAIAAQAKAAIAAABWAAMAAQAKAAIAAABWAAQAAQABAAEAAABWAAUAAQABAAEAAABWAAYAAQABAAEAAABWAAcAAQABAAEAAABYAAMAAQAKAAIAAABZAAMAAQAKAAIAAABgAAMAAQABAAAAAABhAAMAAQABAAAAAABiAAMAAQABAAAAAABjAAMAAQABAAAAAABXAAMAAQAKAAIAAABXAAQAAQABAAEAAABXAAUAAQABAAEAAABXAAYAAQABAAEAAABXAAcAAQABAAEAAABVAAMAAQAKAAIAAABVAAAAAQABAAEAAABVAAEAAQABAAEAAABVAAIAAQABAAEAAABVAAQAAQABAAEAAABYAAUAAQABAAEAAABZAAYAAQABAAEAAABaAAYAAQABAAEAAABVAAUAAQABAAEAAABVAAYAAQABAAEAAABVAAcAAQABAAEAAABYAAQAAQABAAEAAABYAAYAAQABAAEAAABYAAcAAQABAAEAAABZAAQAAQABAAEAAABZAAUAAQABAAEAAABZAAcAAQABAAEAAABaAAQAAQABAAEAAABaAAUAAQABAAEAAABaAAcAAQABAAEAAABbAAQAAQABAAEAAABbAAUAAQABAAEAAABbAAYAAQABAAEAAABbAAcAAQABAAEAAABcAAQAAQABAAEAAABcAAUAAQABAAEAAABcAAYAAQABAAEAAABcAAcAAQABAAEAAABdAAQAAQABAAEAAABdAAUAAQABAAEAAABdAAYAAQABAAEAAABdAAcAAQABAAEAAABeAAQAAQABAAEAAABeAAUAAQABAAEAAABeAAYAAQABAAEAAABeAAcAAQABAAEAAABfAAQAAQABAAEAAABfAAUAAQABAAEAAABfAAYAAQABAAEAAABfAAcAAQABAAEAAABgAAQAAQABAAEAAABgAAUAAQABAAEAAABgAAYAAQABAAEAAABgAAcAAQABAAEAAABhAAQAAQABAAEAAABhAAUAAQABAAEAAABhAAYAAQABAAEAAABhAAcAAQABAAEAAABiAAQAAQABAAEAAABiAAUAAQABAAEAAABiAAYAAQABAAEAAABiAAcAAQABAAEAAABjAAQAAQABAAEAAABjAAUAAQABAAEAAABjAAYAAQABAAEAAABjAAcAAQABAAEAAABiAP//AQAAAAAAAABiAAAAAQAAAAEAAABiAAEAAQAAAAEAAABiAAIAAQAAAAEAAABjAP//AQABAAAAAABjAAAAAQABAAEAAABjAAEAAQABAAEAAABjAAIAAQABAAEAAABXAAAAAQALAAIAAABYAAEAAQALAAIAAABZAAIAAQALAAIAAABXAAEAAQAKAAIAAABYAAIAAQAKAAIAAABXAAIAAQAKAAIAAABXAP//AQALAAEAAABYAAAAAQALAAEAAABZAAEAAQALAAEAAABaAAIAAQALAAEAAABkAP//AQABAAAAAABkAAcAAQABAAEAAABkAAYAAQABAAEAAABkAAUAAQABAAEAAABkAAQAAQABAAEAAABkAAMAAQABAAEAAABkAAIAAQABAAEAAABkAAEAAQABAAEAAABkAAAAAQABAAEAAABlAP//AQABAAAAAABmAP//AQABAAAAAABnAP//AQABAAAAAABoAP//AQABAAAAAABpAP//AQABAAAAAABqAP//AQABAAAAAABrAP//AQABAAAAAABsAP//AQABAAAAAABtAP//AQABAAAAAABuAP//AQABAAAAAABvAP//AQABAAAAAABwAP//AQABAAAAAABxAP//AQABAAAAAAByAP//AQABAAAAAABzAP//AQABAAAAAABlAAAAAQABAAEAAABlAAEAAQABAAEAAABlAAIAAQABAAEAAABlAAMAAQABAAEAAABlAAQAAQABAAEAAABlAAUAAQABAAEAAABlAAYAAQABAAEAAABlAAcAAQABAAEAAABmAAAAAQABAAEAAABmAAEAAQABAAEAAABmAAIAAQABAAEAAABmAAMAAQABAAEAAABmAAQAAQABAAEAAABmAAUAAQABAAEAAABmAAYAAQABAAEAAABmAAcAAQABAAEAAABnAAAAAQABAAEAAABnAAEAAQABAAEAAABnAAIAAQABAAEAAABnAAMAAQABAAEAAABnAAQAAQABAAEAAABnAAUAAQABAAEAAABnAAYAAQABAAEAAABnAAcAAQABAAEAAABoAAAAAQABAAEAAABoAAEAAQABAAEAAABoAAIAAQABAAEAAABoAAMAAQABAAEAAABoAAQAAQABAAEAAABoAAUAAQABAAEAAABoAAYAAQABAAEAAABoAAcAAQABAAEAAABpAAAAAQABAAEAAABpAAEAAQABAAEAAABpAAIAAQABAAEAAABpAAMAAQABAAEAAABpAAQAAQABAAEAAABpAAUAAQABAAEAAABpAAYAAQABAAEAAABpAAcAAQABAAEAAABqAAAAAQABAAEAAABqAAEAAQABAAEAAABqAAIAAQABAAEAAABqAAMAAQABAAEAAABqAAQAAQABAAEAAABqAAUAAQABAAEAAABqAAYAAQABAAEAAABqAAcAAQABAAEAAABrAAAAAQABAAEAAABrAAEAAQABAAEAAABrAAIAAQABAAEAAABrAAMAAQABAAEAAABrAAQAAQABAAEAAABrAAUAAQABAAEAAABrAAYAAQABAAEAAABrAAcAAQABAAEAAABsAAAAAQABAAEAAABsAAEAAQABAAEAAABsAAIAAQABAAEAAABsAAMAAQABAAEAAABsAAQAAQABAAEAAABsAAUAAQABAAEAAABsAAYAAQABAAEAAABsAAcAAQABAAEAAABtAAAAAQABAAEAAABtAAEAAQABAAEAAABtAAIAAQABAAEAAABtAAMAAQABAAEAAABtAAQAAQABAAEAAABtAAUAAQABAAEAAABtAAYAAQABAAEAAABtAAcAAQABAAEAAABuAAAAAQABAAEAAABuAAEAAQABAAEAAABuAAIAAQABAAEAAABuAAMAAQABAAEAAABuAAQAAQABAAEAAABuAAUAAQABAAEAAABuAAYAAQABAAEAAABuAAcAAQABAAEAAABvAAAAAQABAAEAAABvAAEAAQABAAEAAABvAAIAAQABAAEAAABvAAMAAQABAAEAAABvAAQAAQABAAEAAABvAAUAAQABAAEAAABvAAYAAQABAAEAAABvAAcAAQABAAEAAABwAAAAAQABAAEAAABwAAEAAQABAAEAAABwAAIAAQABAAEAAABwAAMAAQABAAEAAABwAAQAAQABAAEAAABwAAUAAQABAAEAAABwAAYAAQABAAEAAABwAAcAAQABAAEAAABxAAAAAQABAAEAAABxAAEAAQABAAEAAABxAAIAAQABAAEAAABxAAMAAQABAAEAAABxAAQAAQABAAEAAABxAAUAAQABAAEAAABxAAYAAQABAAEAAABxAAcAAQABAAEAAAByAAAAAQABAAEAAAByAAEAAQABAAEAAAByAAIAAQABAAEAAAByAAMAAQABAAEAAAByAAQAAQABAAEAAAByAAUAAQABAAEAAAByAAYAAQABAAEAAAByAAcAAQABAAEAAABzAAAAAQABAAEAAABzAAEAAQABAAEAAABzAAIAAQABAAEAAABzAAMAAQABAAEAAABzAAQAAQABAAEAAABzAAUAAQABAAEAAABzAAYAAQABAAEAAABzAAcAAQABAAEAAAB0AAAAAQABAAEAAAB0AAEAAQABAAEAAAB0AAIAAQABAAEAAAB0AAMAAQABAAEAAAB0AAQAAQABAAEAAAB0AAUAAQABAAEAAAB0AAYAAQABAAEAAAB0AAcAAQABAAEAAAB0AP//AQABAAAAAAB1AP//AQABAAAAAAB1AAAAAQABAAEAAAB1AAEAAQABAAEAAAB1AAIAAQABAAEAAAB1AAMAAQABAAEAAAB1AAQAAQABAAEAAAB1AAUAAQABAAEAAAB1AAYAAQABAAEAAAB1AAcAAQABAAEAAAB2AP//AQABAAAAAAB2AAAAAQABAAEAAAB2AAEAAQABAAEAAAB2AAIAAQABAAEAAAB2AAMAAQABAAEAAAB2AAQAAQABAAEAAAB2AAUAAQABAAEAAAB2AAYAAQABAAEAAAB2AAcAAQABAAEAAAB3AP//AQABAAAAAAB3AAAAAQABAAEAAAB3AAEAAQABAAEAAAB3AAIAAQABAAEAAAB3AAMAAQABAAEAAAB3AAQAAQABAAEAAAB3AAUAAQABAAEAAAB3AAYAAQABAAEAAAB3AAcAAQABAAEAAAB4AP//AQABAAAAAAB4AAAAAQABAAEAAAB4AAEAAQABAAEAAAB4AAIAAQABAAEAAAB4AAMAAQABAAEAAAB4AAQAAQABAAEAAAB4AAUAAQABAAEAAAB4AAYAAQABAAEAAAB4AAcAAQABAAEAAAB5AP//AQABAAAAAAB5AAAAAQABAAEAAAB5AAEAAQABAAEAAAB5AAIAAQABAAEAAAB5AAMAAQABAAEAAAB5AAQAAQABAAEAAAB5AAUAAQABAAEAAAB5AAYAAQABAAEAAAB5AAcAAQABAAEAAAB6AP//AQABAAAAAAB6AAAAAQABAAEAAAB6AAEAAQABAAEAAAB6AAIAAQABAAEAAAB6AAMAAQABAAEAAAB6AAQAAQABAAEAAAB6AAUAAQABAAEAAAB6AAYAAQABAAEAAAB6AAcAAQABAAEAAAB7AP//AQABAAAAAAB7AAAAAQABAAEAAAB7AAEAAQABAAEAAAB7AAIAAQABAAEAAAB7AAMAAQABAAEAAAB7AAQAAQABAAEAAAB7AAUAAQABAAEAAAB7AAYAAQABAAEAAAB7AAcAAQABAAEAAAB8AP//AQABAAAAAAB8AAAAAQABAAEAAAB8AAEAAQABAAEAAAB8AAIAAQABAAEAAAB8AAMAAQABAAEAAAB8AAQAAQABAAEAAAB8AAUAAQABAAEAAAB8AAYAAQABAAEAAAB8AAcAAQABAAEAAAB9AP//AQABAAAAAAB9AAAAAQABAAEAAAB9AAEAAQABAAEAAAB9AAIAAQABAAEAAAB9AAMAAQABAAEAAAB9AAQAAQABAAEAAAB9AAUAAQABAAEAAAB9AAYAAQABAAEAAAB9AAcAAQABAAEAAAB+AP//AQABAAAAAAB+AAAAAQABAAEAAAB+AAEAAQABAAEAAAB+AAIAAQABAAEAAAB+AAMAAQABAAEAAAB+AAQAAQABAAEAAAB+AAUAAQABAAEAAAB+AAYAAQABAAEAAAB+AAcAAQABAAEAAAB/AP//AQABAAAAAAB/AAAAAQABAAEAAAB/AAEAAQABAAEAAAB/AAIAAQABAAEAAAB/AAMAAQABAAEAAAB/AAQAAQABAAEAAAB/AAUAAQABAAEAAAB/AAYAAQABAAEAAAB/AAcAAQABAAEAAACAAP//AQABAAAAAACAAAAAAQABAAEAAACAAAEAAQABAAEAAACAAAIAAQABAAEAAACAAAMAAQABAAEAAACAAAQAAQABAAEAAACAAAUAAQABAAEAAACAAAYAAQABAAEAAACAAAcAAQABAAEAAACBAP//AQABAAAAAACBAAAAAQABAAEAAACBAAEAAQABAAEAAACBAAIAAQABAAEAAACBAAMAAQABAAEAAACBAAQAAQABAAEAAACBAAUAAQABAAEAAACBAAYAAQABAAEAAACBAAcAAQABAAEAAACCAP//AQABAAAAAACCAAAAAQABAAEAAACCAAEAAQABAAEAAACCAAIAAQABAAEAAACCAAMAAQABAAEAAACCAAQAAQABAAEAAACCAAUAAQABAAEAAACCAAYAAQABAAEAAACCAAcAAQABAAEAAACDAP//AQABAAAAAACDAAAAAQABAAEAAACDAAEAAQABAAEAAACDAAIAAQABAAEAAACDAAMAAQABAAEAAACDAAQAAQABAAEAAACDAAUAAQABAAEAAACDAAYAAQABAAEAAACDAAcAAQABAAEAAAB2APv/AQALAAEAAAB2APz/AQALAAIAAAB3APz/AQAKAAEAAAB4APz/AQAKAAEAAAB1APv/AQAKAAEAAAB0APv/AQAKAAEAAAB0APz/AQAKAAIAAAB1APz/AQAKAAIAAACAAPv/AQAKAAEAAAB/APv/AQAKAAEAAAB+APv/AQAJAAEAAAB+APz/AQAJAAIAAAB9APz/AQAKAAEAAAB8APz/AQAKAAEAAAB/APz/AQAKAAIAAACAAPz/AQAKAAIAAAA=")
 tile_set = ExtResource("9_xuycu")
 metadata/_edit_lock_ = true
 
 [node name="PaintPuzzle_TileMapLayer_Stone" type="TileMapLayer" parent="Room05_PaintPuzzle/TileMaps" unique_id=848918108]
 position = Vector2(2049, 0)
-tile_map_data = PackedByteArray("AABlAPH/AQAFAAIAAABmAPH/AQAFAAIAAABnAPH/AQAFAAIAAABoAPH/AQAFAAIAAABpAPH/AQAFAAIAAABqAPH/AQAFAAIAAABrAPH/AQAFAAIAAABsAPH/AQAFAAIAAABtAPH/AQAFAAIAAABuAPH/AQAFAAIAAABvAPH/AQAFAAIAAABwAPH/AQAFAAIAAABxAPH/AQAFAAIAAAByAPH/AQAFAAIAAABzAPH/AQAFAAIAAAB0APH/AQAFAAIAAAB1APH/AQAFAAIAAAB1APL/AQAFAAIAAAB1APP/AQAFAAIAAAB1APT/AQAFAAIAAAB1APX/AQAFAAIAAAB1APb/AQAFAAIAAAB1APf/AQAFAAIAAAB1APj/AQAFAAIAAAB1APn/AQAFAAIAAAB1APr/AQAFAAIAAAB1APv/AQAFAAIAAAB1APz/AQAFAAIAAAB1AP3/AQAFAAIAAAB1AP7/AQAFAAIAAAB1AP//AQAFAAIAAAB1AAAAAQAFAAIAAAB1AAEAAQAFAAIAAAB1AAIAAQAFAAIAAAB1AAMAAQAFAAIAAAB1AAQAAQAFAAIAAAB1AAUAAQAFAAIAAABkAAgAAQABAAAAAABjAAgAAQABAAAAAABiAAgAAQABAAAAAABhAAgAAQABAAAAAABgAAgAAQABAAAAAABfAAgAAQABAAAAAABeAAgAAQABAAAAAABdAAgAAQABAAAAAABcAAgAAQABAAAAAABbAAgAAQABAAAAAABaAAgAAQABAAAAAABZAAgAAQABAAAAAABYAAgAAQABAAAAAABXAAgAAQABAAAAAABWAAgAAQABAAAAAABVAAgAAQABAAAAAABlAAgAAQABAAAAAABmAAgAAQABAAAAAABnAAgAAQABAAAAAABoAAgAAQABAAAAAABpAAgAAQABAAAAAABqAAgAAQABAAAAAABrAAgAAQABAAAAAABsAAgAAQABAAAAAABtAAgAAQABAAAAAABuAAgAAQABAAAAAABvAAgAAQABAAAAAABwAAgAAQABAAAAAABxAAgAAQABAAAAAAByAAgAAQABAAAAAABzAAgAAQABAAAAAAB0AAgAAQABAAAAAAA=")
+tile_map_data = PackedByteArray("AABlAPH/AQAFAAIAAABmAPH/AQAFAAIAAABnAPH/AQAFAAIAAABoAPH/AQAFAAIAAABpAPH/AQAFAAIAAABqAPH/AQAFAAIAAABrAPH/AQAFAAIAAABsAPH/AQAFAAIAAABtAPH/AQAFAAIAAABuAPH/AQAFAAIAAABvAPH/AQAFAAIAAABwAPH/AQAFAAIAAABxAPH/AQAFAAIAAAByAPH/AQAFAAIAAABzAPH/AQAFAAIAAAB0APH/AQAFAAIAAAB1APH/AQAFAAIAAAB1APL/AQAFAAIAAAB1APP/AQAFAAIAAAB1APT/AQAFAAIAAAB1APX/AQAFAAIAAAB1APb/AQAFAAIAAAB1APf/AQAFAAIAAAB1APj/AQAFAAIAAAB1APn/AQAFAAIAAAB1APr/AQAFAAIAAAB1APv/AQAFAAIAAAB1APz/AQAFAAIAAAB1AP3/AQAFAAIAAAB1AP7/AQAFAAIAAAB1AP//AQAFAAIAAAB1AAAAAQAFAAIAAAB1AAEAAQAFAAIAAAB1AAIAAQAFAAIAAAB1AAMAAQAFAAIAAAB1AAQAAQAFAAIAAAB1AAUAAQAFAAIAAABkAAgAAQABAAAAAABjAAgAAQABAAAAAABiAAgAAQABAAAAAABhAAgAAQABAAAAAABgAAgAAQABAAAAAABfAAgAAQABAAAAAABeAAgAAQABAAAAAABdAAgAAQABAAAAAABcAAgAAQABAAAAAABbAAgAAQABAAAAAABaAAgAAQABAAAAAABZAAgAAQABAAAAAABYAAgAAQABAAAAAABXAAgAAQABAAAAAABWAAgAAQABAAAAAABVAAgAAQABAAAAAABlAAgAAQABAAAAAABmAAgAAQABAAAAAABnAAgAAQABAAAAAABoAAgAAQABAAAAAABpAAgAAQABAAAAAABqAAgAAQABAAAAAABrAAgAAQABAAAAAABsAAgAAQABAAAAAABtAAgAAQABAAAAAABuAAgAAQABAAAAAABvAAgAAQABAAAAAABwAAgAAQABAAAAAABxAAgAAQABAAAAAAByAAgAAQABAAAAAABzAAgAAQABAAAAAAB0AAgAAQABAAAAAAB1AAgAAQABAAAAAAB2AAgAAQABAAAAAAB3AAgAAQABAAAAAAB4AAgAAQABAAAAAAB5AAgAAQABAAAAAAB6AAgAAQABAAAAAAB7AAgAAQABAAAAAAB8AAgAAQABAAAAAAB9AAgAAQABAAAAAAB+AAgAAQABAAAAAAB/AAgAAQABAAAAAACAAAgAAQABAAAAAACBAAgAAQABAAAAAACCAAgAAQABAAAAAACDAAgAAQABAAAAAACEAAgAAQABAAAAAAA=")
 tile_set = ExtResource("10_ypkbb")
 metadata/_edit_lock_ = true
 
@@ -2544,7 +2602,7 @@ metadata/_edit_lock_ = true
 
 [node name="PaintPuzzle_TileMapLayer_Barriers" type="TileMapLayer" parent="Room05_PaintPuzzle/TileMaps" unique_id=802673709]
 position = Vector2(2049, 0)
-tile_map_data = PackedByteArray("AABkAPH/AAABAAAAAABkAPL/AAABAAAAAABkAPP/AAABAAAAAABkAPT/AAABAAAAAABkAPX/AAABAAAAAABkAPb/AAABAAAAAABkAPf/AAABAAAAAABkAP//AAABAAAAAABkAAAAAAABAAAAAABkAAEAAAABAAAAAABkAAIAAAABAAAAAABkAAMAAAABAAAAAABkAAQAAAABAAAAAABkAAUAAAABAAAAAABkAAYAAAABAAAAAABkAAcAAAABAAAAAABjAPH/AAABAAAAAABiAPH/AAABAAAAAABhAPH/AAABAAAAAABgAPH/AAABAAAAAABfAPH/AAABAAAAAABeAPH/AAABAAAAAABdAPH/AAABAAAAAABcAPH/AAABAAAAAABbAPH/AAABAAAAAABaAPH/AAABAAAAAABZAPH/AAABAAAAAABYAPH/AAABAAAAAABXAPH/AAABAAAAAABWAPH/AAABAAAAAABVAPH/AAABAAAAAABjAAcAAAABAAAAAABiAAcAAAABAAAAAABjAAYAAAABAAAAAABjAAUAAAABAAAAAABlAPH/AAABAAAAAABmAPH/AAABAAAAAABnAPH/AAABAAAAAABoAPH/AAABAAAAAABpAPH/AAABAAAAAABqAPH/AAABAAAAAABrAPH/AAABAAAAAABsAPH/AAABAAAAAABtAPH/AAABAAAAAABuAPH/AAABAAAAAABvAPH/AAABAAAAAABwAPH/AAABAAAAAABxAPH/AAABAAAAAAByAPH/AAABAAAAAABzAPH/AAABAAAAAAB0APH/AAABAAAAAAB0APL/AAABAAAAAAB0APP/AAABAAAAAAB0APT/AAABAAAAAAB0APX/AAABAAAAAAB0APb/AAABAAAAAAB0APf/AAABAAAAAAB0APj/AAABAAAAAAB0APn/AAABAAAAAAB0APr/AAABAAAAAAB0APv/AAABAAAAAAB0APz/AAABAAAAAAB0AP//AAABAAAAAAB0AAAAAAABAAAAAAB0AAEAAAABAAAAAAB0AAIAAAABAAAAAAB0AAMAAAABAAAAAAB0AAQAAAABAAAAAAB0AAUAAAABAAAAAAB0AAYAAAABAAAAAAB0AAcAAAABAAAAAABkAPv/AAABAAAAAABkAPr/AAABAAAAAABkAPn/AAABAAAAAABkAPj/AAABAAAAAABkAPz/AAABAAAAAABlAPz/AAABAAAAAABtAPz/AAABAAAAAABsAPr/AAABAAAAAABtAPr/AAABAAAAAABuAPr/AAABAAAAAABvAPr/AAABAAAAAABwAPr/AAABAAAAAABxAPr/AAABAAAAAABxAPv/AAABAAAAAABtAPv/AAABAAAAAABlAPv/AAABAAAAAABmAPv/AAABAAAAAABnAPv/AAABAAAAAABoAPr/AAABAAAAAABnAPr/AAABAAAAAABmAPr/AAABAAAAAABlAPr/AAABAAAAAABlAPn/AAABAAAAAABmAPn/AAABAAAAAABnAPn/AAABAAAAAABoAPn/AAABAAAAAABpAPj/AAABAAAAAABoAPj/AAABAAAAAABnAPj/AAABAAAAAABmAPj/AAABAAAAAABlAPj/AAABAAAAAABlAPf/AAABAAAAAABmAPf/AAABAAAAAABnAPf/AAABAAAAAABoAPf/AAABAAAAAABpAPf/AAABAAAAAABlAPP/AAABAAAAAABlAPT/AAABAAAAAABlAPX/AAABAAAAAABlAPb/AAABAAAAAABmAPX/AAABAAAAAABmAPb/AAABAAAAAABnAPX/AAABAAAAAABnAPb/AAABAAAAAABoAPb/AAABAAAAAABrAPf/AAABAAAAAABrAPj/AAABAAAAAABrAPn/AAABAAAAAABsAPb/AAABAAAAAABsAPf/AAABAAAAAABsAPj/AAABAAAAAABsAPn/AAABAAAAAABtAPb/AAABAAAAAABtAPf/AAABAAAAAABtAPj/AAABAAAAAABtAPn/AAABAAAAAABuAPb/AAABAAAAAABuAPf/AAABAAAAAABuAPj/AAABAAAAAABuAPn/AAABAAAAAABvAPX/AAABAAAAAABvAPb/AAABAAAAAABvAPf/AAABAAAAAABvAPj/AAABAAAAAABvAPn/AAABAAAAAABwAPT/AAABAAAAAABwAPX/AAABAAAAAABwAPb/AAABAAAAAABwAPf/AAABAAAAAABwAPj/AAABAAAAAABwAPn/AAABAAAAAABxAPP/AAABAAAAAABxAPT/AAABAAAAAABxAPX/AAABAAAAAABxAPb/AAABAAAAAABxAPf/AAABAAAAAABxAPj/AAABAAAAAABxAPn/AAABAAAAAAByAPL/AAABAAAAAABrAPb/AAABAAAAAABpAPb/AAABAAAAAABoAPX/AAABAAAAAABpAPX/AAABAAAAAABrAPX/AAABAAAAAABsAPX/AAABAAAAAABtAPX/AAABAAAAAABuAPX/AAABAAAAAABoAPT/AAABAAAAAABpAPT/AAABAAAAAABrAPT/AAABAAAAAABsAPT/AAABAAAAAABtAPT/AAABAAAAAABuAPT/AAABAAAAAABvAPT/AAABAAAAAABmAPT/AAABAAAAAABnAPT/AAABAAAAAABmAPP/AAABAAAAAABnAPP/AAABAAAAAABoAPP/AAABAAAAAABpAPP/AAABAAAAAABrAPP/AAABAAAAAABsAPP/AAABAAAAAABtAPP/AAABAAAAAABuAPP/AAABAAAAAABvAPP/AAABAAAAAABwAPP/AAABAAAAAABlAPL/AAABAAAAAABmAPL/AAABAAAAAABnAPL/AAABAAAAAABoAPL/AAABAAAAAABpAPL/AAABAAAAAABrAPL/AAABAAAAAABsAPL/AAABAAAAAABtAPL/AAABAAAAAABuAPL/AAABAAAAAABvAPL/AAABAAAAAABwAPL/AAABAAAAAABxAPL/AAABAAAAAABqAPL/AAABAAAAAABzAPL/AAABAAAAAABpAPn/AAABAAAAAABsAPv/AAABAAAAAABrAPr/AAABAAAAAABpAPr/AAABAAAAAABsAPz/AAABAAAAAABxAPz/AAABAAAAAABoAPv/AAABAAAAAABpAPv/AAABAAAAAABrAPv/AAABAAAAAABmAPz/AAABAAAAAABnAPz/AAABAAAAAABoAPz/AAABAAAAAABpAPz/AAABAAAAAABrAPz/AAABAAAAAABzAPP/AAABAAAAAABzAPT/AAABAAAAAABzAPX/AAABAAAAAABzAPb/AAABAAAAAABzAPf/AAABAAAAAABzAPj/AAABAAAAAABzAPn/AAABAAAAAABzAPr/AAABAAAAAABzAPv/AAABAAAAAABzAPz/AAABAAAAAABuAPv/AAABAAAAAABuAPz/AAABAAAAAAA=")
+tile_map_data = PackedByteArray("AABkAPH/AAABAAAAAABkAPL/AAABAAAAAABkAPP/AAABAAAAAABkAPT/AAABAAAAAABkAPX/AAABAAAAAABkAPb/AAABAAAAAABkAPf/AAABAAAAAABkAP//AAABAAAAAABkAAAAAAABAAAAAABkAAEAAAABAAAAAABkAAIAAAABAAAAAABkAAMAAAABAAAAAABkAAQAAAABAAAAAABkAAUAAAABAAAAAABkAAYAAAABAAAAAABkAAcAAAABAAAAAABjAPH/AAABAAAAAABiAPH/AAABAAAAAABhAPH/AAABAAAAAABgAPH/AAABAAAAAABfAPH/AAABAAAAAABeAPH/AAABAAAAAABdAPH/AAABAAAAAABcAPH/AAABAAAAAABbAPH/AAABAAAAAABaAPH/AAABAAAAAABZAPH/AAABAAAAAABYAPH/AAABAAAAAABXAPH/AAABAAAAAABWAPH/AAABAAAAAABVAPH/AAABAAAAAABjAAcAAAABAAAAAABiAAcAAAABAAAAAABjAAYAAAABAAAAAABjAAUAAAABAAAAAABlAPH/AAABAAAAAABmAPH/AAABAAAAAABnAPH/AAABAAAAAABoAPH/AAABAAAAAABpAPH/AAABAAAAAABqAPH/AAABAAAAAABrAPH/AAABAAAAAABsAPH/AAABAAAAAABtAPH/AAABAAAAAABuAPH/AAABAAAAAABvAPH/AAABAAAAAABwAPH/AAABAAAAAABxAPH/AAABAAAAAAByAPH/AAABAAAAAABzAPH/AAABAAAAAAB0APH/AAABAAAAAAB0APL/AAABAAAAAAB0APP/AAABAAAAAAB0APT/AAABAAAAAAB0APX/AAABAAAAAAB0APb/AAABAAAAAAB0APf/AAABAAAAAAB0AP//AAABAAAAAAB0AAAAAAABAAAAAAB0AAEAAAABAAAAAAB0AAIAAAABAAAAAAB0AAMAAAABAAAAAAB0AAQAAAABAAAAAAB0AAUAAAABAAAAAAB0AAYAAAABAAAAAAB0AAcAAAABAAAAAABkAPv/AAABAAAAAABkAPr/AAABAAAAAABkAPn/AAABAAAAAABkAPj/AAABAAAAAABkAPz/AAABAAAAAABlAPz/AAABAAAAAABtAPz/AAABAAAAAABsAPr/AAABAAAAAABtAPr/AAABAAAAAABuAPr/AAABAAAAAABvAPr/AAABAAAAAABwAPr/AAABAAAAAABxAPr/AAABAAAAAABxAPv/AAABAAAAAABtAPv/AAABAAAAAABlAPv/AAABAAAAAABmAPv/AAABAAAAAABnAPv/AAABAAAAAABoAPr/AAABAAAAAABnAPr/AAABAAAAAABmAPr/AAABAAAAAABlAPr/AAABAAAAAABlAPn/AAABAAAAAABmAPn/AAABAAAAAABnAPn/AAABAAAAAABoAPn/AAABAAAAAABpAPj/AAABAAAAAABoAPj/AAABAAAAAABnAPj/AAABAAAAAABmAPj/AAABAAAAAABlAPj/AAABAAAAAABlAPf/AAABAAAAAABmAPf/AAABAAAAAABnAPf/AAABAAAAAABoAPf/AAABAAAAAABpAPf/AAABAAAAAABlAPP/AAABAAAAAABlAPT/AAABAAAAAABlAPX/AAABAAAAAABlAPb/AAABAAAAAABmAPX/AAABAAAAAABmAPb/AAABAAAAAABnAPX/AAABAAAAAABnAPb/AAABAAAAAABoAPb/AAABAAAAAABrAPf/AAABAAAAAABrAPj/AAABAAAAAABrAPn/AAABAAAAAABsAPb/AAABAAAAAABsAPf/AAABAAAAAABsAPj/AAABAAAAAABsAPn/AAABAAAAAABtAPb/AAABAAAAAABtAPf/AAABAAAAAABtAPj/AAABAAAAAABtAPn/AAABAAAAAABuAPb/AAABAAAAAABuAPf/AAABAAAAAABuAPj/AAABAAAAAABuAPn/AAABAAAAAABvAPX/AAABAAAAAABvAPb/AAABAAAAAABvAPf/AAABAAAAAABvAPj/AAABAAAAAABvAPn/AAABAAAAAABwAPT/AAABAAAAAABwAPX/AAABAAAAAABwAPb/AAABAAAAAABwAPf/AAABAAAAAABwAPj/AAABAAAAAABwAPn/AAABAAAAAABxAPP/AAABAAAAAABxAPT/AAABAAAAAABxAPX/AAABAAAAAABxAPb/AAABAAAAAABxAPf/AAABAAAAAABxAPj/AAABAAAAAABxAPn/AAABAAAAAAByAPL/AAABAAAAAABrAPb/AAABAAAAAABpAPb/AAABAAAAAABoAPX/AAABAAAAAABpAPX/AAABAAAAAABrAPX/AAABAAAAAABsAPX/AAABAAAAAABtAPX/AAABAAAAAABuAPX/AAABAAAAAABoAPT/AAABAAAAAABpAPT/AAABAAAAAABrAPT/AAABAAAAAABsAPT/AAABAAAAAABtAPT/AAABAAAAAABuAPT/AAABAAAAAABvAPT/AAABAAAAAABmAPT/AAABAAAAAABnAPT/AAABAAAAAABmAPP/AAABAAAAAABnAPP/AAABAAAAAABoAPP/AAABAAAAAABpAPP/AAABAAAAAABrAPP/AAABAAAAAABsAPP/AAABAAAAAABtAPP/AAABAAAAAABuAPP/AAABAAAAAABvAPP/AAABAAAAAABwAPP/AAABAAAAAABlAPL/AAABAAAAAABmAPL/AAABAAAAAABnAPL/AAABAAAAAABoAPL/AAABAAAAAABpAPL/AAABAAAAAABrAPL/AAABAAAAAABsAPL/AAABAAAAAABtAPL/AAABAAAAAABuAPL/AAABAAAAAABvAPL/AAABAAAAAABwAPL/AAABAAAAAABxAPL/AAABAAAAAABqAPL/AAABAAAAAABzAPL/AAABAAAAAABpAPn/AAABAAAAAABsAPv/AAABAAAAAABrAPr/AAABAAAAAABpAPr/AAABAAAAAABsAPz/AAABAAAAAABxAPz/AAABAAAAAABoAPv/AAABAAAAAABpAPv/AAABAAAAAABrAPv/AAABAAAAAABmAPz/AAABAAAAAABnAPz/AAABAAAAAABoAPz/AAABAAAAAABpAPz/AAABAAAAAABrAPz/AAABAAAAAABzAPP/AAABAAAAAABzAPT/AAABAAAAAABzAPX/AAABAAAAAABzAPb/AAABAAAAAABzAPf/AAABAAAAAABzAPj/AAABAAAAAABzAPn/AAABAAAAAABzAPr/AAABAAAAAABzAPv/AAABAAAAAABzAPz/AAABAAAAAABuAPv/AAABAAAAAABuAPz/AAABAAAAAAB1APH/AAABAAAAAAB2APH/AAABAAAAAAB3APH/AAABAAAAAAB4APH/AAABAAAAAAB5APH/AAABAAAAAAB6APH/AAABAAAAAAB7APH/AAABAAAAAAB8APH/AAABAAAAAAB9APH/AAABAAAAAAB+APH/AAABAAAAAAB/APH/AAABAAAAAACAAPH/AAABAAAAAACBAPH/AAABAAAAAACCAPH/AAABAAAAAACDAPH/AAABAAAAAACEAPH/AAABAAAAAACEAPL/AAABAAAAAACEAPP/AAABAAAAAACEAPT/AAABAAAAAACEAPX/AAABAAAAAACEAPb/AAABAAAAAACEAPf/AAABAAAAAACEAPj/AAABAAAAAACEAPn/AAABAAAAAACEAPr/AAABAAAAAACEAPv/AAABAAAAAACEAPz/AAABAAAAAACEAP//AAABAAAAAACEAAAAAAABAAAAAACEAAEAAAABAAAAAACEAAIAAAABAAAAAACEAAMAAAABAAAAAACEAAQAAAABAAAAAACEAAUAAAABAAAAAACEAAYAAAABAAAAAACEAAcAAAABAAAAAAB1APL/AAABAAAAAAB1APP/AAABAAAAAAB1APT/AAABAAAAAAB1APX/AAABAAAAAAB1APb/AAABAAAAAAB1APf/AAABAAAAAAB2APL/AAABAAAAAAB2APP/AAABAAAAAAB2APT/AAABAAAAAAB2APX/AAABAAAAAAB2APb/AAABAAAAAAB2APf/AAABAAAAAAB3APL/AAABAAAAAAB3APP/AAABAAAAAAB3APT/AAABAAAAAAB3APX/AAABAAAAAAB3APb/AAABAAAAAAB3APf/AAABAAAAAAB4APL/AAABAAAAAAB4APP/AAABAAAAAAB4APT/AAABAAAAAAB4APX/AAABAAAAAAB4APb/AAABAAAAAAB4APf/AAABAAAAAAB5APL/AAABAAAAAAB5APP/AAABAAAAAAB5APT/AAABAAAAAAB5APX/AAABAAAAAAB5APb/AAABAAAAAAB5APf/AAABAAAAAAB6APL/AAABAAAAAAB6APP/AAABAAAAAAB6APT/AAABAAAAAAB6APX/AAABAAAAAAB6APb/AAABAAAAAAB6APf/AAABAAAAAAB7APL/AAABAAAAAAB7APP/AAABAAAAAAB7APT/AAABAAAAAAB7APX/AAABAAAAAAB7APb/AAABAAAAAAB7APf/AAABAAAAAAB8APL/AAABAAAAAAB8APP/AAABAAAAAAB8APT/AAABAAAAAAB8APX/AAABAAAAAAB8APb/AAABAAAAAAB8APf/AAABAAAAAAB9APL/AAABAAAAAAB9APP/AAABAAAAAAB9APT/AAABAAAAAAB9APX/AAABAAAAAAB9APb/AAABAAAAAAB9APf/AAABAAAAAAB+APL/AAABAAAAAAB+APP/AAABAAAAAAB+APT/AAABAAAAAAB+APX/AAABAAAAAAB+APb/AAABAAAAAAB+APf/AAABAAAAAAB/APL/AAABAAAAAAB/APP/AAABAAAAAAB/APT/AAABAAAAAAB/APX/AAABAAAAAAB/APb/AAABAAAAAAB/APf/AAABAAAAAACAAPL/AAABAAAAAACAAPP/AAABAAAAAACAAPT/AAABAAAAAACAAPX/AAABAAAAAACAAPb/AAABAAAAAACAAPf/AAABAAAAAACBAPL/AAABAAAAAACBAPP/AAABAAAAAACBAPT/AAABAAAAAACBAPX/AAABAAAAAACBAPb/AAABAAAAAACBAPf/AAABAAAAAACBAPj/AAABAAAAAACBAPn/AAABAAAAAACBAPr/AAABAAAAAACBAPv/AAABAAAAAACBAPz/AAABAAAAAACCAPL/AAABAAAAAACDAPL/AAABAAAAAACDAPP/AAABAAAAAACDAPT/AAABAAAAAACDAPX/AAABAAAAAACDAPb/AAABAAAAAACDAPf/AAABAAAAAACDAPj/AAABAAAAAACDAPn/AAABAAAAAACDAPr/AAABAAAAAACDAPv/AAABAAAAAACDAPz/AAABAAAAAAB7APv/AAABAAAAAAB7APz/AAABAAAAAAB5APz/AAABAAAAAAB5APv/AAABAAAAAABzAP3/AAABAAAAAAB0AP3/AAABAAAAAAB1AP3/AAABAAAAAAB2AP3/AAABAAAAAAB3AP3/AAABAAAAAAB4AP3/AAABAAAAAAB5AP3/AAABAAAAAAB7AP3/AAABAAAAAAB8AP3/AAABAAAAAAB9AP3/AAABAAAAAAB+AP3/AAABAAAAAAB/AP3/AAABAAAAAACAAP3/AAABAAAAAACBAP3/AAABAAAAAAA=")
 tile_set = ExtResource("22_10g7q")
 metadata/_edit_lock_ = true
 
@@ -2569,31 +2627,54 @@ scale = Vector2(1.5, 1.5)
 texture = ExtResource("52_reyn1")
 metadata/_edit_lock_ = true
 
-[node name="Platform" parent="Room05_PaintPuzzle/Platforms" unique_id=1827077928 groups=["platforms"] instance=ExtResource("59_iuk4i")]
+[node name="Platform" type="Node2D" parent="Room05_PaintPuzzle/Platforms" unique_id=1827077928 groups=["platforms"]]
 position = Vector2(13754, 66)
+script = ExtResource("62_n2vjn")
+one_way = true
+tile_set = ExtResource("10_ypkbb")
+tile_set_index = 1
+tile_set_left_frame = Vector2i(4, 1)
+tile_set_middle_frame = Vector2i(5, 1)
+tile_set_right_frame = Vector2i(6, 1)
 metadata/_edit_lock_ = true
 
-[node name="RigidBody2D" parent="Room05_PaintPuzzle/Platforms/Platform" index="0" unique_id=1856058631]
+[node name="RigidBody2D" type="RigidBody2D" parent="Room05_PaintPuzzle/Platforms/Platform" unique_id=1856058631]
+unique_name_in_owner = true
+collision_layer = 4
+collision_mask = 0
+mass = 1000.0
+freeze = true
 metadata/_edit_lock_ = true
 
-[node name="Area2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" index="0" unique_id=1585628033]
+[node name="Area2D" type="Area2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" unique_id=1585628033]
 visible = false
+collision_layer = 4
 metadata/_edit_lock_ = true
 
-[node name="AreaCollisionShape2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/Area2D" index="0" unique_id=2132855283]
-shape = SubResource("RectangleShape2D_tsdxu")
+[node name="AreaCollisionShape2D" type="CollisionShape2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/Area2D" unique_id=2132855283]
+unique_name_in_owner = true
+position = Vector2(0, -84)
+shape = SubResource("RectangleShape2D_7380v")
+debug_color = Color(0.843463, 0.380052, 0, 0.42)
 metadata/_edit_lock_ = true
 
-[node name="CollisionShape2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" index="1" unique_id=587124361]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" unique_id=587124361]
+unique_name_in_owner = true
 position = Vector2(-130, 0)
 scale = Vector2(0.31996095, 1)
-shape = SubResource("RectangleShape2D_c2m1k")
+shape = SubResource("RectangleShape2D_mbn6j")
+one_way_collision = true
 metadata/_edit_lock_ = true
 
-[node name="Sprites" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" index="2" unique_id=1902982461]
+[node name="Sprites" type="Node2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" unique_id=1902982461]
+unique_name_in_owner = true
+texture_filter = 3
 metadata/_edit_lock_ = true
 
-[node name="AnimationPlayer" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" index="3" unique_id=75988598]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" unique_id=75988598]
+unique_name_in_owner = true
+root_node = NodePath("../Sprites")
+libraries/ = SubResource("AnimationLibrary_cwxfq")
 metadata/_edit_lock_ = true
 
 [node name="Grass91" type="Sprite2D" parent="Room05_PaintPuzzle/Platforms/Platform" unique_id=1718146956]
@@ -2780,8 +2861,24 @@ position = Vector2(13133, -124)
 text = "Beware the phantom ledge..."
 metadata/_edit_lock_ = true
 
+[node name="Sign_DefectiveBobbin" parent="Room05_PaintPuzzle/Props" unique_id=1648608013 groups=["signs"] instance=ExtResource("45_sjfxr")]
+position = Vector2(17737, -124)
+text = "Hi boss, I'm testing this defective bobbin. Please come back later. -Ned"
+metadata/_edit_lock_ = true
+
 [node name="Bobbin1" parent="Room05_PaintPuzzle/Props" unique_id=607878298 groups=["editable"] instance=ExtResource("46_cveeh")]
 position = Vector2(16385, -581)
+hittable = true
+metadata/_edit_lock_ = true
+
+[node name="HittableBobbin" parent="Room05_PaintPuzzle/Props" unique_id=141632450 groups=["editable"] instance=ExtResource("46_cveeh")]
+position = Vector2(17103, -683)
+hittable = true
+metadata/_edit_lock_ = true
+
+[node name="DefectiveBobbin" parent="Room05_PaintPuzzle/Props" unique_id=425871898 groups=["editable"] instance=ExtResource("46_cveeh")]
+position = Vector2(18365, -694)
+collision_layer = 4
 hittable = true
 metadata/_edit_lock_ = true
 
@@ -2791,6 +2888,10 @@ metadata/_edit_lock_ = true
 
 [node name="PlaceholderSwitchGate6" parent="Room05_PaintPuzzle/Props" unique_id=1657500702 instance=ExtResource("43_j8m1u")]
 position = Vector2(16738, -500)
+metadata/_edit_lock_ = true
+
+[node name="PlaceholderSwitchGate7" parent="Room05_PaintPuzzle/Props" unique_id=1943707042 instance=ExtResource("43_j8m1u")]
+position = Vector2(18786, -500)
 metadata/_edit_lock_ = true
 
 [node name="TimedSwitch2" parent="Room05_PaintPuzzle/Props" unique_id=1106997040 groups=["editable"] instance=ExtResource("54_7380v")]
@@ -2812,7 +2913,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="0" unique_id=490838596]
 position = Vector2(-27, -893)
-shape = SubResource("RectangleShape2D_lvsiw")
+shape = SubResource("RectangleShape2D_8oae3")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -2821,6 +2922,10 @@ metadata/_edit_lock_ = true
 
 [node name="Checkpoint6" parent="Room05_PaintPuzzle/Triggers" unique_id=199984142 groups=["checkpoints"] instance=ExtResource("26_tkbxy")]
 position = Vector2(13032, -323)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint7" parent="Room05_PaintPuzzle/Triggers" unique_id=874205460 groups=["checkpoints"] instance=ExtResource("26_tkbxy")]
+position = Vector2(16866, -323)
 metadata/_edit_lock_ = true
 
 [node name="QuestScriptTrigger_ReachedPhantomPlatformPuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=794312811 groups=["triggers"] instance=ExtResource("28_ucnsv")]
@@ -2847,6 +2952,12 @@ position = Vector2(16819, -252.00002)
 scale = Vector2(2.5999608, 1.7199991)
 metadata/_edit_lock_ = true
 
+[node name="QuestScriptTrigger_SolvedDefectiveBobbinPuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=2060606525 groups=["triggers"] instance=ExtResource("28_ucnsv")]
+visible = false
+position = Vector2(18866, -252.00002)
+scale = Vector2(2.5999608, 1.7199991)
+metadata/_edit_lock_ = true
+
 [node name="ScreenShakeTrigger5" parent="Room05_PaintPuzzle/Triggers" unique_id=440247938 groups=["triggers"] instance=ExtResource("27_fw5q1")]
 visible = false
 position = Vector2(14658, -254)
@@ -2859,11 +2970,26 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="0" unique_id=490838596]
 scale = Vector2(2.3872437, 0.0909362)
-shape = SubResource("RectangleShape2D_c5j5x")
+shape = SubResource("RectangleShape2D_mr88b")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
 add_objects = [NodePath("../../../Platforms/Platform/RigidBody2D/CollisionShape2D")]
+metadata/_edit_lock_ = true
+
+[node name="ChangeEditableObjectsTrigger_StartDefectiveBobbinPuzzle" parent="Room05_PaintPuzzle/Triggers" unique_id=935251648 groups=["triggers"] instance=ExtResource("47_tsdxu")]
+visible = false
+position = Vector2(16822, -257)
+scale = Vector2(1, 1.5199988)
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartDefectiveBobbinPuzzle" index="0" unique_id=490838596]
+scale = Vector2(2.3872437, 0.0909362)
+shape = SubResource("RectangleShape2D_ucnmw")
+metadata/_edit_lock_ = true
+
+[node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartDefectiveBobbinPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
+add_objects = [NodePath("../../../Props/HittableBobbin"), NodePath("../../../Props/DefectiveBobbin")]
 metadata/_edit_lock_ = true
 
 [node name="NPCs" type="Node2D" parent="Room05_PaintPuzzle" unique_id=1565731533]
@@ -2878,7 +3004,7 @@ position = Vector2(14726, -179)
 metadata/_edit_lock_ = true
 
 [node name="NpcElder_Congrats" parent="Room05_PaintPuzzle/NPCs" unique_id=664077588 groups=["npcs"] instance=ExtResource("30_57xpr")]
-position = Vector2(16886, -179)
+position = Vector2(18905, -179)
 metadata/_edit_lock_ = true
 
 [node name="Collectibles" type="Node2D" parent="Room05_PaintPuzzle" unique_id=2134572695]
@@ -3006,8 +3132,16 @@ metadata/_edit_lock_ = true
 position = Vector2(10834, -284)
 metadata/_edit_lock_ = true
 
+[node name="StoryvoreEnemy2" parent="Room05_PaintPuzzle/Enemies" unique_id=2023053382 instance=ExtResource("58_ucnmw")]
+position = Vector2(16975, -671)
+metadata/_edit_lock_ = true
+
+[node name="StoryvoreEnemy3" parent="Room05_PaintPuzzle/Enemies" unique_id=433988395 instance=ExtResource("58_ucnmw")]
+position = Vector2(18458, -665)
+metadata/_edit_lock_ = true
+
 [node name="Room06_GiantMothBoss" type="Node2D" parent="." unique_id=547116571]
-position = Vector2(12545, 0)
+position = Vector2(14593, 0)
 metadata/_edit_lock_ = true
 
 [node name="TileMaps" type="Node2D" parent="Room06_GiantMothBoss" unique_id=833553274]
@@ -3311,7 +3445,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=121137587 instance=ExtResource("25_0v71i")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=1219491862 instance=ExtResource("25_0v71i")]
 metadata/_edit_lock_ = true
 
 [node name="Hud" parent="." unique_id=1514961890 instance=ExtResource("67_0uym0")]
@@ -3321,6 +3455,9 @@ metadata/_edit_lock_ = true
 [connection signal="on_toggle" from="Room02_BridgeAndSwitchPuzzles/Props/Switch2" to="Room02_BridgeAndSwitchPuzzles/Props/PlaceholderSwitchGate2" method="on_toggle"]
 [connection signal="on_toggle" from="Room03_GetYarnSparkPuzzle/Props/TimedSwitch" to="Room03_GetYarnSparkPuzzle/Props/PlaceholderSwitchGate3" method="on_toggle"]
 [connection signal="on_toggle" from="Room03_GetYarnSparkPuzzle/Props/Switch3" to="Room03_GetYarnSparkPuzzle/Props/PlaceholderSwitchGate4" method="on_toggle"]
+[connection signal="on_toggle" from="Room03_GetYarnSparkPuzzle/Props/Switch4" to="Room05_PaintPuzzle/Props/PlaceholderSwitchGate7" method="on_toggle"]
+[connection signal="body_entered" from="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D" to="Room05_PaintPuzzle/Platforms/Platform" method="_on_rigid_body_2d_body_entered"]
+[connection signal="body_entered" from="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/Area2D" to="Room05_PaintPuzzle/Platforms/Platform" method="_on_area_2d_body_entered"]
 [connection signal="on_toggle" from="Room05_PaintPuzzle/Props/TimedSwitch2" to="Room05_PaintPuzzle/Props/PlaceholderSwitchGate5" method="on_toggle"]
 [connection signal="on_toggle" from="Room05_PaintPuzzle/Props/TimedSwitch2" to="Room05_PaintPuzzle/Props/PlaceholderSwitchGate6" method="on_toggle"]
 
@@ -3335,10 +3472,10 @@ metadata/_edit_lock_ = true
 [editable path="Room03_GetYarnSparkPuzzle/NPCs/Npc_Sheep2"]
 [editable path="Room03_GetYarnSparkPuzzle/NPCs/Npc_Sheep3"]
 [editable path="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2"]
-[editable path="Room05_PaintPuzzle/Platforms/Platform"]
 [editable path="Room05_PaintPuzzle/Props/YarnSparkGate3"]
 [editable path="Room05_PaintPuzzle/Props/YarnSparkGate3/NewGate/GateCollision/DoorOpenDust/DustLeft"]
 [editable path="Room05_PaintPuzzle/Props/YarnSparkGate3/NewGate/GateCollision/DoorOpenDust/DustRight"]
 [editable path="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator"]
 [editable path="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle"]
 [editable path="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle"]
+[editable path="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartDefectiveBobbinPuzzle"]
