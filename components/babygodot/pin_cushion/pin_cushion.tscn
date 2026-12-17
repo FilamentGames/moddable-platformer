@@ -15,6 +15,11 @@
 [ext_resource type="Script" uid="uid://btrfflg4el6xy" path="res://components/babygodot/util/sprite_frame_offset_animator/sprite_frame_offset_animator.gd" id="8_ta68r"]
 [ext_resource type="Script" uid="uid://di0ia8pt7ye8j" path="res://components/babygodot/hittable/offset_animated_sprite2d.gd" id="9_nwsoy"]
 [ext_resource type="Script" uid="uid://53tabr8i0mm5" path="res://components/babygodot/util/sprite_frame_offset_animator/offset_data.gd" id="9_ta68r"]
+[ext_resource type="Texture2D" uid="uid://c406v0gh4vkau" path="res://components/babygodot/pin_cushion/assets/hit_without_pins/PinCushion_Hit_Nopins_Frame1.png" id="10_ebm7u"]
+[ext_resource type="Texture2D" uid="uid://bwrphdukhioqo" path="res://components/babygodot/pin_cushion/assets/hit_without_pins/PinCushion_Hit_Nopins_Frame2.png" id="11_l0bih"]
+[ext_resource type="Texture2D" uid="uid://dslp71wpt2n84" path="res://components/babygodot/pin_cushion/assets/hit_without_pins/PinCushion_Hit_Nopins_Frame3.png" id="12_r0jyg"]
+[ext_resource type="Texture2D" uid="uid://n3v4hbf8h1cw" path="res://components/babygodot/pin_cushion/assets/hit_without_pins/PinCushion_Hit_Nopins_Frame4.png" id="13_pq5j4"]
+[ext_resource type="Texture2D" uid="uid://tkfx3m8gekq7" path="res://components/babygodot/pin_cushion/assets/hit_without_pins/PinCushion_Hit_Nopins_Frame5.png" id="14_bxjp0"]
 [ext_resource type="Texture2D" uid="uid://cg6wc5iemy5qb" path="res://components/babygodot/pin_cushion/assets/hit_with_pins/Fluff_Hit_Frame1.png" id="14_nwsoy"]
 [ext_resource type="Texture2D" uid="uid://g7q2sesa0685" path="res://components/babygodot/pin_cushion/assets/hit_with_pins/Fluff_Hit_Frame2.png" id="15_704tf"]
 [ext_resource type="Texture2D" uid="uid://bqi6wncpr40un" path="res://components/babygodot/pin_cushion/assets/hit_with_pins/Fluff_Hit_Frame3.png" id="16_wby0w"]
@@ -58,6 +63,35 @@ animations = [{
 "speed": 10.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_kk0ge"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("10_ebm7u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_l0bih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_r0jyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pq5j4")
+}, {
+"duration": 10.0,
+"texture": ExtResource("14_bxjp0")
+}],
+"loop": 0,
+"name": &"hit_without_pins",
+"speed": 10.0
+}]
+
+[sub_resource type="Resource" id="Resource_hmpfs"]
+script = ExtResource("9_ta68r")
+animation = &"hit_without_pins"
+offsets = Array[Vector2]([Vector2(0, 0), Vector2(0, -5), Vector2(0, -7), Vector2(0, 0), Vector2(0, 3)])
+metadata/_custom_type_script = "uid://53tabr8i0mm5"
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_ddthk"]
 animations = [{
 "frames": [{
@@ -95,7 +129,7 @@ animation = &"default"
 offsets = Array[Vector2]([Vector2(0, 0), Vector2(0, 2), Vector2(0, 2)])
 metadata/_custom_type_script = "uid://53tabr8i0mm5"
 
-[sub_resource type="Resource" id="Resource_hmpfs"]
+[sub_resource type="Resource" id="Resource_ebm7u"]
 script = ExtResource("9_ta68r")
 animation = &"hit_with_pins"
 offsets = Array[Vector2]([Vector2(0, 0)])
@@ -116,6 +150,19 @@ animation_offsets = Dictionary[StringName, Vector2]({
 })
 metadata/_custom_type_script = "uid://di0ia8pt7ye8j"
 
+[node name="NoPinsSprite" type="AnimatedSprite2D" parent="." unique_id=1767499694]
+visible = false
+sprite_frames = SubResource("SpriteFrames_kk0ge")
+animation = &"hit_without_pins"
+
+[node name="FluffFrameOffsetAnimator" type="Node" parent="NoPinsSprite" unique_id=1057886543 node_paths=PackedStringArray("target", "sprite")]
+script = ExtResource("8_ta68r")
+offset_data = Array[ExtResource("9_ta68r")]([SubResource("Resource_hmpfs")])
+use_offset = true
+target = NodePath("..")
+sprite = NodePath("..")
+metadata/_custom_type_script = "uid://btrfflg4el6xy"
+
 [node name="FluffAndPins-DoNotMove" type="Node2D" parent="." unique_id=2099768368]
 editor_description = "Don't move this node directly as it's controlled by `SpriteFrameOffsetAnimator` to sync the fluff/pin positions with the sprite anim."
 
@@ -134,7 +181,7 @@ position = Vector2(23, -15)
 texture = ExtResource("6_dlgbr")
 
 [node name="Fluff" type="AnimatedSprite2D" parent="FluffAndPins-DoNotMove" unique_id=1555492275]
-position = Vector2(0, -2)
+position = Vector2(-1.5, -3.5)
 sprite_frames = SubResource("SpriteFrames_ddthk")
 autoplay = "default"
 
@@ -149,7 +196,7 @@ shape = SubResource("CircleShape2D_ddthk")
 
 [node name="CushionFrameOffsetAnimator" type="Node" parent="." unique_id=2146122468 node_paths=PackedStringArray("target", "sprite")]
 script = ExtResource("8_ta68r")
-offset_data = Array[ExtResource("9_ta68r")]([SubResource("Resource_0aeg2"), SubResource("Resource_hmpfs")])
+offset_data = Array[ExtResource("9_ta68r")]([SubResource("Resource_0aeg2"), SubResource("Resource_ebm7u")])
 target = NodePath("../FluffAndPins-DoNotMove")
 sprite = NodePath("../AnimatedSprite2D")
 metadata/_custom_type_script = "uid://btrfflg4el6xy"
@@ -160,10 +207,10 @@ metadata/_custom_type_script = "uid://btrfflg4el6xy"
 position = Vector2(17, -7)
 
 [node name="Pin2" type="Node2D" parent="LaunchPoints" unique_id=1382830895]
-position = Vector2(0, -17)
+position = Vector2(1, -23)
 
 [node name="Pin3" type="Node2D" parent="LaunchPoints" unique_id=743938129]
-position = Vector2(-23, -14)
+position = Vector2(-23, -17)
 
 [node name="Controllers" type="Node" parent="." unique_id=123793955]
 
@@ -175,11 +222,12 @@ static_pin_sprites = [NodePath("../../FluffAndPins-DoNotMove/Pins/PinRight"), No
 spawn_parent = NodePath("../..")
 metadata/_custom_type_script = "uid://nwju71lwmiwo"
 
-[node name="PinCushionAnimation" type="Node" parent="Controllers" unique_id=199039396 node_paths=PackedStringArray("controller", "cushion_sprite", "fluff_sprite")]
+[node name="PinCushionAnimation" type="Node" parent="Controllers" unique_id=199039396 node_paths=PackedStringArray("controller", "cushion_sprite", "fluff_sprite", "cushion_no_pins_sprite")]
 script = ExtResource("22_f6jr8")
 controller = NodePath("../PinCushionController")
 cushion_sprite = NodePath("../../AnimatedSprite2D")
 fluff_sprite = NodePath("../../FluffAndPins-DoNotMove/Fluff")
+cushion_no_pins_sprite = NodePath("../../NoPinsSprite")
 metadata/_custom_type_script = "uid://odkrvbc0a320"
 
 [node name="PinCushionTargetVisual" type="Node2D" parent="." unique_id=975587776 node_paths=PackedStringArray("controller")]
