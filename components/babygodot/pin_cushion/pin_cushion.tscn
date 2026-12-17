@@ -22,6 +22,7 @@
 [ext_resource type="Script" uid="uid://nwju71lwmiwo" path="res://components/babygodot/pin_cushion/pin_cushion_controller.gd" id="20_wby0w"]
 [ext_resource type="PackedScene" uid="uid://dluaphshc06bo" path="res://components/babygodot/pin_cushion/pin/seeking_pin.tscn" id="21_f6jr8"]
 [ext_resource type="Script" uid="uid://odkrvbc0a320" path="res://components/babygodot/pin_cushion/pin_cushion_animation.gd" id="22_f6jr8"]
+[ext_resource type="Script" uid="uid://4dvdsdel7hrq" path="res://components/babygodot/pin_cushion/pin_cushion_target_visual.gd" id="23_0aeg2"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hmpfs"]
 animations = [{
@@ -180,6 +181,10 @@ controller = NodePath("../PinCushionController")
 cushion_sprite = NodePath("../../AnimatedSprite2D")
 fluff_sprite = NodePath("../../FluffAndPins-DoNotMove/Fluff")
 metadata/_custom_type_script = "uid://odkrvbc0a320"
+
+[node name="PinCushionTargetVisual" type="Node2D" parent="." unique_id=975587776 node_paths=PackedStringArray("controller")]
+script = ExtResource("23_0aeg2")
+controller = NodePath("../Controllers/PinCushionController")
 
 [connection signal="hit" from="." to="Controllers/PinCushionController" method="hit"]
 [connection signal="target_changed" from="." to="Controllers/PinCushionController" method="_on_pin_cushion_target_changed"]
