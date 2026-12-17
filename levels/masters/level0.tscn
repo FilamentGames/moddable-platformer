@@ -2120,6 +2120,9 @@ hittable = true
 position = Vector2(18371, -686)
 hittable = true
 
+[node name="Hitbox" parent="Room05_PaintPuzzle/Props/DefectiveBobbin" index="5" unique_id=1569599197]
+collision_layer = 0
+
 [node name="PlaceholderSwitchGate5" parent="Room05_PaintPuzzle/Props" unique_id=1803165540 instance=ExtResource("41_vm00m")]
 position = Vector2(15715, -573)
 
