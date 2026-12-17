@@ -144,6 +144,13 @@ progress_method = 4
 hints = Array[String](["Send the bobbin backwards.", "Erase the tiles holding the bobbin. Enter Play mode and hit the bobbin toward the switch. Travel through the rightmost gate before it closes."])
 metadata/_custom_type_script = "uid://wcqap044q4nm"
 
+[sub_resource type="Resource" id="Resource_sihoq"]
+script = ExtResource("2_fdhqc")
+dialogue_line = "You must tell the defective bobbin to become hittable by the shield. Check the bobbin's collision layers."
+progress_method = 4
+hints = Array[String](["Select the Hitbox below the DefectiveBobbin. Expand the list of collision layers. Hover your cursor over the collision layers to see what each layer affect. Click on a layer to include or ignore it. Compare the layers to the working bobbin.", "Hover over layer 3 and notice it says \"Hittable Objects.\" Click on this layer to include it. The Storyvore's shield will now hit the bobbin."])
+metadata/_custom_type_script = "uid://wcqap044q4nm"
+
 [sub_resource type="Resource" id="Resource_58r63"]
 script = ExtResource("2_fdhqc")
 dialogue_line = "Excellent! Now you are ready for what awaits you."
@@ -153,7 +160,7 @@ metadata/_custom_type_script = "uid://wcqap044q4nm"
 
 [node name="Quests" type="Node" unique_id=1908096250 node_paths=PackedStringArray("music")]
 script = ExtResource("1_vulhk")
-text_data = Array[ExtResource("2_fdhqc")]([SubResource("Resource_nbcr1"), SubResource("Resource_4jxrl"), SubResource("Resource_nilgx"), SubResource("Resource_x3eip"), SubResource("Resource_u38ty"), SubResource("Resource_fdhqc"), SubResource("Resource_leoq5"), SubResource("Resource_vyy2r"), SubResource("Resource_tsmje"), SubResource("Resource_reyn1"), SubResource("Resource_apt4s"), SubResource("Resource_dt6hy"), SubResource("Resource_m7dqe"), SubResource("Resource_4e8l5"), SubResource("Resource_ivp3h"), SubResource("Resource_goto6"), SubResource("Resource_jo8x4"), SubResource("Resource_07gku"), SubResource("Resource_tsdxu"), SubResource("Resource_bm7xn"), SubResource("Resource_58r63")])
+text_data = Array[ExtResource("2_fdhqc")]([SubResource("Resource_nbcr1"), SubResource("Resource_4jxrl"), SubResource("Resource_nilgx"), SubResource("Resource_x3eip"), SubResource("Resource_u38ty"), SubResource("Resource_fdhqc"), SubResource("Resource_leoq5"), SubResource("Resource_vyy2r"), SubResource("Resource_tsmje"), SubResource("Resource_reyn1"), SubResource("Resource_apt4s"), SubResource("Resource_dt6hy"), SubResource("Resource_m7dqe"), SubResource("Resource_4e8l5"), SubResource("Resource_ivp3h"), SubResource("Resource_goto6"), SubResource("Resource_jo8x4"), SubResource("Resource_07gku"), SubResource("Resource_tsdxu"), SubResource("Resource_bm7xn"), SubResource("Resource_sihoq"), SubResource("Resource_58r63")])
 hint_cost = 3
 music = NodePath("MusicManager")
 
