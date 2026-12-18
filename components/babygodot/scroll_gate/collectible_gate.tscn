@@ -15,7 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://b8k3kxtymkdd4" path="res://components/babygodot/scroll_gate/assets/LanternRight_Front.png" id="9_t4cqe"]
 [ext_resource type="Script" uid="uid://bu2pxl3f0yrsx" path="res://components/babygodot/scroll_gate/components/gate_animation_controller.gd" id="11_83ym3"]
 [ext_resource type="Script" uid="uid://bk8b688teqih7" path="res://components/babygodot/scroll_gate/components/gate_bridge_behavior.gd" id="11_cn82r"]
-[ext_resource type="Texture2D" uid="uid://64pgkmiayedd" path="res://components/babygodot/scroll_gate/assets/LanternLeft_Front.png" id="12_wlopy"]
+[ext_resource type="Texture2D" uid="uid://ch50tac7jkcjt" path="res://components/hud/assets/Icon_Yarnspark.png" id="14_wlopy"]
 [ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="17_fpit2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hmpfs"]
@@ -402,7 +402,7 @@ lanterns = [NodePath("NewGate/LanternLeft"), NodePath("NewGate/LanternRight")]
 bridge_behavior = NodePath("ControllerObjects/GateBridgeBehavior")
 to_delete_on_open = [NodePath("TriggerArea"), NodePath("NewGate/GateCollision"), NodePath("ControllerObjects"), NodePath("AnimationPlayer"), NodePath("InfoIndicator")]
 info_indicator = NodePath("InfoIndicator")
-info_indicator_label = NodePath("InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainer/RichTextLabel")
+info_indicator_label = NodePath("InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/VBoxContainer/DialogueText")
 
 [node name="TriggerArea" type="Area2D" parent="." unique_id=1096462271]
 collision_layer = 0
@@ -527,7 +527,6 @@ texture = ExtResource("7_t4cqe")
 [node name="LanternLeft" parent="NewGate" unique_id=890313050 instance=ExtResource("8_bg4bk")]
 z_index = 0
 position = Vector2(-90, -10)
-lantern_front_texture = ExtResource("12_wlopy")
 
 [node name="IdleSway" type="AnimationPlayer" parent="NewGate/LanternLeft" unique_id=1291916171]
 libraries/ = SubResource("AnimationLibrary_r8prq")
@@ -547,17 +546,25 @@ speed_scale = 0.95
 [node name="InfoIndicator" parent="." unique_id=1774361635 instance=ExtResource("7_pdx6j")]
 z_index = 10
 position = Vector2(2, -97)
+image = ExtResource("14_wlopy")
 
 [node name="CanvasLayer" parent="InfoIndicator/InfoTree" parent_id_path=PackedInt32Array(1774361635, 233706681) index="0" unique_id=240023699]
 offset = Vector2(2, -97)
 transform = Transform2D(1, 0, 0, 1, 2, -97)
 metadata/_edit_pinned_properties_ = [&"offset"]
 
-[node name="PanelContainer" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer" parent_id_path=PackedInt32Array(1774361635, 536485302) index="0" unique_id=2042454767]
-offset_top = -190.0
-offset_bottom = 2.000183
+[node name="PanelContainy" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer" parent_id_path=PackedInt32Array(1774361635, 536485302) index="0" unique_id=297741305]
+offset_top = -316.0
+offset_bottom = -276.0
 
-[node name="RichTextLabel" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainer" index="0" unique_id=91660906]
+[node name="ImagePanel" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy" index="1" unique_id=1841188937]
+offset_left = 213.0
+offset_right = 271.0
+
+[node name="PowerupIconTexture" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel" index="1" unique_id=1980650690]
+texture = ExtResource("14_wlopy")
+
+[node name="DialogueText" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/VBoxContainer" parent_id_path=PackedInt32Array(1774361635, 2055708734) index="0" unique_id=1995606769]
 text = "Bring 1 Yarnspark"
 
 [node name="ControllerObjects" type="Node" parent="." unique_id=1016011116]

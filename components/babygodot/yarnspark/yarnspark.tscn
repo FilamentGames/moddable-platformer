@@ -13,7 +13,6 @@
 [ext_resource type="PackedScene" uid="uid://bxwbigtvw3dh4" path="res://components/babygodot/yarnspark/components/collectible_animator.tscn" id="7_tqbn7"]
 [ext_resource type="Texture2D" uid="uid://ehui3mfswuhg" path="res://components/babygodot/yarnspark/assets/disable/yarnspark_disable_3.png" id="7_u6xx5"]
 [ext_resource type="Texture2D" uid="uid://btlchltcy6uyj" path="res://components/babygodot/yarnspark/assets/disable/yarnspark_disable_4.png" id="8_csyau"]
-[ext_resource type="PackedScene" uid="uid://cqguk6cy3mt15" path="res://components/babygodot/info_indicator/info_indicator.tscn" id="8_pu5ue"]
 [ext_resource type="Texture2D" uid="uid://ddoafdrbbdmah" path="res://components/babygodot/yarnspark/assets/disable/yarnspark_disable_5.png" id="9_u8hei"]
 [ext_resource type="Texture2D" uid="uid://dd52ekmxk02x6" path="res://components/babygodot/yarnspark/assets/disable/yarnspark_disable_6.png" id="10_4p2b6"]
 [ext_resource type="Texture2D" uid="uid://ximlrxrhxeu3" path="res://components/babygodot/yarnspark/assets/disable/yarnspark_disable_7.png" id="11_sdfgs"]
@@ -30,6 +29,7 @@
 [ext_resource type="Texture2D" uid="uid://d1imgk43mnchx" path="res://components/babygodot/yarnspark/assets/enable/yarnspark_enable_8.png" id="22_rvjt8"]
 [ext_resource type="Texture2D" uid="uid://bggu5e2phwkqw" path="res://components/babygodot/yarnspark/assets/enable/yarnspark_enable_9.png" id="23_1xdj2"]
 [ext_resource type="Texture2D" uid="uid://cpdaoxteygvmr" path="res://components/babygodot/yarnspark/assets/enable/yarnspark_enable_10.png" id="24_cl5bg"]
+[ext_resource type="PackedScene" path="res://components/babygodot/info_indicator/info_indicator_yarnspark.tscn" id="24_sdfgs"]
 [ext_resource type="Texture2D" uid="uid://cxbm4makdgdph" path="res://components/babygodot/yarnspark/assets/idle/yarnspark_idle_2.png" id="31_sdfgs"]
 [ext_resource type="Texture2D" uid="uid://dppb4r2nglqo5" path="res://components/babygodot/yarnspark/assets/idle/yarnspark_idle_3.png" id="32_iukko"]
 [ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="33_sdfgs"]
@@ -433,16 +433,12 @@ scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_hmpfs")
 frame_progress = 0.21358314
 
-[node name="InfoIndicator" parent="." unique_id=1774361635 instance=ExtResource("8_pu5ue")]
+[node name="InfoIndicator" parent="." unique_id=1774361635 instance=ExtResource("24_sdfgs")]
 position = Vector2(0, -60)
 
 [node name="CanvasLayer" parent="InfoIndicator/InfoTree" parent_id_path=PackedInt32Array(1774361635, 233706681) index="0" unique_id=240023699]
 offset = Vector2(0, -60)
 transform = Transform2D(1, 0, 0, 1, 0, -60)
-
-[node name="PanelContainer" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer" parent_id_path=PackedInt32Array(1774361635, 536485302) index="0" unique_id=2042454767]
-offset_top = -216.0
-offset_bottom = -23.999817
 
 [node name="IdleVFX" type="Node2D" parent="." unique_id=310697772]
 z_index = 10
