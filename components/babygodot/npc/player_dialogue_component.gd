@@ -2,8 +2,15 @@ extends Node
 class_name PlayerDialogueComponent
 ## Controls the player's interaction with dialogue zones.
 
+enum DialogueType {
+	NpcDialogue,
+	Generic
+}
+
 ## The dialogue box to spawn for forced/cutscene dialogue
 @export var dialogue_box_prefab: PackedScene
+
+@export var generic_message_box_prefab: PackedScene
 
 @export_group("Internal Refs")
 ## A reference to the player object
@@ -64,15 +71,22 @@ func finished_dialogue() -> void:
 	movement_locked = false
 	control_locked = false
 
-func force_dialogue(lines: Array[String]) -> void:
+func force_dialogue(lines: Array[String], type: DialogueType = DialogueType.NpcDialogue) -> void:
 	if movement_locked:
 		queued_dialogue.append(lines)
 		return
 	movement_locked = true
-	var dialogue_box: DialogueBox = dialogue_box_prefab.instantiate()
+	var dialogue_box: DialogueBox = get_dialogue_prefab(type).instantiate()
 	dialogue_box.dialogue_lines = lines.duplicate()
 	dialogue_box.finished.connect(func():
 		finished_dialogue.call_deferred()
 	)
 	dialogue_mount.add_child(dialogue_box)
 	current_cutscene_box = dialogue_box
+
+func get_dialogue_prefab(type: DialogueType):
+	match type:
+		DialogueType.NpcDialogue:
+			return dialogue_box_prefab
+		_:
+			return generic_message_box_prefab
