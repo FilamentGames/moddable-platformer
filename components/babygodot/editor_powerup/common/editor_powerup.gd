@@ -41,5 +41,5 @@ func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 		if not unlock_dialogue.is_empty():
 			var player_dialogue: PlayerDialogueComponent = BabyGodotUtils.get_first_child_of_type(get_tree().current_scene, PlayerDialogueComponent)
 			if player_dialogue:
-				player_dialogue.force_dialogue(unlock_dialogue)
+				player_dialogue.force_dialogue(unlock_dialogue, PlayerDialogueComponent.DialogueType.Generic)
 		on_collection_complete()

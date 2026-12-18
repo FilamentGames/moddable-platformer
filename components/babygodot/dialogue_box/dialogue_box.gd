@@ -33,6 +33,11 @@ class_name DialogueBox
 ## The control that provides the bounding rect for the dialogue box.
 @export var bounding_rect_provider: Control
 
+@export_group("Anim Names")
+@export var enter_anim := &"appear"
+@export var exit_anim := &"disappear"
+@export var next_anim := &"next_page"
+
 ## Emitted once dialogue is done and the dialogue box is queued for deletion
 signal finished
 
@@ -46,13 +51,13 @@ func _ready() -> void:
 		canvas_layer.visible = true
 	if adjust_position_if_cut_off:
 		_adjust_position_if_not_fully_on_screen()
-	await _play_and_wait_for_animation(&"appear")
+	await _play_and_wait_for_animation(enter_anim)
 	_get_next_text()
 
 ## Loads the next text or queues for deletion when there is no more text to fetch
 func _get_next_text() -> void:
 	if dialogue_lines.size() == 0:
-		await _play_and_wait_for_animation(&"disappear")
+		await _play_and_wait_for_animation(exit_anim)
 		finished.emit()
 		queue_free()
 		return
@@ -68,7 +73,7 @@ func _on_next_button_click():
 			animated_label.show_all()
 			return
 	if _is_next_page():
-		await _play_and_wait_for_animation(&"next_page")
+		await _play_and_wait_for_animation(next_anim)
 	next.emit()
 	_get_next_text()
 

@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://cyhp2s5q1v3mg" path="res://components/babygodot/dialogue_box/dialogue_box.tscn" id="4_02tnr"]
 [ext_resource type="AudioStream" uid="uid://p0b3e0t7h8j3" path="res://assets/sounds/596541__tothrec2__large-wings-flapping-foley.ogg" id="4_mpawu"]
 [ext_resource type="PackedScene" uid="uid://b04d1ovc0l1yo" path="res://components/player/modulate_z_index_while_jumping.tscn" id="5_mpawu"]
+[ext_resource type="PackedScene" uid="uid://c5rtibklxv11g" path="res://components/babygodot/generic_message_box/generic_message_box.tscn" id="5_vxcs8"]
 [ext_resource type="AudioStream" uid="uid://bggc6vvfddux2" path="res://assets/sounds/sound_missing.ogg" id="8_fwwnh"]
 [ext_resource type="PackedScene" uid="uid://s85h31qj4eyl" path="res://components/player/player_stun_state.tscn" id="9_pxnim"]
 
@@ -98,6 +99,7 @@ debug_color = Color(1, 0.5833334, 0, 0.41960785)
 editor_description = "This node controls logic for dialogue interactions. It exists as its own node so we don't have to mess with the base Player class too much"
 script = ExtResource("3_pvtfm")
 dialogue_box_prefab = ExtResource("4_02tnr")
+generic_message_box_prefab = ExtResource("5_vxcs8")
 player = NodePath("..")
 dialogue_mount = NodePath("../DialogueMount")
 metadata/_custom_type_script = "uid://de8gy7evmnev5"

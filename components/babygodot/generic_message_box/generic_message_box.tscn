@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c5rtibklxv11g"]
 
-[ext_resource type="Script" uid="uid://deltjlxf6ctfu" path="res://components/babygodot/dialogue_box/dialogue_box.gd" id="1_3rxw4"]
+[ext_resource type="Script" uid="uid://lgbg1tg0uyc0" path="res://components/babygodot/generic_message_box/generic_message_box.gd" id="1_xlmrq"]
 [ext_resource type="Texture2D" uid="uid://bre72sfmqr51s" path="res://components/babygodot/generic_message_box/assets/PanelGodot_NextPage.png" id="2_v50x1"]
 [ext_resource type="Texture2D" uid="uid://cd7i7g2u6t8ni" path="res://components/babygodot/generic_message_box/assets/PanelGodot_NextPage03.png" id="3_xlmrq"]
 [ext_resource type="FontFile" uid="uid://huadpmbapadr" path="res://components/babygodot/info_indicator/Info Story.ttf" id="4_gad0q"]
@@ -227,7 +227,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0, 0.26666668, 0.4),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(695, 50), Vector2(695, -10), Vector2(695, 10)]
+"values": [Vector2(-265, -125), Vector2(-265, -185), Vector2(-265, -165)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -279,7 +279,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0, 0.3),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(695, 10), Vector2(695, 50)]
+"values": [Vector2(-265, -165), Vector2(-265, -125)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -330,7 +330,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(695, 10)]
+"values": [Vector2(-265, -165)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -415,13 +415,19 @@ _data = {
 &"RESET": SubResource("Animation_v4sr7")
 }
 
-[node name="GenericBox" type="Node2D" unique_id=718634705 node_paths=PackedStringArray("label", "next_button", "canvas_layer", "animation_player")]
+[node name="GenericBox" type="Node2D" unique_id=1235941338 node_paths=PackedStringArray("label", "next_button", "canvas_layer", "corner_idle_sprite", "animation_player", "bounding_rect_provider")]
 z_index = 1000
-script = ExtResource("1_3rxw4")
+script = ExtResource("1_xlmrq")
 label = NodePath("CanvasLayer/Container/VBoxContainer/DialogueText")
 next_button = NodePath("CanvasLayer/Container/VBoxContainer/NextButton")
 canvas_layer = NodePath("CanvasLayer")
-animation_player = NodePath("")
+corner_idle_sprite = NodePath("CanvasLayer/Container/MorePagesIndicator/MorePagesAnim")
+animation_player = NodePath("CanvasLayer/GenericPanelAnim")
+bounding_rect_provider = NodePath("CanvasLayer/Container")
+enter_anim = &"Panel_Enter"
+exit_anim = &"Panel_Exit"
+next_anim = &"MorePages_Exit"
+metadata/_custom_type_script = "uid://lgbg1tg0uyc0"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1031154575]
 layer = 2
@@ -429,15 +435,11 @@ follow_viewport_enabled = true
 
 [node name="Container" type="Control" parent="CanvasLayer" unique_id=931187152]
 layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
+anchors_preset = 0
 offset_left = -265.0
-offset_top = -530.0
+offset_top = -165.0
 offset_right = 265.0
-offset_bottom = -200.00674
+offset_bottom = 165.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -450,9 +452,9 @@ anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -60.0
-offset_top = -59.99341
+offset_top = -60.0
 offset_right = -30.0
-offset_bottom = -39.99341
+offset_bottom = -40.0
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(3, 3)
@@ -461,6 +463,7 @@ scale = Vector2(3, 3)
 position = Vector2(0, 0.33332825)
 sprite_frames = SubResource("SpriteFrames_uoy1x")
 animation = &"MorePages"
+autoplay = "MorePages"
 frame_progress = 0.5903141
 centered = false
 offset = Vector2(0, -0.33332825)
@@ -474,9 +477,9 @@ anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = -60.0
-offset_top = -54.99341
+offset_top = -55.0
 offset_right = -30.0
-offset_bottom = -34.99341
+offset_bottom = -35.0
 grow_horizontal = 0
 grow_vertical = 0
 scale = Vector2(3, 3)
@@ -484,6 +487,7 @@ scale = Vector2(3, 3)
 [node name="LastPageAnim" type="AnimatedSprite2D" parent="CanvasLayer/Container/LastPage" unique_id=1063288636]
 sprite_frames = SubResource("SpriteFrames_yio2r")
 animation = &"LastPage"
+autoplay = "LastPage"
 frame_progress = 0.08381775
 centered = false
 offset = Vector2(-5, -1.5)
@@ -510,6 +514,7 @@ axis_stretch_horizontal = 1
 axis_stretch_vertical = 1
 
 [node name="ImagePanel" type="Control" parent="CanvasLayer/Container" unique_id=378238170]
+visible = false
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -607,4 +612,6 @@ metadata/_custom_type_script = "uid://1ifd6uq30ui5"
 [node name="GenericPanelAnim" type="AnimationPlayer" parent="CanvasLayer" unique_id=1360099609]
 libraries/ = SubResource("AnimationLibrary_mip0m")
 
+[connection signal="end_animating" from="CanvasLayer/Container/VBoxContainer/DialogueText" to="." method="_on_dialogue_text_end_animating"]
+[connection signal="start_animating" from="CanvasLayer/Container/VBoxContainer/DialogueText" to="." method="_on_dialogue_text_start_animating"]
 [connection signal="pressed" from="CanvasLayer/Container/VBoxContainer/NextButton" to="." method="_on_next_button_click"]
