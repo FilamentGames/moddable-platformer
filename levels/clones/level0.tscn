@@ -62,189 +62,188 @@
 [ext_resource type="PackedScene" uid="uid://cbr3k8b1gooxm" path="res://components/babygodot/yarnspark/condition_types/object_property_equality_scroll_condition.tscn" id="60_icvl6"]
 [ext_resource type="TileSet" uid="uid://dxsmhwoj10k6k" path="res://terrain_samples/tileset_stone_limited.tres" id="61_2ufud"]
 [ext_resource type="Script" uid="uid://dilh5jyuklov6" path="res://components/platform/platform.gd" id="62_k477d"]
-[ext_resource type="Texture2D" uid="uid://8j30hcey6goj" path="res://components/babygodot/info_indicator/InfoPanel.png" id="63_n0gy7"]
 [ext_resource type="PackedScene" uid="uid://che3aoxmyk8m7" path="res://components/babygodot/trigger/demo_end_trigger/demo_end_trigger.tscn" id="64_ebggu"]
 [ext_resource type="PackedScene" uid="uid://10andtcysmr4" path="res://components/babygodot/demo/boss/boss.tscn" id="65_yrokd"]
 [ext_resource type="PackedScene" uid="uid://8st4scqt06l8" path="res://components/player/player.tscn" id="66_0uym0"]
 [ext_resource type="SpriteFrames" uid="uid://de74lrhqf0xoa" path="res://components/player/spriteframes-storyweaver.tres" id="67_c5yfl"]
 [ext_resource type="PackedScene" uid="uid://do0lxo8lxw312" path="res://components/hud/hud2.tscn" id="68_f8q53"]
 
-[sub_resource type="Resource" id="Resource_n2vjn"]
+[sub_resource type="Resource" id="Resource_vjwix"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room01_IntroAndRockPuzzle/Props/RockPile")
 
-[sub_resource type="Resource" id="Resource_ovnls"]
+[sub_resource type="Resource" id="Resource_n2vjn"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Player")
 
-[sub_resource type="Resource" id="Resource_4bour"]
+[sub_resource type="Resource" id="Resource_ovnls"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Player/PlayerDialogueComponent")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_2d8dw"]
+[sub_resource type="Resource" id="Resource_4bour"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Player/ModulateZIndexWhileJumping")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_2h05j"]
+[sub_resource type="Resource" id="Resource_2d8dw"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Player/PlayerStunState")
 dependencies = ["Player"]
 
-[sub_resource type="Resource" id="Resource_m8hul"]
+[sub_resource type="Resource" id="Resource_2h05j"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform")
 
-[sub_resource type="Resource" id="Resource_mlbs2"]
+[sub_resource type="Resource" id="Resource_m8hul"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin")
 
-[sub_resource type="Resource" id="Resource_xuycu"]
+[sub_resource type="Resource" id="Resource_mlbs2"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin/HittableController")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Props/Bobbin"]
 
-[sub_resource type="Resource" id="Resource_ypkbb"]
+[sub_resource type="Resource" id="Resource_xuycu"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin/ActiveCollisionController")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Props/Bobbin"]
 
-[sub_resource type="Resource" id="Resource_1nw5v"]
+[sub_resource type="Resource" id="Resource_ypkbb"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")
 
-[sub_resource type="Resource" id="Resource_8s37o"]
+[sub_resource type="Resource" id="Resource_1nw5v"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark/Controllers/CollectibleContinuity")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"]
 
-[sub_resource type="Resource" id="Resource_yfohq"]
+[sub_resource type="Resource" id="Resource_8s37o"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark/ParentChildRelationshipScrollCondition")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark", NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")]
 
-[sub_resource type="Resource" id="Resource_gefjw"]
+[sub_resource type="Resource" id="Resource_yfohq"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")
 
-[sub_resource type="Resource" id="Resource_ibf5t"]
+[sub_resource type="Resource" id="Resource_gefjw"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform")
 
-[sub_resource type="Resource" id="Resource_rnh1a"]
+[sub_resource type="Resource" id="Resource_ibf5t"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark/ParentChildRelationshipScrollCondition")
 dependencies = ["Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform", NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")]
 
-[sub_resource type="Resource" id="Resource_k710v"]
+[sub_resource type="Resource" id="Resource_rnh1a"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark")
 
-[sub_resource type="Resource" id="Resource_235oo"]
+[sub_resource type="Resource" id="Resource_k710v"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark")
 
-[sub_resource type="Resource" id="Resource_4p881"]
+[sub_resource type="Resource" id="Resource_235oo"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark", NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark")]
 
-[sub_resource type="Resource" id="Resource_5bsex"]
+[sub_resource type="Resource" id="Resource_4p881"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark")
 
-[sub_resource type="Resource" id="Resource_o0rts"]
+[sub_resource type="Resource" id="Resource_5bsex"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark/Controllers/CollectibleContinuity")
 dependencies = ["Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"]
 
-[sub_resource type="Resource" id="Resource_10g7q"]
+[sub_resource type="Resource" id="Resource_o0rts"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch")
 
-[sub_resource type="Resource" id="Resource_c5fri"]
+[sub_resource type="Resource" id="Resource_10g7q"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion")
 
-[sub_resource type="Resource" id="Resource_sj77e"]
+[sub_resource type="Resource" id="Resource_c5fri"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion/Controllers/PinCushionController")
 dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion"]
 
-[sub_resource type="Resource" id="Resource_0v71i"]
+[sub_resource type="Resource" id="Resource_sj77e"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2")
 
-[sub_resource type="Resource" id="Resource_tkbxy"]
+[sub_resource type="Resource" id="Resource_0v71i"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2/Controllers/PinCushionController")
 dependencies = ["Room03_GetYarnSparkPuzzle/Props/PinCushion2"]
 
-[sub_resource type="Resource" id="Resource_fw5q1"]
+[sub_resource type="Resource" id="Resource_tkbxy"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy")
 
-[sub_resource type="Resource" id="Resource_ucnsv"]
+[sub_resource type="Resource" id="Resource_fw5q1"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark3/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room04_EnemyEdgePuzzle/Enemies/Enemy", NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark3")]
 
-[sub_resource type="Resource" id="Resource_qyp0h"]
+[sub_resource type="Resource" id="Resource_ucnsv"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark3")
 
-[sub_resource type="Resource" id="Resource_57xpr"]
+[sub_resource type="Resource" id="Resource_qyp0h"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2")
 
-[sub_resource type="Resource" id="Resource_v371g"]
+[sub_resource type="Resource" id="Resource_57xpr"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark2/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room04_EnemyEdgePuzzle/Enemies/Enemy2", NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark2")]
 
-[sub_resource type="Resource" id="Resource_82kwf"]
+[sub_resource type="Resource" id="Resource_v371g"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room04_EnemyEdgePuzzle/Collectibles/YarnSpark2")
 
-[sub_resource type="Resource" id="Resource_540av"]
+[sub_resource type="Resource" id="Resource_82kwf"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone")
 
-[sub_resource type="Resource" id="Resource_spn1q"]
+[sub_resource type="Resource" id="Resource_540av"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/Enemies/Enemy3")
 
-[sub_resource type="Resource" id="Resource_pf0lh"]
+[sub_resource type="Resource" id="Resource_spn1q"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/Collectibles/YarnSpark4/ObjectPropertyEqualityScrollCondition")
 dependencies = ["Room05_PaintPuzzle/Enemies/Enemy3", NodePath("Room05_PaintPuzzle/Collectibles/YarnSpark4")]
 
-[sub_resource type="Resource" id="Resource_uq3f1"]
+[sub_resource type="Resource" id="Resource_pf0lh"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/Collectibles/YarnSpark4")
 
-[sub_resource type="Resource" id="Resource_mv2w6"]
+[sub_resource type="Resource" id="Resource_uq3f1"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/CollisionShape2D")
 
-[sub_resource type="Resource" id="Resource_dtivg"]
+[sub_resource type="Resource" id="Resource_mv2w6"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/Props/WorkingBobbin/Hitbox")
 
-[sub_resource type="Resource" id="Resource_b0x0o"]
+[sub_resource type="Resource" id="Resource_dtivg"]
 script = ExtResource("4_2d8dw")
 node = NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin/Hitbox")
 
-[sub_resource type="Resource" id="Resource_8g6e6"]
+[sub_resource type="Resource" id="Resource_b0x0o"]
 script = ExtResource("4_2d8dw")
 node = NodePath("EditableNodeList")
-dependencies = [NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/CollisionShape2D"), NodePath("Room05_PaintPuzzle/Props/WorkingBobbin/Hitbox"), NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin/Hitbox")]
+dependencies = Array[NodePath]([NodePath("Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("Player"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/BridgePlatform"), NodePath("Room02_BridgeAndSwitchPuzzles/Props/Bobbin"), NodePath("Room02_BridgeAndSwitchPuzzles/Collectibles/Yarnspark"), NodePath("Room02_BridgeAndSwitchPuzzles/Platforms/Path2D/MovingPlatform"), NodePath("Room03_GetYarnSparkPuzzle/Collectibles/YarnSpark"), NodePath("Room03_GetYarnSparkPuzzle/Props/TimedSwitch"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion"), NodePath("Room03_GetYarnSparkPuzzle/Props/PinCushion2"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy"), NodePath("Room04_EnemyEdgePuzzle/Enemies/Enemy2"), NodePath("Room05_PaintPuzzle/TileMaps/TileMapLayer_Stone"), NodePath("Room05_PaintPuzzle/Enemies/Enemy3"), NodePath("Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/CollisionShape2D"), NodePath("Room05_PaintPuzzle/Props/WorkingBobbin/Hitbox"), NodePath("Room05_PaintPuzzle/Props/DefectiveBobbin/Hitbox")])
 
 [sub_resource type="Theme" id="Theme_ncwqi"]
 default_font_size = 64
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_n2vjn"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8g6e6"]
 resource_local_to_scene = true
 size = Vector2(94, 258)
 
@@ -257,35 +256,35 @@ _data = {
 }
 point_count = 6
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ovnls"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qlpu5"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_4bour"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eg3aj"]
 resource_local_to_scene = true
 size = Vector2(352, 369)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2d8dw"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8m1u"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_2h05j"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4nsep"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_m8hul"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sjfxr"]
 resource_local_to_scene = true
 size = Vector2(324, 373)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mlbs2"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cveeh"]
 resource_local_to_scene = true
 size = Vector2(413, 367)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2m1k"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tsdxu"]
 resource_local_to_scene = true
 size = Vector2(384, 40)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvsiw"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c2m1k"]
 resource_local_to_scene = true
 size = Vector2(384, 128)
 
@@ -359,13 +358,6 @@ _data = {
 &"RESET": SubResource("Animation_q4jkb"),
 &"idle_sway": SubResource("Animation_nc1iy")
 }
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hmpfs"]
-content_margin_left = 24.0
-content_margin_top = 16.0
-content_margin_right = 24.0
-content_margin_bottom = 16.0
-texture = ExtResource("63_n0gy7")
 
 [sub_resource type="Animation" id="Animation_t4cqe"]
 length = 0.001
@@ -649,15 +641,15 @@ _data = {
 &"open": SubResource("Animation_83ym3")
 }
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xuycu"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvsiw"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_ypkbb"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c5j5x"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_1nw5v"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c81hp"]
 resource_local_to_scene = true
 size = Vector2(40, 2044)
 
@@ -666,7 +658,7 @@ size = Vector2(705.37476, 39.000004)
 
 [node name="Main" type="Node2D" unique_id=1511591426]
 
-[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=1713643190]
+[node name="RestoreSavedPlayerPosition" type="Node" parent="." unique_id=629026351]
 script = ExtResource("1_n2vjn")
 
 [node name="EditableNodeList" type="Node" parent="." unique_id=280926474 node_paths=PackedStringArray("nodes")]
@@ -674,10 +666,10 @@ script = ExtResource("2_ovnls")
 nodes = [NodePath("../Room01_IntroAndRockPuzzle/Props/RockPile"), NodePath("../Player")]
 metadata/_edit_lock_ = true
 
-[node name="CheckpointDataHelper" type="Node" parent="." unique_id=346756250]
+[node name="CheckpointDataHelper" type="Node" parent="." unique_id=157265284]
 editor_description = "This node is added to clone versions of levels to help the checkpoint system. The dev tools do a pretty expensive scan of the whole level to check for any objects the checkpoint system should watch and then saves them to this object so the checkpoint system doesn't have to do that big scan every time."
 script = ExtResource("3_4bour")
-watched_nodes = Array[ExtResource("4_2d8dw")]([SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o"), SubResource("Resource_8g6e6")])
+watched_nodes = Array[ExtResource("4_2d8dw")]([SubResource("Resource_vjwix"), SubResource("Resource_n2vjn"), SubResource("Resource_ovnls"), SubResource("Resource_4bour"), SubResource("Resource_2d8dw"), SubResource("Resource_2h05j"), SubResource("Resource_m8hul"), SubResource("Resource_mlbs2"), SubResource("Resource_xuycu"), SubResource("Resource_ypkbb"), SubResource("Resource_1nw5v"), SubResource("Resource_8s37o"), SubResource("Resource_yfohq"), SubResource("Resource_gefjw"), SubResource("Resource_ibf5t"), SubResource("Resource_rnh1a"), SubResource("Resource_k710v"), SubResource("Resource_235oo"), SubResource("Resource_4p881"), SubResource("Resource_5bsex"), SubResource("Resource_o0rts"), SubResource("Resource_10g7q"), SubResource("Resource_c5fri"), SubResource("Resource_sj77e"), SubResource("Resource_0v71i"), SubResource("Resource_tkbxy"), SubResource("Resource_fw5q1"), SubResource("Resource_ucnsv"), SubResource("Resource_qyp0h"), SubResource("Resource_57xpr"), SubResource("Resource_v371g"), SubResource("Resource_82kwf"), SubResource("Resource_540av"), SubResource("Resource_spn1q"), SubResource("Resource_pf0lh"), SubResource("Resource_uq3f1"), SubResource("Resource_mv2w6"), SubResource("Resource_dtivg"), SubResource("Resource_b0x0o")])
 
 [node name="GameLogic" parent="." unique_id=1461208797 instance=ExtResource("5_2h05j")]
 win_by_collecting_coins = true
@@ -1018,7 +1010,7 @@ metadata/_edit_lock_ = true
 [node name="CollisionShape2D" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="0" unique_id=490838596]
 position = Vector2(-29.166553, 0)
 scale = Vector2(1.6666486, 1)
-shape = SubResource("RectangleShape2D_n2vjn")
+shape = SubResource("RectangleShape2D_8g6e6")
 metadata/_edit_lock_ = true
 
 [node name="SkipQuestTriggerBehavior" parent="Room01_IntroAndRockPuzzle/Triggers/ForceQuestProgressTrigger_SolvedRockPuzzle" index="1" unique_id=1238036962]
@@ -1387,7 +1379,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_ovnls")
+shape = SubResource("RectangleShape2D_qlpu5")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartRotatePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1402,7 +1394,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="0" unique_id=490838596]
 position = Vector2(129, -55.5)
-shape = SubResource("RectangleShape2D_4bour")
+shape = SubResource("RectangleShape2D_eg3aj")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartSwitchPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
@@ -1417,7 +1409,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(115, -57.5)
-shape = SubResource("RectangleShape2D_2d8dw")
+shape = SubResource("RectangleShape2D_j8m1u")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room02_BridgeAndSwitchPuzzles/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1782,7 +1774,7 @@ position = Vector2(6561, -310)
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_2h05j")
+shape = SubResource("RectangleShape2D_4nsep")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartGetYarnsparkPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -1795,7 +1787,7 @@ position = Vector2(8747, 328)
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="0" unique_id=490838596]
-shape = SubResource("RectangleShape2D_m8hul")
+shape = SubResource("RectangleShape2D_sjfxr")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room03_GetYarnSparkPuzzle/Triggers/ChangeEditableObjectsTrigger_StartSeekPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -2408,7 +2400,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="0" unique_id=490838596]
 position = Vector2(159.5, -54.5)
-shape = SubResource("RectangleShape2D_mlbs2")
+shape = SubResource("RectangleShape2D_cveeh")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room04_EnemyEdgePuzzle/Triggers/ChangeEditableObjectsTrigger_StartScrollPuzzle2" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects", "remove_objects")]
@@ -2626,7 +2618,7 @@ metadata/_edit_lock_ = true
 [node name="AreaCollisionShape2D" type="CollisionShape2D" parent="Room05_PaintPuzzle/Platforms/Platform/RigidBody2D/Area2D" unique_id=2132855283]
 unique_name_in_owner = true
 position = Vector2(0, -84)
-shape = SubResource("RectangleShape2D_c2m1k")
+shape = SubResource("RectangleShape2D_tsdxu")
 debug_color = Color(0.843463, 0.380052, 0, 0.42)
 metadata/_edit_lock_ = true
 
@@ -2634,7 +2626,7 @@ metadata/_edit_lock_ = true
 unique_name_in_owner = true
 position = Vector2(-130, 0)
 scale = Vector2(0.31996095, 1)
-shape = SubResource("RectangleShape2D_lvsiw")
+shape = SubResource("RectangleShape2D_c2m1k")
 one_way_collision = true
 metadata/_edit_lock_ = true
 
@@ -2793,11 +2785,29 @@ metadata/_edit_lock_ = true
 [node name="UIContainer" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer" index="0" unique_id=536485302]
 metadata/_edit_lock_ = true
 
-[node name="PanelContainer" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer" index="0" unique_id=2042454767]
-theme_override_styles/panel = SubResource("StyleBoxTexture_hmpfs")
+[node name="PanelContainy" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer" index="0" unique_id=297741305]
 metadata/_edit_lock_ = true
 
-[node name="RichTextLabel" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainer" index="0" unique_id=91660906]
+[node name="MainPanel" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy" index="0" unique_id=1026925231]
+metadata/_edit_lock_ = true
+
+[node name="Background" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/MainPanel" index="0" unique_id=1569843380]
+metadata/_edit_lock_ = true
+
+[node name="ImagePanel" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy" index="1" unique_id=1841188937]
+visible = true
+metadata/_edit_lock_ = true
+
+[node name="Background" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel" index="0" unique_id=1497899628]
+metadata/_edit_lock_ = true
+
+[node name="PowerupIconTexture" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel" index="1" unique_id=1980650690]
+metadata/_edit_lock_ = true
+
+[node name="VBoxContainer" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy" index="2" unique_id=2055708734]
+metadata/_edit_lock_ = true
+
+[node name="DialogueText" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/VBoxContainer" index="0" unique_id=1995606769]
 metadata/_edit_lock_ = true
 
 [node name="AnimationPlayer" parent="Room05_PaintPuzzle/Props/YarnSparkGate3/InfoIndicator" index="2" unique_id=80899768]
@@ -2949,7 +2959,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="0" unique_id=490838596]
 position = Vector2(-27, -893)
-shape = SubResource("RectangleShape2D_xuycu")
+shape = SubResource("RectangleShape2D_lvsiw")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartTilePuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -3006,7 +3016,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="0" unique_id=490838596]
 scale = Vector2(2.3872437, 0.0909362)
-shape = SubResource("RectangleShape2D_ypkbb")
+shape = SubResource("RectangleShape2D_c5j5x")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartPhantomPlatformPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -3021,7 +3031,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartDefectiveBobbinPuzzle" index="0" unique_id=490838596]
 scale = Vector2(2.3872437, 0.0909362)
-shape = SubResource("RectangleShape2D_1nw5v")
+shape = SubResource("RectangleShape2D_c81hp")
 metadata/_edit_lock_ = true
 
 [node name="Behavior" parent="Room05_PaintPuzzle/Triggers/ChangeEditableObjectsTrigger_StartDefectiveBobbinPuzzle" index="1" unique_id=1344129436 node_paths=PackedStringArray("add_objects")]
@@ -3473,7 +3483,7 @@ limit_bottom = 1080
 position_smoothing_enabled = true
 metadata/_edit_lock_ = true
 
-[node name="EditableObjectIndicator" parent="Player" unique_id=1402839658 instance=ExtResource("25_tkbxy")]
+[node name="EditableObjectIndicator" parent="Player" unique_id=1625859804 instance=ExtResource("25_tkbxy")]
 metadata/_edit_lock_ = true
 
 [node name="Hud" parent="." unique_id=1514961890 instance=ExtResource("68_f8q53")]
