@@ -415,9 +415,11 @@ _data = {
 &"RESET": SubResource("Animation_v4sr7")
 }
 
-[node name="GenericBox" type="Node2D" unique_id=1235941338 node_paths=PackedStringArray("label", "next_button", "canvas_layer", "corner_idle_sprite", "animation_player", "bounding_rect_provider")]
+[node name="GenericBox" type="Node2D" unique_id=1235941338 node_paths=PackedStringArray("image_panel", "image_panel_texture", "label", "next_button", "canvas_layer", "corner_idle_sprite", "animation_player", "bounding_rect_provider")]
 z_index = 1000
 script = ExtResource("1_xlmrq")
+image_panel = NodePath("CanvasLayer/Container/ImagePanel")
+image_panel_texture = NodePath("CanvasLayer/Container/ImagePanel/PowerupIconTexture")
 label = NodePath("CanvasLayer/Container/VBoxContainer/DialogueText")
 next_button = NodePath("CanvasLayer/Container/VBoxContainer/NextButton")
 canvas_layer = NodePath("CanvasLayer")

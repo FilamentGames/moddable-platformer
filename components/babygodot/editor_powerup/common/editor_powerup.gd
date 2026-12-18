@@ -16,6 +16,9 @@ enum EditorUnlock {
 ## The collision area that triggers the collection event
 @export var collision_area: Area2D
 
+## A reference to the sprite. This sprite's texture will be passed to the message box.
+@export var sprite: Sprite2D
+
 ## Emitted when the powerup is collected
 signal collected()
 
@@ -41,5 +44,5 @@ func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 		if not unlock_dialogue.is_empty():
 			var player_dialogue: PlayerDialogueComponent = BabyGodotUtils.get_first_child_of_type(get_tree().current_scene, PlayerDialogueComponent)
 			if player_dialogue:
-				player_dialogue.force_dialogue(unlock_dialogue, PlayerDialogueComponent.DialogueType.Generic)
+				player_dialogue.force_dialogue(unlock_dialogue, PlayerDialogueComponent.DialogueType.Generic, sprite.texture)
 		on_collection_complete()

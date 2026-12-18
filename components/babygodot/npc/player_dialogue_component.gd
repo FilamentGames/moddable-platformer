@@ -71,12 +71,14 @@ func finished_dialogue() -> void:
 	movement_locked = false
 	control_locked = false
 
-func force_dialogue(lines: Array[String], type: DialogueType = DialogueType.NpcDialogue) -> void:
+func force_dialogue(lines: Array[String], type: DialogueType = DialogueType.NpcDialogue, image_texture: Texture2D = null) -> void:
 	if movement_locked:
 		queued_dialogue.append(lines)
 		return
 	movement_locked = true
 	var dialogue_box: DialogueBox = get_dialogue_prefab(type).instantiate()
+	if image_texture and "image" in dialogue_box:
+		dialogue_box.image = image_texture
 	dialogue_box.dialogue_lines = lines.duplicate()
 	dialogue_box.finished.connect(func():
 		finished_dialogue.call_deferred()
