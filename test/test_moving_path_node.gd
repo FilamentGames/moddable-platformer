@@ -6,6 +6,9 @@ var curve: Curve2D
 
 func before_each():
 	follower = autofree(MovingPathNode.new())
+	follower.bridge = autofree(InGameQuestsBridge.new(
+		autofree(MockEditorGameMessagingService.new())
+	))
 	path = autofree(Path2D.new())
 	curve = autofree(Curve2D.new())
 	path.curve = curve
@@ -89,4 +92,17 @@ func test_it_is_resilient_to_silly_floating_point_bugs():
 
 	assert_almost_eq(follower.progress_ratio, 0.5, EPSILON)
 
+func test_it_resets_on_game_unpause() -> void:
+	curve.add_point(Vector2(0, 0))
+	curve.add_point(Vector2(1, 0))
+	path.add_child(follower)
 
+	follower.cycle_time = 10.0
+	follower.pause_time = 0.0
+	add_child(path)
+
+	follower._process(5.0)
+
+	follower.bridge.game_unpaused.emit()
+
+	assert_eq(follower.progress_ratio, 0.0)

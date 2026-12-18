@@ -9,7 +9,14 @@ class_name MovingPathNode
 ## The number of seconds the object pauses at its endpoints before continuing to move.
 @export_range(0.1, 25.0, 0.1, "suffix:s") var pause_time: float = 4.0
 
+var bridge: InGameQuestsBridge
+
 var _t: float = 0.0
+
+func _ready() -> void:
+	if not bridge:
+		bridge = InGameQuestsBridge.new()
+	bridge.game_unpaused.connect(_reset)
 
 func _process(delta: float) -> void:
 	_clamp_t_to_period()
@@ -26,3 +33,7 @@ func _triangle_wave() -> float:
 	var move_frac := cycle_time / half_period
 	var triangle_wave := (2.0 * absf(t_period - floorf(t_period + 0.5)) - (1.0 - floorf(t_period + 0.5)) * pause_frac) / move_frac
 	return clampf(triangle_wave, 0.0, 1.0)
+
+func _reset() -> void:
+	_t = 0
+	progress_ratio = _triangle_wave()
