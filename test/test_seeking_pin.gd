@@ -92,6 +92,7 @@ func test_it_has_a_maximum_distance_before_it_disappears() -> void:
 
 	assert_eq(spy.get_number_of_calls(), 0)
 
+	pin.global_position = Vector2(5, 0)
 	pin._physics_process(1)
 
 	assert_eq(spy.get_number_of_calls(), 1)

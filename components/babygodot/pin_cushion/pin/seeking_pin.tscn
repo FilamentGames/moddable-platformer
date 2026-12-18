@@ -72,7 +72,7 @@ radius = 16.124516
 collision_layer = 32
 collision_mask = 4
 script = ExtResource("1_ew6hm")
-speed = 400.0
+speed = 600.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1962932275]
 texture = ExtResource("2_fc4ql")

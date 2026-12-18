@@ -35,10 +35,10 @@ func _ready() -> void:
 	bridge.game_unpaused.connect(queue_free)
 	_update_velocity()
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	if _spawn_position == null:
 		_spawn_position = global_position
-	global_position += velocity * delta
+	move_and_slide()
 	if not _actively_seeking:
 		return
 	if _has_hit_target():
