@@ -101,3 +101,16 @@ func test_it_resets_on_unpause():
 	assert_true(controller.static_pin_sprites[0].visible)
 	assert_true(controller.static_pin_sprites[1].visible)
 	assert_true(controller.static_pin_sprites[2].visible)
+
+func test_it_has_a_max_search_radius() -> void:
+	controller.maximum_distance = 5
+
+	controller.hit(0)
+
+	assert_eq(parent.get_child_count(), 1)
+	assert_true(parent.get_child(0) is MockProjectile)
+	assert_vector2_almost_eq(parent.get_child(0).position, Vector2(1, 1))
+	assert_false(controller.static_pin_sprites[0].visible)
+	assert_true(controller.static_pin_sprites[1].visible)
+	assert_true(controller.static_pin_sprites[2].visible)
+	assert_eq(parent.get_child(0).target, null)

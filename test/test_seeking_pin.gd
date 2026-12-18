@@ -79,3 +79,19 @@ func test_it_goes_straight_up_if_no_target() -> void:
 	pin._physics_process(1)
 
 	assert_vector2_almost_eq(pin.velocity, Vector2(0, -1))
+
+func test_it_has_a_maximum_distance_before_it_disappears() -> void:
+	var spy := create_spy()
+	pin.hit_target.connect(spy.callable)
+	pin.target = switch
+	add_child(pin)
+
+	pin.max_distance_squared = 25.0
+
+	pin._physics_process(4)
+
+	assert_eq(spy.get_number_of_calls(), 0)
+
+	pin._physics_process(1)
+
+	assert_eq(spy.get_number_of_calls(), 1)

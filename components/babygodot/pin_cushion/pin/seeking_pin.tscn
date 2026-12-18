@@ -70,7 +70,7 @@ radius = 16.124516
 
 [node name="SeekingPin" type="CharacterBody2D" unique_id=1086739308]
 collision_layer = 32
-collision_mask = 0
+collision_mask = 4
 script = ExtResource("1_ew6hm")
 speed = 400.0
 

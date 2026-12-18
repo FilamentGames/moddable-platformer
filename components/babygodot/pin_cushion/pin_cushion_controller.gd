@@ -6,6 +6,13 @@ class_name PinCushionController
 ## This is passed to the controller by the parent Pin Cushion object
 @export var seeks_onto: PinCushion.Targets
 
+## The max distance targets can be from the pin cushion. Also the max distance pins will fly before they despawn.
+@export var maximum_distance: float = INF:
+	set(val):
+		_max_distance_squared = val ** 2
+	get():
+		return sqrt(_max_distance_squared)
+
 ## The number of pins the cushion has by default
 @export var max_pins: int = 3
 
@@ -29,6 +36,7 @@ signal on_hit
 
 var _scene: Node
 var _current_pin: int = 0
+var _max_distance_squared: float = INF
 
 static var _seek_classes: Dictionary = {
 	PinCushion.Targets.None: null,
@@ -77,6 +85,8 @@ func _get_closest_target_of_type(type) -> Node2D:
 	for node in targets:
 		if node is Node2D:
 			var dist: float = spawn_parent.global_position.distance_squared_to(node.global_position)
+			if dist > _max_distance_squared:
+				continue
 			if dist < minimum_dist_squared:
 				minimum_dist_squared = dist
 				closest_target = node

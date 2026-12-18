@@ -216,6 +216,7 @@ position = Vector2(-23, -17)
 
 [node name="PinCushionController" type="Node" parent="Controllers" unique_id=72986437 node_paths=PackedStringArray("launch_points", "static_pin_sprites", "spawn_parent")]
 script = ExtResource("20_wby0w")
+maximum_distance = 1250.0
 pin_prefab = ExtResource("21_f6jr8")
 launch_points = [NodePath("../../LaunchPoints/Pin1"), NodePath("../../LaunchPoints/Pin2"), NodePath("../../LaunchPoints/Pin3")]
 static_pin_sprites = [NodePath("../../FluffAndPins-DoNotMove/Pins/PinRight"), NodePath("../../FluffAndPins-DoNotMove/Pins/PinMiddle"), NodePath("../../FluffAndPins-DoNotMove/Pins/PinLeft")]

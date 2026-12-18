@@ -8,6 +8,9 @@ class_name SeekingPin
 ## The distance the pin can get from the target before it deactivates, squared for efficiency
 @export var hit_distance_squared = 25.0
 
+## The max distance the pin can go. Will be set by the pin cushion parent.
+@export var max_distance_squared: float = INF
+
 @export_group("Internal Refs")
 ## The target the pin seeks onto
 @export var target: Node2D
@@ -21,6 +24,9 @@ const pi_2 = PI / 2
 ## If the pin is still actively seeking or if it has hit its target
 var _actively_seeking := true
 
+## The original position this object was on frame one
+var _spawn_position: Vector2
+
 var bridge: InGameQuestsBridge
 
 func _ready() -> void:
@@ -30,13 +36,22 @@ func _ready() -> void:
 	_update_velocity()
 
 func _physics_process(delta: float) -> void:
+	if _spawn_position == null:
+		_spawn_position = global_position
 	global_position += velocity * delta
 	if not _actively_seeking:
 		return
-	if target and global_position.distance_squared_to(target.global_position) < hit_distance_squared:
+	if _has_hit_target():
 		hit_target.emit()
 		_actively_seeking = false
 	_update_velocity()
+
+func _has_hit_target() -> bool:
+	return (
+		target and global_position.distance_squared_to(target.global_position) < hit_distance_squared
+	) or (
+		_spawn_position != null and global_position.distance_squared_to(_spawn_position) >= max_distance_squared
+	)
 
 func _update_velocity() -> void:
 	if not _actively_seeking:
