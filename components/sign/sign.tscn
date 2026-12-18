@@ -10,7 +10,7 @@ size = Vector2(110, 64)
 [node name="Sign" type="Node2D" unique_id=1037848522 node_paths=PackedStringArray("label", "info_indicator")]
 script = ExtResource("1_70rkn")
 text = "[b]Welcome[/b]!"
-label = NodePath("InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainer/RichTextLabel")
+label = NodePath("InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/VBoxContainer/DialogueText")
 info_indicator = NodePath("InfoIndicator")
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=2014879886]
@@ -54,18 +54,11 @@ vertical_alignment = 2
 [node name="IndicatorSprite" parent="InfoIndicator/IndicatorTree" parent_id_path=PackedInt32Array(1774361635, 845117311) index="0" unique_id=1521255860]
 position = Vector2(0, -134)
 
-[node name="PanelContainer" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer" parent_id_path=PackedInt32Array(1774361635, 536485302) index="0" unique_id=2042454767]
-anchors_preset = -1
-anchor_left = 0.0
-anchor_top = -3.614
-anchor_right = 0.0
-anchor_bottom = -3.614
-offset_left = -96.0
-offset_top = -194.44
-offset_right = 96.0
-offset_bottom = -2.4400024
+[node name="PanelContainy" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer" parent_id_path=PackedInt32Array(1774361635, 536485302) index="0" unique_id=297741305]
+offset_top = -450.0
+offset_bottom = -410.0
 
-[node name="RichTextLabel" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainer" index="0" unique_id=91660906]
+[node name="DialogueText" parent="InfoIndicator/InfoTree/CanvasLayer/UIContainer/PanelContainy/VBoxContainer" parent_id_path=PackedInt32Array(1774361635, 2055708734) index="0" unique_id=1995606769]
 text = "[b]Welcome[/b]!"
 
 [editable path="InfoIndicator"]

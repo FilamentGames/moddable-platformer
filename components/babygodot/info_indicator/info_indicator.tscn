@@ -2,23 +2,19 @@
 
 [ext_resource type="Script" uid="uid://cf1o67bfqt8o" path="res://components/babygodot/info_indicator/info_indicator.gd" id="1_0hblt"]
 [ext_resource type="Texture2D" uid="uid://ddg0nes34xe5l" path="res://components/babygodot/info_indicator/InfoPanelIndicator.png" id="1_ew7ss"]
-[ext_resource type="Texture2D" uid="uid://8j30hcey6goj" path="res://components/babygodot/info_indicator/InfoPanel.png" id="3_gwc1r"]
+[ext_resource type="Texture2D" uid="uid://coknojth4k56y" path="res://components/babygodot/generic_message_box/assets/PanelGodot_Panel.png" id="3_c6nn6"]
 [ext_resource type="AnimationLibrary" uid="uid://cnk8wahv52oh8" path="res://components/babygodot/info_indicator/info_indicator.tres" id="4_gwc1r"]
+[ext_resource type="Texture2D" uid="uid://crmn8qkhjd2r" path="res://components/babygodot/generic_message_box/assets/PanelGodot_ImageBackground.png" id="4_i7tk5"]
 [ext_resource type="FontFile" uid="uid://huadpmbapadr" path="res://components/babygodot/info_indicator/Info Story.ttf" id="4_sxi6j"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hmpfs"]
-content_margin_left = 24.0
-content_margin_top = 16.0
-content_margin_right = 24.0
-content_margin_bottom = 16.0
-texture = ExtResource("3_gwc1r")
-
-[node name="InfoIndicator" type="Node2D" unique_id=1774361635 node_paths=PackedStringArray("indicator", "info_panel", "info_panel_canvas_layer", "animation")]
+[node name="InfoIndicator" type="Node2D" unique_id=1774361635 node_paths=PackedStringArray("indicator", "info_panel", "info_panel_canvas_layer", "animation", "image_panel", "image_texture_box")]
 script = ExtResource("1_0hblt")
 indicator = NodePath("IndicatorTree/IndicatorSprite")
 info_panel = NodePath("InfoTree")
 info_panel_canvas_layer = NodePath("InfoTree/CanvasLayer")
 animation = NodePath("AnimationPlayer")
+image_panel = NodePath("InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel")
+image_texture_box = NodePath("InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel/PowerupIconTexture")
 
 [node name="IndicatorTree" type="Node2D" parent="." unique_id=845117311]
 
@@ -39,39 +35,100 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="PanelContainer" type="PanelContainer" parent="InfoTree/CanvasLayer/UIContainer" unique_id=2042454767]
-custom_minimum_size = Vector2(192, 192)
+[node name="PanelContainy" type="Control" parent="InfoTree/CanvasLayer/UIContainer" unique_id=297741305]
+anchors_preset = 0
+offset_left = -264.0
+offset_top = -165.0
+offset_right = -224.0
+offset_bottom = -125.0
+
+[node name="MainPanel" type="Control" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy" unique_id=1026925231]
+anchors_preset = 0
+offset_right = 176.0
+offset_bottom = 110.0
+scale = Vector2(3, 3)
+
+[node name="Background" type="NinePatchRect" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy/MainPanel" unique_id=1569843380]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_c6nn6")
+patch_margin_left = 50
+patch_margin_top = 50
+patch_margin_right = 50
+patch_margin_bottom = 50
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="ImagePanel" type="Control" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy" unique_id=1841188937]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 215.0
+offset_top = 5.0
+offset_right = 273.0
+offset_bottom = 67.999954
+grow_horizontal = 2
+scale = Vector2(3, 3)
+pivot_offset = Vector2(29, 63)
+offset_transform_enabled = true
+
+[node name="Background" type="TextureRect" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel" unique_id=1497899628]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("4_i7tk5")
+
+[node name="PowerupIconTexture" type="TextureRect" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy/ImagePanel" unique_id=1980650690]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -116.0
-offset_top = -116.0
-offset_right = 76.0
-offset_bottom = 76.00018
+offset_left = -29.0
+offset_top = -31.5
+offset_right = 29.0
+offset_bottom = 31.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxTexture_hmpfs")
+stretch_mode = 3
 
-[node name="RichTextLabel" type="RichTextLabel" parent="InfoTree/CanvasLayer/UIContainer/PanelContainer" unique_id=91660906]
+[node name="VBoxContainer" type="VBoxContainer" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy" unique_id=2055708734]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 32.0
+offset_right = 448.0
+offset_bottom = 312.0
+mouse_filter = 2
+mouse_behavior_recursive = 1
+
+[node name="DialogueText" type="RichTextLabel" parent="InfoTree/CanvasLayer/UIContainer/PanelContainy/VBoxContainer" unique_id=1995606769]
+custom_minimum_size = Vector2(32, 32)
+clip_contents = false
 layout_mode = 2
-theme_override_colors/default_color = Color(0, 0, 0, 1)
+size_flags_vertical = 3
+focus_mode = 0
+mouse_filter = 2
+mouse_behavior_recursive = 1
+theme_override_colors/default_color = Color(1, 0.99607843, 0.90588236, 1)
 theme_override_fonts/normal_font = ExtResource("4_sxi6j")
-theme_override_fonts/bold_font = ExtResource("4_sxi6j")
-theme_override_fonts/bold_italics_font = ExtResource("4_sxi6j")
-theme_override_fonts/italics_font = ExtResource("4_sxi6j")
-theme_override_fonts/mono_font = ExtResource("4_sxi6j")
-theme_override_font_sizes/normal_font_size = 24
-theme_override_font_sizes/bold_font_size = 24
-theme_override_font_sizes/bold_italics_font_size = 24
-theme_override_font_sizes/italics_font_size = 24
-theme_override_font_sizes/mono_font_size = 24
+theme_override_font_sizes/normal_font_size = 36
+theme_override_font_sizes/bold_font_size = 36
+theme_override_font_sizes/bold_italics_font_size = 36
+theme_override_font_sizes/italics_font_size = 36
+theme_override_font_sizes/mono_font_size = 36
 bbcode_enabled = true
-text = "Lorem ipsum dolor sit amet"
+text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor"
+autowrap_mode = 2
 horizontal_alignment = 1
 vertical_alignment = 1
+visible_characters = 78
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=80899768]
 libraries/ = ExtResource("4_gwc1r")

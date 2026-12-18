@@ -6,6 +6,9 @@ extends Node2D
 ## The signpost itself is blank, but you could try changing the texture property
 ## on the Sprite node in sign.tscn.
 
+## An image to display along with the text
+@export var image: Texture2D
+
 ## The text to show when the player-character is close to the sign.
 ## [br][br]
 ## You can use
@@ -28,6 +31,9 @@ var _players_detected := 0
 func _ready() -> void:
 	# Set the initial text on the label now that the 'label' variable is available.
 	set_text(text)
+	
+	if image and info_indicator:
+		info_indicator.image = image
 
 	# This is a @tool script so that we can preview the text on the sign in the editor. But we do
 	# not want to detect the player while running in the editor.
