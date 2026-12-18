@@ -71,6 +71,8 @@ func _do_launch() -> void:
 	static_pin_sprites[_current_pin].visible = false
 	if "target" in pin:
 		pin.target = _get_closest_target_of_type(_get_target_type())
+	if "max_distance_squared" in pin:
+		pin.max_distance_squared = _max_distance_squared
 	_current_pin += 1
 
 func _get_target_type():
