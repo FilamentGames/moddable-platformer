@@ -200,9 +200,10 @@ _data = {
 resource_local_to_scene = true
 radius = 45.0
 
-[node name="EditorPowerup" type="Node2D" unique_id=857147533 node_paths=PackedStringArray("collision_area")]
+[node name="EditorPowerup" type="Node2D" unique_id=857147533 node_paths=PackedStringArray("collision_area", "sprite")]
 script = ExtResource("1_xkekm")
 collision_area = NodePath("Root/Sprite2D/Area2D")
+sprite = NodePath("Root/Sprite2D")
 
 [node name="Root" type="Node2D" parent="." unique_id=210044367]
 position = Vector2(0, -12)
