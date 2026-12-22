@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cxwyjbk007phk"]
+
+[ext_resource type="Script" uid="uid://2figyu1eg373" path="res://components/enemy/shield/shield.gd" id="1_5chx1"]
+[ext_resource type="Texture2D" uid="uid://ddpd8pmhgsya1" path="res://assets/shield/Shield_idle_frame1.png" id="1_pi358"]
+[ext_resource type="Texture2D" uid="uid://bb2ejwto3al61" path="res://assets/shield/Shield_idle_frame2.png" id="2_5chx1"]
+[ext_resource type="Texture2D" uid="uid://dhmb1hgfg7l4g" path="res://assets/shield/Shield_idle_frame3.png" id="3_5um0a"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_db1iy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_pi358")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5chx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5um0a")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Shield" type="Node2D" unique_id=2075320698]
+script = ExtResource("1_5chx1")
+
+[node name="ShieldSprite" type="AnimatedSprite2D" parent="." unique_id=758645899]
+rotation = 3.1415927
+scale = Vector2(1, -1)
+sprite_frames = SubResource("SpriteFrames_db1iy")
+autoplay = "default"
